@@ -499,6 +499,11 @@ def build_infographic_dataset(input_json_path: Path) -> dict:
 
     filtered_raw_data = [item for item in all_raw_data if int(item.get("is_project_relevant", 1)) == 1]
     filtered_ids = {str(item.get("source_id") or "") for item in filtered_raw_data}
+    article_lookup = {
+        str(item.get("source_id") or ""): item
+        for item in all_raw_data
+        if item.get("source_id")
+    }
 
     # Localized geographic entities only (Cities, Counties, States)
     locations_dict: dict[str, dict] = defaultdict(lambda: {
@@ -704,6 +709,7 @@ def build_infographic_dataset(input_json_path: Path) -> dict:
                 input_json_path.parent / "measure_tags.json",
             ),
             allowed_ids=filtered_ids,
+            article_lookup=article_lookup,
         ),
         "outside": load_outside_codebook(
             next(
@@ -716,6 +722,7 @@ def build_infographic_dataset(input_json_path: Path) -> dict:
                 input_json_path.parent / "measure_tags.json",
             ),
             allowed_ids=filtered_ids,
+            article_lookup=article_lookup,
         ),
         "database": database_rows,
         "search": load_search_note(
@@ -753,7 +760,11 @@ _OUTSIDE_THEMES: tuple[tuple[str, str, str], ...] = (
 )
 
 
-def load_outside_codebook(tags_path: Path, allowed_ids: set[str] | None = None) -> dict:
+def load_outside_codebook(
+    tags_path: Path,
+    allowed_ids: set[str] | None = None,
+    article_lookup: dict[str, dict] | None = None,
+) -> dict:
     """Group articles that matched no codebook measure, by recurring title pattern."""
     empty = {"total": 0, "unlabeled_count": 0, "themes": []}
     if not tags_path.is_file():
@@ -774,8 +785,9 @@ def load_outside_codebook(tags_path: Path, allowed_ids: set[str] | None = None) 
         if article.get("measures"):
             continue
         unlabeled += 1
-        title = str(article.get("title") or "")
         source_id = str(article.get("article_id") or "")
+        meta = (article_lookup or {}).get(source_id) or {}
+        title = str(meta.get("title") or article.get("title") or "")
         matched = "No shared title pattern"
         for name, _, pattern in compiled:
             if pattern.search(title.casefold()):
@@ -816,7 +828,11 @@ def load_search_note(path: Path) -> dict:
     }
 
 
-def load_measure_panel(tags_path: Path, allowed_ids: set[str] | None = None) -> dict:
+def load_measure_panel(
+    tags_path: Path,
+    allowed_ids: set[str] | None = None,
+    article_lookup: dict[str, dict] | None = None,
+) -> dict:
     """Codebook ranking shown on the measures tab. Missing tags leave the tab empty."""
     empty = {
         "categories": [],
@@ -847,15 +863,19 @@ def load_measure_panel(tags_path: Path, allowed_ids: set[str] | None = None) -> 
         labeled += 1
         for code in codes:
             measure_counts[str(code)] += 1
+        source_id = str(article.get("article_id") or "")
+        meta = (article_lookup or {}).get(source_id) or {}
+        origin = meta.get("origin") or article.get("origin") or ("nexis" if source_id.startswith("nexis_") else "archive")
+        location = meta.get("target_location") or meta.get("location") or meta.get("actual_jurisdiction") or article.get("location") or ""
         articles.append({
-            "title": article.get("title") or article.get("article_id") or "Untitled",
-            "publication_date": article.get("publication_date") or "",
-            "publisher": article.get("publisher") or "",
-            "location": article.get("location") or "",
-            "url": article.get("url") or "",
-            "origin": article.get("origin") or "",
-            "source_id": article.get("article_id") or "",
-            "archive_dir": article.get("archive_dir") or "",
+            "title": meta.get("title") or article.get("title") or source_id or "Untitled",
+            "publication_date": meta.get("publication_date") or article.get("publication_date") or "",
+            "publisher": meta.get("publisher") or article.get("publisher") or "",
+            "location": location,
+            "url": meta.get("url") or article.get("url") or "",
+            "origin": origin,
+            "source_id": source_id,
+            "archive_dir": meta.get("archive_dir") or article.get("archive_dir") or "",
             "measures": codes,
         })
 
