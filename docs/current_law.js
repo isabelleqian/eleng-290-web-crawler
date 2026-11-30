@@ -28,7 +28,7 @@
         try { return JSON.parse(emb.textContent); } catch (e) {}
       }
     }
-    const response = await fetch(path + '?v=current-law-20261118-1');
+    const response = await fetch(path + '?v=current-law-20261129-3832', { cache: 'no-cache' });
     if (!response.ok) throw new Error('The checked collection could not be loaded.');
     return response.json();
   }
