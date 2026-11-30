@@ -98,8 +98,8 @@
       }
       section.append(list); el('full-codebook').append(section);
     }
-    el('collection-description').textContent = `${number(records.length)} codified legal instruments systematically screened across federal statutes, regulations, and 49 states organized under the three-tier governance framework.`;
-    el('screening-summary').textContent = `This codified collection covers federal sources and 49 states, totaling ${number(records.length)} codified records organized under the three-tier governance framework and six-category codebook.`;
+    el('collection-description').textContent = `${number(records.length)} codified legal instruments systematically screened across federal statutes, federal regulations, all 50 states, and the District of Columbia organized under the three-tier governance framework.`;
+    el('screening-summary').textContent = `This codified collection covers federal statutes, federal agency rules, all 50 states, and the District of Columbia, totaling ${number(records.length)} codified records organized under the three-tier governance framework and six-category codebook.`;
     for (const tier of [1, 2, 3]) el('tier-count-' + tier).textContent = number(data.counts.by_tier[tier]);
     const jurisdictions = Object.keys(data.counts.by_jurisdiction).sort();
     for (const value of jurisdictions) { const o = node('option', value); o.value = value; el('current-law-jurisdiction').append(o); }
