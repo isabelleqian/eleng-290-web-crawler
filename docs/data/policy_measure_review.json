@@ -682,6 +682,2946 @@
       "codes": [
         "E4"
       ]
+    },
+    {
+      "id": "PC_TRIAL_25_01",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "46592237",
+          "title": "WAZE Data Reporting for Traffic Incident Management",
+          "publisher": "State of Tennessee",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/46592237/waze-data-reporting-for-traffic-incident-management/47491008/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_01",
+            "description": "Agree to share traffic data through Waze Connected Citizens.",
+            "status": "Agreement reported",
+            "location": "Tennessee",
+            "actors": [
+              "TDOT",
+              "Waze"
+            ],
+            "time": "2017",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "Actual exchanges and patrol applications require separate evidence."
+            ],
+            "evidence": [
+              {
+                "locator": "Indexed two-page statement, September 22, 2017"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_02",
+      "reviewStatus": "pending",
+      "codes": [
+        "E2"
+      ],
+      "sources": [
+        {
+          "id": "30898534",
+          "title": "Southwest Industrial Corridors Transportation Study",
+          "publisher": "City of Chicago, Illinois",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/30898534/southwest-industrial-corridors-transportation-study/31798353/view/?search=navigation",
+          "trial": {
+            "id": "PC_TRIAL_25_02",
+            "description": "Recommend that navigation apps reflect official traffic restrictions considered in the study.",
+            "status": "Recommended",
+            "location": "Chicago, IL",
+            "actors": [
+              "Chicago DOT study team"
+            ],
+            "time": "2025-02",
+            "codes": [
+              "E2"
+            ],
+            "questions": [
+              "Specific restrictions and implementation require verification."
+            ],
+            "evidence": [
+              {
+                "locator": "PDF p. 66"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_03",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11714268",
+          "title": "NPS Digital Transit Data Sharing Pilot: Results and Recommendations",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/12454/dot_12454_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_03",
+            "description": "Publish ferry GTFS data that Google Maps used in island trip directions.",
+            "status": "Implemented as reported",
+            "location": "Boston Harbor Islands, MA",
+            "actors": [
+              "National Park Service",
+              "Google Maps"
+            ],
+            "time": "By 2017-02",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "Limited to the documented ferry example."
+            ],
+            "evidence": [
+              {
+                "locator": "Printed pp. 8–9 and Fig. 3"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_04",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "11697392",
+          "title": "Improving Animal-Vehicle Collision Data for the Strategic Application of Mitigation",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/36053/dot_36053_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_04",
+            "description": "Partner to exchange traffic data and display both datasets through the public 511 service.",
+            "status": "Implemented as reported",
+            "location": "Virginia",
+            "actors": [
+              "VDOT",
+              "Waze"
+            ],
+            "time": "2016-12",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "No causal routing effect verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Printed pp. 15–16"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_05",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11688057",
+          "title": "Hillsborough MPO Data Business Plan Pilot for Transportation Departments",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/42227/dot_42227_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_05",
+            "description": "Supply closures, events and evacuation information to Waze. The report describes Waze redirecting drivers using city closure data.",
+            "status": "Implemented as reported",
+            "location": "Tampa, FL",
+            "actors": [
+              "City of Tampa",
+              "Waze"
+            ],
+            "time": "Since 2016-01",
+            "codes": [
+              "F1",
+              "E4"
+            ],
+            "questions": [
+              "Separate from proposed regional expansion."
+            ],
+            "evidence": [
+              {
+                "locator": "Printed pp. 13–14"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_06",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11732161",
+          "title": "Operational and Safety Impacts of Disabled and Abandoned Vehicles on Florida Roadways",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdv24-977-37-rpt.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_06",
+            "description": "Evaluate feeding Waze alerts for lane-blocking disabled vehicles into SunGuide for operators.",
+            "status": "Evaluated proposal",
+            "location": "Florida",
+            "actors": [
+              "FDOT research team"
+            ],
+            "time": "2023",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "Historical matching and benefits modeling do not verify deployment."
+            ],
+            "evidence": [
+              {
+                "locator": "Final report BDV24-977-37, SunGuide integration discussion and conclusion"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_07",
+      "reviewStatus": "pending",
+      "codes": [
+        "E3"
+      ],
+      "sources": [
+        {
+          "id": "11855587",
+          "title": "Concerns Regarding the Waze App's Police Locator Feature",
+          "publisher": "NSA: National Sheriffs'' Association",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.sheriffs.org/sites/default/files/uploads/WHY%20YOU%20SHOULD%20BE%20CONCERNED%20With%20WAZE%20v2pdf.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_07",
+            "description": "Ask Google to remove Waze's police locator, citing its influence on motorists' route choices.",
+            "status": "Requested",
+            "location": "United States",
+            "actors": [
+              "National Sheriffs' Association"
+            ],
+            "time": "Date unverified",
+            "codes": [
+              "E3"
+            ],
+            "questions": [
+              "E3 is provisional because this targets an app feature. PC11885426 is companion evidence."
+            ],
+            "evidence": [
+              {
+                "locator": "Matching two-page advocacy paper"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_08",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "13098147",
+          "title": "Waze App: Frequently Asked Questions",
+          "publisher": "City of Denton, Texas",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/13098147/frequently-asked-questions-about-the-waze-app/13995936/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_08",
+            "description": "Submit most planned city project road closures to Waze daily.",
+            "status": "Operational practice",
+            "location": "Denton, TX",
+            "actors": [
+              "City of Denton"
+            ],
+            "time": "Date unverified",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "Short and emergency closures generally use other channels."
+            ],
+            "evidence": [
+              {
+                "locator": "Viewer p. 2, printed p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_09",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "21633011",
+          "title": "911 Operations and Technology Webinar: Enhancing Safety",
+          "publisher": "911.gov",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.911.gov/assets/January-2025-State-of-911-Webinar---Q%26A.docx.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_09",
+            "description": "Ingest and filter Waze reports for dispatch maps used by call takers.",
+            "status": "Implemented as reported",
+            "location": "North Central Texas",
+            "actors": [
+              "North Central Texas 911"
+            ],
+            "time": "Reported 2025-01-21",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "Agency-side use only. PC21663088 is companion evidence."
+            ],
+            "evidence": [
+              {
+                "locator": "Webinar FAQ, PDF p. 2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_10",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "48365290",
+          "title": "Massachusetts Department of Transportation Highway Division Updates",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/48365290/massachusetts-department-of-transportation-highway-division-updates/49264042/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_10",
+            "description": "Install tunnel navigation beacons with Waze to address GPS reception gaps.",
+            "status": "Installation reported",
+            "location": "Massachusetts highway tunnels",
+            "actors": [
+              "MassDOT Highway Division",
+              "Waze"
+            ],
+            "time": "2017 program",
+            "codes": [
+              "F2"
+            ],
+            "questions": [
+              "1,012 reported installed in this update. PC49522645 documents the same program."
+            ],
+            "evidence": [
+              {
+                "locator": "Indexed nine-page update, p. 8"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_11",
+      "reviewStatus": "pending",
+      "codes": [
+        "F4"
+      ],
+      "sources": [
+        {
+          "id": "2636240",
+          "title": "Bellevue, Washington: Safety Applications of Crowdsourced Data for Vision Zero",
+          "publisher": "City of Bellevue, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.transportation.gov/sites/dot.gov/files/docs/subdoc/831/2019-bellevue-case-study-brief.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_11",
+            "description": "Use dashboards and crash models incorporating Waze alerts to inform Vision Zero planning.",
+            "status": "Implemented pilot",
+            "location": "Bellevue, WA",
+            "actors": [
+              "City of Bellevue",
+              "USDOT Volpe"
+            ],
+            "time": "Reported in pilot case brief",
+            "codes": [
+              "F4"
+            ],
+            "questions": [
+              "App-induced traffic was not isolated; specific downstream decisions and routing effects are unverified. PC38085078 and PC37104568 are companion evidence."
+            ],
+            "evidence": [
+              {
+                "locator": "Case brief, PDF p. 2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_12",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "11925552",
+          "title": "Kentucky's Intelligent Transportation System (ITS) Data Project",
+          "publisher": "NASCIO: National Association of State Chief Information Officers (NASCIO)",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.nascio.org/wp-content/uploads/2020/09/ITS-Data-Project-NASCIO.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_12",
+            "description": "Display Waze reports on the GoKY public road map and use the feed in incident detection.",
+            "status": "Implemented as reported",
+            "location": "Kentucky",
+            "actors": [
+              "Kentucky Transportation Cabinet",
+              "Waze"
+            ],
+            "time": "Operational date unverified in this source",
+            "codes": [
+              "F1",
+              "F6"
+            ],
+            "questions": [
+              "Outbound data fields and effect on Waze routes unverified. Compare PC11732071."
+            ],
+            "evidence": [
+              {
+                "locator": "PDF pp. 3–5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_13",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "10036611",
+          "title": "Allegheny County Department of Public Works: 2021 Year in Review",
+          "publisher": "Allegheny County, Pennsylvania",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/10036611/allegheny-county-department-of-public-works/10941656/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_13",
+            "description": "Provide construction restrictions and permitted event information in exchange for traffic and incident data.",
+            "status": "Implemented as reported",
+            "location": "Allegheny County, PA",
+            "actors": [
+              "Allegheny County Department of Public Works",
+              "Waze"
+            ],
+            "time": "2021",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "Confirm county name from title page before publication."
+            ],
+            "evidence": [
+              {
+                "locator": "2021 Year in Review, PDF p. 5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_14",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "13283372",
+          "title": "Hennepin County GIS Users Group Meeting - May 22, 2018",
+          "publisher": "Hennepin County, Minnesota",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/13283372/hennepin-county-gis-users/14181152/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_14",
+            "description": "Provide closure and construction data to Waze through an ArcGIS service.",
+            "status": "Implemented as reported",
+            "location": "Minnetonka, MN",
+            "actors": [
+              "City of Minnetonka",
+              "Waze"
+            ],
+            "time": "Reported 2018-05-22",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "No observed route change verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Meeting packet, PDF pp. 42, 55–60"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_15",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "21629564",
+          "title": "National Address Database Update",
+          "publisher": "911.gov",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/21629564/national-address-database-update/22529753/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_15",
+            "description": "Google regularly ingests releases of the National Address Database for use in Google Maps.",
+            "status": "Implemented as reported",
+            "location": "United States",
+            "actors": [
+              "USDOT",
+              "Google"
+            ],
+            "time": "Reported 2022-05-10",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "Open-data uptake, not evidence of a change in route recommendations."
+            ],
+            "evidence": [
+              {
+                "locator": "Webinar transcript, PDF p. 7, 00:14:29–00:15:33"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_16",
+      "reviewStatus": "pending",
+      "codes": [
+        "E3",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "62866168",
+          "title": "Core Modeling & Decision Support Capabilities: FASTSim, RouteE, T3CO & OpenPATH",
+          "publisher": "United States Department of Energy",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www1.eere.energy.gov/vehiclesandfuels/downloads/2025_AMR/EEMS112_Gonder_2025_o.pdf#page=14",
+          "trial": {
+            "id": "PC_TRIAL_25_16",
+            "description": "Integrate NREL models into Google Maps eco-routing to favor fuel-efficient routes when travel times are similar.",
+            "status": "Implemented",
+            "location": "United States",
+            "actors": [
+              "Google",
+              "NREL"
+            ],
+            "time": "Launched 2021",
+            "codes": [
+              "E3",
+              "F2"
+            ],
+            "questions": [
+              "Do not generalize default behavior beyond the documented deployment."
+            ],
+            "evidence": [
+              {
+                "locator": "DOE review slides, PDF p. 14; NREL report 81097, printed p. 41"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_17",
+      "reviewStatus": "pending",
+      "codes": [
+        "A2"
+      ],
+      "sources": [
+        {
+          "id": "9821425",
+          "title": "White Plains Transportation Commission Meeting Minutes, June 17, 2021",
+          "publisher": "City of White Plains, New York",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.cityofwhiteplains.com/AgendaCenter/ViewFile/Minutes/_06162021-1634",
+          "trial": {
+            "id": "PC_TRIAL_25_17",
+            "description": "Request no-through-traffic signs during discussion of Waze-directed cut-through traffic.",
+            "status": "Proposed in meeting",
+            "location": "Prescott corridor, White Plains, NY",
+            "actors": [
+              "Meeting participant",
+              "White Plains Transportation Commission considered request"
+            ],
+            "time": "2021-06-16",
+            "codes": [
+              "A2"
+            ],
+            "questions": [
+              "Chair questioned applicability. No adoption established."
+            ],
+            "evidence": [
+              {
+                "locator": "Commission minutes, printed p. 9"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_18",
+      "reviewStatus": "pending",
+      "codes": [
+        "B1"
+      ],
+      "sources": [
+        {
+          "id": "10424156",
+          "title": "Lincoln-Harrison Greenway Enhancement Project: Richmond Neighborhood Association Q&A",
+          "publisher": "City of Portland, Oregon",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.portland.gov/transportation/pbot-projects/documents/lincoln-harrison-greenway-rna-question-and-answer/download#page=2",
+          "trial": {
+            "id": "PC_TRIAL_25_18",
+            "description": "Propose closing through paths with project diverters to prevent residential routing through apps such as Waze.",
+            "status": "Proposed",
+            "location": "Portland, OR",
+            "actors": [
+              "Portland Bureau of Transportation"
+            ],
+            "time": "Project Q&A date unverified",
+            "codes": [
+              "B1"
+            ],
+            "questions": [
+              "Individual installation and route effects unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Project Q&A, PDF p. 2, questions 6–7"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_19",
+      "reviewStatus": "pending",
+      "codes": [
+        "A1"
+      ],
+      "sources": [
+        {
+          "id": "49510617",
+          "title": "Department of Conservation and Recreation Mount Auburn Street Corridor Study: Stakeholder Group Meeting 6",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mass.gov/doc/mt-auburn-minutes-2016-11-1/download",
+          "trial": {
+            "id": "PC_TRIAL_25_19",
+            "description": "Discuss a left-turn restriction off Fresh Pond Parkway in response to concern about Waze-directed cut-through.",
+            "status": "Option discussed",
+            "location": "Fresh Pond Parkway area, MA",
+            "actors": [
+              "Massachusetts DCR project team"
+            ],
+            "time": "2016-11-01",
+            "codes": [
+              "A1"
+            ],
+            "questions": [
+              "Adoption and impacts unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Stakeholder notes, pp. 12–13"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_20",
+      "reviewStatus": "pending",
+      "codes": [
+        "B2"
+      ],
+      "sources": [
+        {
+          "id": "49510617",
+          "title": "Department of Conservation and Recreation Mount Auburn Street Corridor Study: Stakeholder Group Meeting 6",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mass.gov/doc/mt-auburn-minutes-2016-11-1/download",
+          "trial": {
+            "id": "PC_TRIAL_25_20",
+            "description": "Discuss speed humps as a separate option in the same Waze cut-through discussion.",
+            "status": "Option discussed",
+            "location": "Fresh Pond Parkway area, MA",
+            "actors": [
+              "Massachusetts DCR project team"
+            ],
+            "time": "2016-11-01",
+            "codes": [
+              "B2"
+            ],
+            "questions": [
+              "Exact placement, adoption and impacts unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Stakeholder notes, pp. 12–13"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_21",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "62239116",
+          "title": "Transportation Commission Agenda",
+          "publisher": "City of Bellingham, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://meetings.cob.org/Documents/DownloadFileBytes/Transportation_Commission_4334_Agenda_Packet_4_14_2026_6_00_00_PM.pdf?documentType=5&meetingId=4334",
+          "trial": {
+            "id": "PC_TRIAL_25_21",
+            "description": "Evaluate a process for sending revised speed limits to navigation providers including Waze.",
+            "status": "Proposed evaluation",
+            "location": "Bellingham, WA",
+            "actors": [
+              "City of Bellingham"
+            ],
+            "time": "2026-04-14",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "No deployed feed verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Packet, printed p. 29"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_22",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "20798924",
+          "title": "Los Gatos Weekend Traffic Issues and Solutions",
+          "publisher": "Town of Los Gatos, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.losgatosca.gov/DocumentCenter/View/19892/Weekend-Cut-Through-Traffic-Draft-Update?bidId=",
+          "trial": {
+            "id": "PC_TRIAL_25_22",
+            "description": "Coordinate with mapping applications to display a temporary weekend closure at South Santa Cruz Avenue and Wood Road.",
+            "status": "Coordination reported",
+            "location": "South Santa Cruz Avenue at Wood Road, Los Gatos, CA",
+            "actors": [
+              "Town of Los Gatos",
+              "mapping providers"
+            ],
+            "time": "Weekend closure period",
+            "codes": [
+              "E4",
+              "F2"
+            ],
+            "questions": [
+              "Provider-specific display and route changes unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Weekend Traffic Q&A, What Is the Town Doing"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_23",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "30358305",
+          "title": "Rowena Avenue, Waverly Drive, and Angus Street Cut-Through Traffic Study",
+          "publisher": "City of Los Angeles, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://cityclerk.lacity.org/onlinedocs/2011/11-2130-S4_misc_10-20-18.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_23",
+            "description": "Recommend working with Waze to identify street-function changes limiting commuter cut-through.",
+            "status": "Recommended",
+            "location": "Waverly Drive and Angus Street, Los Angeles, CA",
+            "actors": [
+              "Los Angeles study team"
+            ],
+            "time": "2018-05",
+            "codes": [
+              "F2"
+            ],
+            "questions": [
+              "No evidence collaboration occurred."
+            ],
+            "evidence": [
+              {
+                "locator": "Rowena, Waverly and Angus study, printed p. 29"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_24",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "13277683",
+          "title": "City of Berkeley Alert and Warning Systems: Detailed Information",
+          "publisher": "City of Berkeley, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://berkeleyca.gov/sites/default/files/documents/Detailed%20Information%20about%20Alert%20and%20Warning%20System_20230810.pdf",
+          "trial": {
+            "id": "PC_TRIAL_25_24",
+            "description": "Automatically forward road and evacuation zone closures from Genasys to Waze.",
+            "status": "Operational workflow reported",
+            "location": "Berkeley, CA",
+            "actors": [
+              "City of Berkeley",
+              "Genasys",
+              "Waze"
+            ],
+            "time": "2023-08-10",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "No particular Waze rerouting event verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Official emergency warning guide, Genasys data-flow description"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_25_25",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "47395279",
+          "title": "Rail and Transit Report: Regional Transit Authority Updates, Knowledge Corridor Fiber Optic Cable Project, and LiDAR for Grade Crossings",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/47395279/rail-and-transit-report/48294036/view/",
+          "trial": {
+            "id": "PC_TRIAL_25_25",
+            "description": "Publish low-clearance railroad crossing information for integration by navigation app developers.",
+            "status": "Project goal",
+            "location": "Massachusetts",
+            "actors": [
+              "MassDOT",
+              "university research partners"
+            ],
+            "time": "2024-03-20",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "Publication channel, actual release and uptake unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Board report, PDF p. 5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_01",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "64026147",
+          "title": "Crowdsourcing for Operations: Lake County, Illinois Division of Transportation Case Study",
+          "publisher": "FHWA: Federal Highway Administration",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/view/",
+          "trial": {
+            "id": "PC_TRIAL_50_01",
+            "description": "Join Waze Connected Citizens.",
+            "status": "Partnership reported",
+            "location": "Lake County, IL",
+            "actors": [
+              "Lake County DOT",
+              "Waze"
+            ],
+            "time": "2018-07",
+            "codes": [
+              "F2"
+            ],
+            "questions": [
+              "Signal operations are a separate use."
+            ],
+            "evidence": [
+              {
+                "locator": "FHWA case study p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_02",
+      "reviewStatus": "pending",
+      "codes": [
+        "C1"
+      ],
+      "sources": [
+        {
+          "id": "64026147",
+          "title": "Crowdsourcing for Operations: Lake County, Illinois Division of Transportation Case Study",
+          "publisher": "FHWA: Federal Highway Administration",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/view/",
+          "trial": {
+            "id": "PC_TRIAL_50_02",
+            "description": "Retime traffic signals during a crash closure using crowdsourced travel times.",
+            "status": "Implemented as reported",
+            "location": "Lake County, IL",
+            "actors": [
+              "Lake County DOT"
+            ],
+            "time": "2019-12",
+            "codes": [
+              "C1"
+            ],
+            "questions": [
+              "Agency-side use; effect on app guidance unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "FHWA case study p. 2, December 2019 incident"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_03",
+      "reviewStatus": "pending",
+      "codes": [
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "52961574",
+          "title": "MyRide Broward Real Time Bus Information User Guide",
+          "publisher": "Broward County, Florida",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/52961574/myride-broward-real-time-bus-information-user-guide/53860108/view/?search=Google",
+          "trial": {
+            "id": "PC_TRIAL_50_03",
+            "description": "Provide a Plan a Trip link opening Google for origin-to-destination trip planning.",
+            "status": "Operational workflow",
+            "location": "Broward County, FL",
+            "actors": [
+              "Broward County Transit"
+            ],
+            "time": "Unverified",
+            "codes": [
+              "F6"
+            ],
+            "questions": [
+              "Routine referral eligibility remains open; no formal partnership established."
+            ],
+            "evidence": [
+              {
+                "locator": "MyRide user guide p. 5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_04",
+      "reviewStatus": "pending",
+      "codes": [
+        "E3"
+      ],
+      "sources": [
+        {
+          "id": "11714032",
+          "title": "VRU-MAP: A Mobility Assistance Platform for Vulnerable Road Users",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/67299/dot_67299_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_04",
+            "description": "Test an accessible pedestrian routing prototype with turn-by-turn instructions and route restrictions on foot.",
+            "status": "Tested prototype",
+            "location": "University-town test site",
+            "actors": [
+              "VTTI research team"
+            ],
+            "time": "2022-12 report",
+            "codes": [
+              "E3"
+            ],
+            "questions": [
+              "No public release verified."
+            ],
+            "evidence": [
+              {
+                "locator": "CATM-2023-R1-VTTI pp. 22–23"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_05",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11686880",
+          "title": "Integrated Freeway/Arterial Active Traffic Management Decision Support System",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdv24-977-22-rpt.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_05",
+            "description": "Use Waze data as an input in FDOT's Big Data Store for traffic operations.",
+            "status": "Integration documented",
+            "location": "Florida",
+            "actors": [
+              "FDOT"
+            ],
+            "time": "Unverified",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "Specific operational decisions and route effects are unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "BDV-24-977-22 §2.4.5.2, printed p. 90"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_06",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11693769",
+          "title": "Social Media-Informed Urban Crisis Detection for Transportation Management",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/53905/dot_53905_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_06",
+            "description": "Use an existing Waze data display for operations-center staff.",
+            "status": "Operational use reported",
+            "location": "Georgia",
+            "actors": [
+              "GDOT State Operations Center"
+            ],
+            "time": "2020 report",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "The combined Twitter alert system was proposed separately."
+            ],
+            "evidence": [
+              {
+                "locator": "FHWA-GA-20-1834 PDF p. 60"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_07",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "51622717",
+          "title": "OGL Steering Committee Meeting Minutes - April 24, 2017",
+          "publisher": "MARC: Mid America Regional Council",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/51622717/ogl-steering-committee-meeting-minutes/52521361/view/",
+          "trial": {
+            "id": "PC_TRIAL_50_07",
+            "description": "Set up a capability to report observed crashes to Waze in conjunction with the city's Waze work.",
+            "status": "Reported capability",
+            "location": "Overland Park, KS",
+            "actors": [
+              "City of Overland Park",
+              "Waze"
+            ],
+            "time": "Reported 2017-04-24",
+            "codes": [
+              "E4",
+              "F2"
+            ],
+            "questions": [
+              "Specific reports and app publication unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Operation Green Light minutes, item 4"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_08",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "53319508",
+          "title": "Sample Crowdsourcing for Operations Applications",
+          "publisher": "FHWA: Federal Highway Administration",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_08",
+            "description": "Send work-zone information to Waze for targeted in-app notice of a new LaGuardia exit.",
+            "status": "Implemented as reported",
+            "location": "LaGuardia Airport, NY",
+            "actors": [
+              "Port Authority of New York and New Jersey",
+              "Waze"
+            ],
+            "time": "Unverified",
+            "codes": [
+              "E4",
+              "F6"
+            ],
+            "questions": [
+              "Routing-outcome change unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "FHWA catalog, Work Zone Management"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_09",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "53319508",
+          "title": "Sample Crowdsourcing for Operations Applications",
+          "publisher": "FHWA: Federal Highway Administration",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_09",
+            "description": "Connect service-patrol emergency lights to a workflow relaying responder status to Waze.",
+            "status": "Implemented as reported",
+            "location": "Missouri",
+            "actors": [
+              "Missouri service patrol",
+              "Waze"
+            ],
+            "time": "Unverified",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "Specific roads, rollout dates and outcomes unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "FHWA catalog, Incident Management"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_10",
+      "reviewStatus": "pending",
+      "codes": [
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "26076581",
+          "title": "FY24 Belgrade DMO Plan",
+          "publisher": "State of Montana",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://commerce.mt.gov/_shared/brand/Regions-CVBs/docs/Marketing-Plans/FY24-Marketing-Plans/June-2023/008-Belgrad-FY24-DMO-Plan.pdf#page=7",
+          "trial": {
+            "id": "PC_TRIAL_50_10",
+            "description": "Research and hire a firm for visitor wayfinding signage in response to drivers relying on outdated Google directions.",
+            "status": "Proposed",
+            "location": "Belgrade, ME",
+            "actors": [
+              "Belgrade plan authors"
+            ],
+            "time": "FY24 plan, June 2023",
+            "codes": [
+              "F6"
+            ],
+            "questions": [
+              "Installation and platform correction unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Plan PDF pp. 3, 7"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_11",
+      "reviewStatus": "pending",
+      "codes": [
+        "E2"
+      ],
+      "sources": [
+        {
+          "id": "46388282",
+          "title": "Milton Intersection Improvements: Traffic Management Alternatives",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mass.gov/doc/milton-route-28-corridor-road-diet-memo/download",
+          "trial": {
+            "id": "PC_TRIAL_50_11",
+            "description": "Explore having apps honor legally posted peak-period routing restrictions.",
+            "status": "Conditional proposal",
+            "location": "Study area; verify jurisdiction",
+            "actors": [
+              "Technical memo team"
+            ],
+            "time": "2025-02-05",
+            "codes": [
+              "E2"
+            ],
+            "questions": [
+              "No adoption, authority or implementation verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Technical memo p. 3"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_12",
+      "reviewStatus": "pending",
+      "codes": [
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "13153794",
+          "title": "Using Google Maps for Oversize/Overweight Vehicle Permits",
+          "publisher": "City of Joliet, Illinois",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.joliet.gov/files/assets/city/v/1/residents/documents/permits-and-forms/using-google-maps.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_12",
+            "description": "Require applicants for oversize or overweight permits to submit a route map generated in Google Maps.",
+            "status": "Documented workflow",
+            "location": "Joliet, IL",
+            "actors": [
+              "City of Joliet",
+              "permit applicants"
+            ],
+            "time": "Unverified",
+            "codes": [
+              "F6"
+            ],
+            "questions": [
+              "F6 tentative; default car route is not a truck-safe or approved route."
+            ],
+            "evidence": [
+              {
+                "locator": "Oxcart permit guide p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_13",
+      "reviewStatus": "pending",
+      "codes": [
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "63554149",
+          "title": "Downtown Residents & Businesses – Special Notification IRONMAN Santa Rosa Event on Saturday May 11, 2019",
+          "publisher": "City of Santa Rosa, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.srcity.org/DocumentCenter/View/23952/Downtown-Notification",
+          "trial": {
+            "id": "PC_TRIAL_50_13",
+            "description": "Direct affected downtown residents and businesses to use Waze for IRONMAN race-day navigation.",
+            "status": "Issued operational notice",
+            "location": "Santa Rosa, CA",
+            "actors": [
+              "City of Santa Rosa"
+            ],
+            "time": "2019-05-11",
+            "codes": [
+              "F6"
+            ],
+            "questions": [
+              "No submission of closures to Waze verified; compare other same-event notices as companion evidence."
+            ],
+            "evidence": [
+              {
+                "locator": "Downtown operational notice p. 2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_14",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "57108398",
+          "title": "City of Alexandria Traffic and Parking Board Public Hearing - May 19, 2025",
+          "publisher": "City of Alexandria, Virginia",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.alexandriava.gov/sites/default/files/2025-05/trafficparkingboarddocketmay2025.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_14",
+            "description": "Give residents instructions for marking a specific alley private in three navigation apps.",
+            "status": "Staff advice documented",
+            "location": "Alexandria, VA",
+            "actors": [
+              "City of Alexandria staff"
+            ],
+            "time": "May 19 docket",
+            "codes": [
+              "E4",
+              "F6"
+            ],
+            "questions": [
+              "Submission and correction unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Docket printed p. 8"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_15",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "14171836",
+          "title": "City of McKinney Department Updates - July 28, 2023",
+          "publisher": "City of McKinney, Texas",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/2622",
+          "trial": {
+            "id": "PC_TRIAL_50_15",
+            "description": "Update Waze for the East Louisiana Street closure between the DART tracks and Greenville Road.",
+            "status": "Update reported",
+            "location": "East Louisiana Street, McKinney, TX",
+            "actors": [
+              "City of McKinney",
+              "Waze"
+            ],
+            "time": "July 28 update",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "Editor not identified; distinct from program enrollment."
+            ],
+            "evidence": [
+              {
+                "locator": "City update p. 7"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_16",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "13167663",
+          "title": "Alexandria Mobility Plan: Smart Mobility",
+          "publisher": "City of Alexandria, Virginia",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://media.alexandriava.gov/docs-archives/tes/info/alexandriamobilityplan%3Dsmartmobilitychapter.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_16",
+            "description": "Enroll in Waze for Cities, with incident and slowdown data for the city and advance notices for drivers.",
+            "status": "Enrolled as reported",
+            "location": "Alexandria, VA",
+            "actors": [
+              "City of Alexandria",
+              "Waze"
+            ],
+            "time": "Reported 2021",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "The parent plan PC3522410 covers the same program."
+            ],
+            "evidence": [
+              {
+                "locator": "Smart Mobility chapter, Waze for Cities discussion"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_17",
+      "reviewStatus": "pending",
+      "codes": [
+        "E1"
+      ],
+      "sources": [
+        {
+          "id": "19039408",
+          "title": "San Pablo Avenue Multimodal Corridor Program: Safety and Bike Improvements",
+          "publisher": "City of Berkeley, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://berkeleyca.gov/sites/default/files/documents/2023-11-14%20SPECIAL%20Item%20%231%20San%20Pablo%20Avenue%20Mulitmodal%20PW%20-%20Supp1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_17",
+            "description": "Recommend that ACTC explore preventing navigation providers from routing cars onto designated bike routes.",
+            "status": "Commission recommendation",
+            "location": "Berkeley and Alameda County, CA",
+            "actors": [
+              "Berkeley Transportation and Infrastructure Commission"
+            ],
+            "time": "November 14 supplemental packet",
+            "codes": [
+              "E1"
+            ],
+            "questions": [
+              "PC10037296 reports the same recommendation; compare Berkeley pilot requests before cross-batch consolidation."
+            ],
+            "evidence": [
+              {
+                "locator": "Supplemental packet, reproduced 7–0 commission motion"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_18",
+      "reviewStatus": "pending",
+      "codes": [
+        "B1"
+      ],
+      "sources": [
+        {
+          "id": "13022707",
+          "title": "Orrison Anyon Oad Raffic Afety Roject",
+          "publisher": "City of Fremont, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://files.ceqanet.lci.ca.gov/261014-3/attachment/Vc3uYwP4qTSwfLlao1fXETkbJw6Yt1lgeoketwWyebkcFOcJ73dWR78lUaDpqIakOMLdHn2-QJ1zjeh50",
+          "trial": {
+            "id": "PC_TRIAL_50_18",
+            "description": "Propose a permanent road closure between Ridge Terrace and Vargas Road in a corridor affected by app-driven cut-through.",
+            "status": "Proposed",
+            "location": "Ridge Terrace–Vargas Road, Fremont, CA",
+            "actors": [
+              "City of Fremont"
+            ],
+            "time": "Draft EIR",
+            "codes": [
+              "B1"
+            ],
+            "questions": [
+              "Implementation unverified; compare Fremont trial geography before consolidation."
+            ],
+            "evidence": [
+              {
+                "locator": "Draft EIR §§2.3–2.3.1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_19",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "44383853",
+          "title": "Greater Madison Region Transportation System: Existing Conditions (May 2022)",
+          "publisher": "City of Madison, Wisconsin",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.greatermadisonmpo.org/planning/documents/FullPlan-ConnectRTP-web.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_19",
+            "description": "Use a Waze-based tool to share live incident information with travelers.",
+            "status": "Documented capability",
+            "location": "Madison, WI",
+            "actors": [
+              "Madison staff",
+              "Waze"
+            ],
+            "time": "Reported 2022-05",
+            "codes": [
+              "E4",
+              "F6"
+            ],
+            "questions": [
+              "Specific messages and route effects unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Plan chapter §3, printed p. 3-15"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_20",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "9860818",
+          "title": "McKinney, Texas Annual Development Report 2018",
+          "publisher": "City of McKinney, Texas",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/9860818/annual-development-report/10765751/view/",
+          "trial": {
+            "id": "PC_TRIAL_50_20",
+            "description": "Join Waze Connected Citizens following authorization of a two-way agreement.",
+            "status": "Enrollment reported",
+            "location": "McKinney, TX",
+            "actors": [
+              "City of McKinney",
+              "Google/Waze"
+            ],
+            "time": "2018",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "Signal-network analysis was an intended use."
+            ],
+            "evidence": [
+              {
+                "locator": "Annual Development Report p. 5; council item 18-173"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_21",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2",
+        "F4"
+      ],
+      "sources": [
+        {
+          "id": "10157203",
+          "title": "Newport Beach Circulation Element: Transportation System Plan",
+          "publisher": "City of Newport Beach, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.newportbeachca.gov/home/showpublisheddocument/72126/637969491946670000",
+          "trial": {
+            "id": "PC_TRIAL_50_21",
+            "description": "Direct monitoring and communication with providers such as Waze and Google Maps to reduce neighborhood routing.",
+            "status": "Adopted policy direction",
+            "location": "Jurisdiction to verify from cover",
+            "actors": [
+              "City planning authority"
+            ],
+            "time": "2022-10-25",
+            "codes": [
+              "F2",
+              "F4"
+            ],
+            "questions": [
+              "Draft and sibling index document the same policy lineage; execution unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Adopted Circulation Element CE 6.1.6"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_22",
+      "reviewStatus": "pending",
+      "codes": [
+        "E3",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "13162325",
+          "title": "Reconnect West Seattle Implementation Plan",
+          "publisher": "City of Seattle, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.seattle.gov/Documents/Departments/SDOT/BridgeStairsProgram/West%20Seattle%20Bridge/ReconnectWS_Implementation_Plan%20%28002%29.pdf#page=28",
+          "trial": {
+            "id": "PC_TRIAL_50_22",
+            "description": "Propose working with Google and Waze to recommend alternative detours during the bridge disruption.",
+            "status": "Public proposal",
+            "location": "West Seattle, WA",
+            "actors": [
+              "Georgetown residents"
+            ],
+            "time": "West Seattle Bridge disruption",
+            "codes": [
+              "E3",
+              "F2"
+            ],
+            "questions": [
+              "No city commitment or platform change verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Reconnect West Seattle plan p. 28"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_23",
+      "reviewStatus": "pending",
+      "codes": [
+        "C4"
+      ],
+      "sources": [
+        {
+          "id": "64095683",
+          "title": "Fairfax County Board of Supervisors Summary of Actions, July 31, 2018",
+          "publisher": "County of Fairfax, Virginia",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/assets/meeting-materials/2018/board/july31-board-summary.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_23",
+            "description": "Investigate procuring additional pole-mounted radar speed displays in response to app-related diversion and speeding.",
+            "status": "Motion to investigate",
+            "location": "County jurisdiction to verify",
+            "actors": [
+              "County governing body"
+            ],
+            "time": "July 31 meeting",
+            "codes": [
+              "C4"
+            ],
+            "questions": [
+              "Purchase and deployment unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Meeting summary, item 35, printed p. 28"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_24",
+      "reviewStatus": "pending",
+      "codes": [
+        "F4"
+      ],
+      "sources": [
+        {
+          "id": "32568076",
+          "title": "Morningside Lenox Park Association Master Plan",
+          "publisher": "City of Atlanta, Georgia",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mlpa.org/wp-content/uploads/2019/02/MorningsideMPfinal2.11.19doublepage.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_24",
+            "description": "Direct consideration of Waze in traffic-calming and rush-hour restriction decisions.",
+            "status": "Planning provision quoted",
+            "location": "Atlanta, GA",
+            "actors": [
+              "City of Atlanta"
+            ],
+            "time": "Adoption date unverified",
+            "codes": [
+              "F4"
+            ],
+            "questions": [
+              "No site-specific implementation or separate association adoption verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Association master plan, quoted comprehensive-plan policy F-11"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_25",
+      "reviewStatus": "pending",
+      "codes": [
+        "A2"
+      ],
+      "sources": [
+        {
+          "id": "10460798",
+          "title": "SW Garden Home & Multnomah Blvd Intersection Safety Project: Community Engagement Report",
+          "publisher": "City of Portland, Oregon",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.portland.gov/sites/default/files/2020-06/sw-garden-home-multnomah-blvd-intersection-public-engagement-report.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_25",
+            "description": "Propose motor-vehicle access restrictions at SW 69th under both design options.",
+            "status": "Proposed",
+            "location": "South leg of SW 69th, Portland, OR",
+            "actors": [
+              "Portland Bureau of Transportation"
+            ],
+            "time": "Design study",
+            "codes": [
+              "A2"
+            ],
+            "questions": [
+              "Workshop participants identified less Waze cut-through as a benefit; city rationale and implementation unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Printed pp. 10, 23"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_26",
+      "reviewStatus": "pending",
+      "codes": [
+        "A5"
+      ],
+      "sources": [
+        {
+          "id": "47084238",
+          "title": "Portland Area Value Pricing Feasibility Analysis: Public Comment Report (May-June 2018)",
+          "publisher": "State of Oregon",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/47084238/portland-area-value-pricing-feasibility-analysis/47983001/view/",
+          "trial": {
+            "id": "PC_TRIAL_50_26",
+            "description": "Name heavy-vehicle restrictions as a mitigation option while asking ODOT for specified and funded responses to diversion onto local streets.",
+            "status": "Municipal mitigation option",
+            "location": "West Linn, OR",
+            "actors": [
+              "City of West Linn"
+            ],
+            "time": "2018 consultation",
+            "codes": [
+              "A5"
+            ],
+            "questions": [
+              "No specific restriction was adopted in this submission."
+            ],
+            "evidence": [
+              {
+                "locator": "ODOT public comment report p. 21"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_27",
+      "reviewStatus": "pending",
+      "codes": [
+        "A4",
+        "A5"
+      ],
+      "sources": [
+        {
+          "id": "48655268",
+          "title": "Route 28 at Chickatawbut Road Intersection Improvements: Public Information Meeting Notes",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mass.gov/doc/meeting-minutes-072319/download",
+          "trial": {
+            "id": "PC_TRIAL_50_27",
+            "description": "Request signs restricting entry to residents at certain hours in response to Waze cut-through.",
+            "status": "Public proposal",
+            "location": "Eager, Harbor View and Sassomon streets, MA",
+            "actors": [
+              "Resident"
+            ],
+            "time": "2019-07-23",
+            "codes": [
+              "A4",
+              "A5"
+            ],
+            "questions": [
+              "MassDOT deferred signage to local partners; no adoption verified."
+            ],
+            "evidence": [
+              {
+                "locator": "MassDOT meeting notes, printed p. 24"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_28",
+      "reviewStatus": "pending",
+      "codes": [
+        "A1"
+      ],
+      "sources": [
+        {
+          "id": "31187426",
+          "title": "Vision Zero Road Safety Audit: Quebec Street Corridor",
+          "publisher": "City of Denver, Colorado",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.denvergov.org/files/assets/public/v/1/vision-zero/documents/rsa_quebec.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_28",
+            "description": "Recommend addressing inappropriate turns where navigation suggests a prohibited southbound left turn.",
+            "status": "Audit recommendation",
+            "location": "Quebec Street and 36th Avenue, Denver, CO",
+            "actors": [
+              "Denver auditors"
+            ],
+            "time": "Audit date to verify",
+            "codes": [
+              "A1"
+            ],
+            "questions": [
+              "Existing restriction supplies the concrete control; correction method and platform update unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Audit printed pp. 44–46, recommendation 48"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_29",
+      "reviewStatus": "pending",
+      "codes": [
+        "C1"
+      ],
+      "sources": [
+        {
+          "id": "3461640",
+          "title": "Go Boston 2030: Transportation Projects and Policies",
+          "publisher": "City of Boston, Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.boston.gov/sites/default/files/file/document_files/2017/03/go_boston_2030_-_7_projects_and_policies_spreads_1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_29",
+            "description": "Combine information from sources such as Waze and live cameras to coordinate traffic signals.",
+            "status": "Proposed",
+            "location": "Boston, MA",
+            "actors": [
+              "Boston Transportation Department"
+            ],
+            "time": "Go Boston 2030",
+            "codes": [
+              "C1"
+            ],
+            "questions": [
+              "PC3519009 carries the same proposal; no deployment verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Smart Signal Corridors, printed p. 176"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_30",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2",
+        "F4"
+      ],
+      "sources": [
+        {
+          "id": "3463864",
+          "title": "Hayward Downtown Specific Plan: A Blueprint for Revitalization",
+          "publisher": "City of Hayward, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.hayward-ca.gov/sites/default/files/documents/DTSP-Final-Adopted-Plan-Code-R.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_30",
+            "description": "Direct Public Works to work with navigation providers to improve access and routing in the plan area.",
+            "status": "Adopted program direction",
+            "location": "Plan area; jurisdiction to verify",
+            "actors": [
+              "City Public Works"
+            ],
+            "time": "2019-04-30",
+            "codes": [
+              "F2",
+              "F4"
+            ],
+            "questions": [
+              "No agreement or route change verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Program C 17, printed p. 5-18 and appendix p. C-9"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_31",
+      "reviewStatus": "pending",
+      "codes": [
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "3787871",
+          "title": "Strategic Agenda for Pedestrian and Bicycle Transportation 2016-2021",
+          "publisher": "City of Little Rock, Arkansas",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/50795/dot_50795_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_31",
+            "description": "Coordinate with private vendors on using crowdsourced pedestrian and bicycle safety and user data to identify travel patterns.",
+            "status": "Planned action",
+            "location": "United States",
+            "actors": [
+              "Federal agency agenda authors"
+            ],
+            "time": "Mid-term agenda",
+            "codes": [
+              "F2"
+            ],
+            "questions": [
+              "Waze is illustrative; no executed agreement documented."
+            ],
+            "evidence": [
+              {
+                "locator": "Federal publication, action T12, printed p. 53"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_32",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "46604708",
+          "title": "MDOT Intelligent Transportation Systems Strategic Plan 2018",
+          "publisher": "State of Michigan",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/TSMO/ITS/MDOT-ITS-Strategic-Plan.pdf?hash=D63BDB398576A20F98523E07A55D9F0E&rev=6783dae4925f450f8d2f1d9f830e9207",
+          "trial": {
+            "id": "PC_TRIAL_50_32",
+            "description": "Pursue API agreements with traveler-information providers including navigation platforms to deliver data to motorists.",
+            "status": "Proposed",
+            "location": "Michigan",
+            "actors": [
+              "Michigan DOT"
+            ],
+            "time": "2018",
+            "codes": [
+              "F1",
+              "F2"
+            ],
+            "questions": [
+              "No executed agreements verified."
+            ],
+            "evidence": [
+              {
+                "locator": "ITS Strategic Plan, action B.3"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_33",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "11722116",
+          "title": "Evaluating Detours for Major Construction in the Era of Real-Time Route Guidance",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/66938/dot_66938_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_33",
+            "description": "Provide daily road and street closure updates to routing providers including Waze during construction.",
+            "status": "Implemented as reported",
+            "location": "I-59/20 project, Birmingham, AL",
+            "actors": [
+              "Alabama DOT",
+              "mapping providers"
+            ],
+            "time": "2019",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "Specific app display and routing effects unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "STRIDE report §1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_34",
+      "reviewStatus": "pending",
+      "codes": [
+        "C4"
+      ],
+      "sources": [
+        {
+          "id": "9977984",
+          "title": "Woodridge Neighborhood Traffic Meeting Summary (March 2017)",
+          "publisher": "City of Bellevue, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-March2MeetingSummary.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_34",
+            "description": "Suggest speed enforcement in the same comment identifying Waze-directed cut-through.",
+            "status": "Public proposal",
+            "location": "Woodridge, Bellevue, WA",
+            "actors": [
+              "Resident"
+            ],
+            "time": "2017-03-02",
+            "codes": [
+              "C4"
+            ],
+            "questions": [
+              "Separate from installed turn restrictions; adoption unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Community meeting summary, printed p. 6"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_35",
+      "reviewStatus": "pending",
+      "codes": [
+        "E3",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "11694690",
+          "title": "AccessPath: A Pedestrian Wayfinding Tool for Users with Disabilities - Phase 1 Final Report",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://rosap.ntl.bts.gov/view/dot/55240/dot_55240_DS1.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_35",
+            "description": "Plan a DDOT-linked user test of accessible pedestrian route recommendations in Washington, DC.",
+            "status": "Planned user test",
+            "location": "Washington, DC",
+            "actors": [
+              "AccessPath project team",
+              "DDOT"
+            ],
+            "time": "Final report FHWA-JPO-21-846",
+            "codes": [
+              "E3",
+              "F2"
+            ],
+            "questions": [
+              "Data collection occurred; user test completion unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "PDF p. 34"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_36",
+      "reviewStatus": "pending",
+      "codes": [
+        "E1"
+      ],
+      "sources": [
+        {
+          "id": "16896181",
+          "title": "Woodridge Traffic Survey: February 2017 Results",
+          "publisher": "City of Bellevue, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-PreMeetingSurveyResults.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_36",
+            "description": "Propose removing neighborhood routing from navigation apps in response to cut-through.",
+            "status": "Public proposal",
+            "location": "Woodridge, Bellevue, WA",
+            "actors": [
+              "Survey respondent"
+            ],
+            "time": "2017-02",
+            "codes": [
+              "E1"
+            ],
+            "questions": [
+              "Public proposal, distinct from later agency requests; uptake unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Woodridge survey export, free-text response 46"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_37",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F2"
+      ],
+      "sources": [
+        {
+          "id": "11717105",
+          "title": "Evaluation of Waze Crowdsourced Data for Rail Safety",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_37",
+            "description": "Collaborate on rail-crossing warnings in Waze.",
+            "status": "Collaboration reported",
+            "location": "Long Island, NY",
+            "actors": [
+              "Long Island Rail Road",
+              "Waze"
+            ],
+            "time": "2018",
+            "codes": [
+              "E4",
+              "F2"
+            ],
+            "questions": [
+              "Local collaboration predates national rollout; effectiveness unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "FRA brief RR 22-02 p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_38",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "11717105",
+          "title": "Evaluation of Waze Crowdsourced Data for Rail Safety",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_38",
+            "description": "Collaborate on rail-crossing warnings in Waze in Georgia.",
+            "status": "Collaboration reported",
+            "location": "Georgia",
+            "actors": [
+              "Norfolk Southern",
+              "Waze"
+            ],
+            "time": "2019",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "Separate railroad, place and year from the Long Island collaboration."
+            ],
+            "evidence": [
+              {
+                "locator": "FRA brief RR 22-02 p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_39",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "11717105",
+          "title": "Evaluation of Waze Crowdsourced Data for Rail Safety",
+          "publisher": "DOT: United States Department of Transportation",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_39",
+            "description": "Roll out rail-crossing alerts nationally in Waze.",
+            "status": "Rollout reported",
+            "location": "United States",
+            "actors": [
+              "Waze"
+            ],
+            "time": "2020-04",
+            "codes": [
+              "E4",
+              "F6"
+            ],
+            "questions": [
+              "Count earlier local collaborations separately from national rollout; effectiveness unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "FRA brief RR 22-02 p. 1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_40",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "13270860",
+          "title": "Draft Minutes",
+          "publisher": "City of Berkeley, California",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-minutes/2023-07-20%20Minutes%20DRAFT%20and%20attachment.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_40",
+            "description": "Suggest sending new street designs to navigation apps so providers can update directions.",
+            "status": "Suggested",
+            "location": "San Pablo Avenue corridor, Berkeley, CA",
+            "actors": [
+              "Berkeley commission discussion participant"
+            ],
+            "time": "2023-07-20",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "No transfer, agency commitment, or provider update verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Draft minutes, San Pablo Avenue Multimodal Corridor Program item"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_41",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "24388018",
+          "title": "Oklahoma Department of Transportation Commission Meeting Minutes, August 2, 2021",
+          "publisher": "State of Oklahoma",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.oklahoma.gov/content/dam/ok/en/odot/about-us/transportation-comission/minutes/2021/tc_minutes-202108.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_41",
+            "description": "Approve SH-375 designation to support consistent routes in mapping and navigation apps.",
+            "status": "Approved",
+            "location": "Indian Nation Turnpike, OK",
+            "actors": [
+              "Oklahoma Transportation Commission"
+            ],
+            "time": "2021-08-02",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "E4 tentative for identifier standardization; app uptake unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Commission minutes, Director's Report"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_42",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "24388018",
+          "title": "Oklahoma Department of Transportation Commission Meeting Minutes, August 2, 2021",
+          "publisher": "State of Oklahoma",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.oklahoma.gov/content/dam/ok/en/odot/about-us/transportation-comission/minutes/2021/tc_minutes-202108.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_42",
+            "description": "Approve SH-4 designation for the Norman Spur to support consistent routes in mapping and navigation apps.",
+            "status": "Approved",
+            "location": "H.E. Bailey Norman Spur, OK",
+            "actors": [
+              "Oklahoma Transportation Commission"
+            ],
+            "time": "2021-08-02",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "Separate facility and designation. App uptake unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Commission minutes, Director's Report"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_43",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "26762123",
+          "title": "Report on Safe Patient Access to Emergency Departments",
+          "publisher": "Commonwealth of Massachusetts",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.mass.gov/doc/december-15-2021-report-on-safe-patient-access-to-emergency-departments-pdf/download",
+          "trial": {
+            "id": "PC_TRIAL_50_43",
+            "description": "Recommend unique emergency-department addresses for GPS navigation where the main hospital address leads to a different entrance.",
+            "status": "Recommended",
+            "location": "Massachusetts hospitals",
+            "actors": [
+              "Massachusetts Department of Public Health"
+            ],
+            "time": "2021-12-15",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "Adoption and data transfer to providers unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Report to the legislature, Wayfinding recommendations, printed p. 9"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_44",
+      "reviewStatus": "pending",
+      "codes": [
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "50779636",
+          "title": "Investigating Factors Influencing Driver Behavior and Compliance with Slow Down, Move Over Laws",
+          "publisher": "AAA Foundation for Traffic Safety",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://content.presspage.com/uploads/2983/73691d63-0a08-45c4-9013-246b9c1c82a4/aaaftsslowdownmoveovertechnicalreportfinal.pdf?10000=",
+          "trial": {
+            "id": "PC_TRIAL_50_44",
+            "description": "Propose adding slow-down or move-over instructions to existing Waze and Google Maps stopped-vehicle alerts.",
+            "status": "Participant proposal",
+            "location": "United States",
+            "actors": [
+              "AAA Foundation study focus group"
+            ],
+            "time": "Study date to verify",
+            "codes": [
+              "F6"
+            ],
+            "questions": [
+              "No platform or agency adoption verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Technical report, printed p. 50"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_45",
+      "reviewStatus": "pending",
+      "codes": [
+        "B1"
+      ],
+      "sources": [
+        {
+          "id": "53312441",
+          "title": "City of Everett Transportation Advisory Committee Meeting Minutes - November 21, 2024",
+          "publisher": "City of Everett, Washington",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.everettwa.gov/AgendaCenter/ViewFile/Minutes/_12192024-2239",
+          "trial": {
+            "id": "PC_TRIAL_50_45",
+            "description": "Close Edgewater Bridge, with the committee subsequently reporting that navigation apps directed drivers to the detour.",
+            "status": "Implemented closure; app detour reported",
+            "location": "Edgewater Bridge, Everett, WA",
+            "actors": [
+              "City of Everett"
+            ],
+            "time": "Closed 2024-10-30",
+            "codes": [
+              "B1"
+            ],
+            "questions": [
+              "No specific app or map editor identified."
+            ],
+            "evidence": [
+              {
+                "locator": "Transportation Advisory Committee minutes, 2024-11-21"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_46",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "26146863",
+          "title": "South Dakota Department of Transportation Annual Report 2024",
+          "publisher": "State of South Dakota",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://dot.sd.gov/media/8ae5fc4f/SDDOT_Annual_Report_2024.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_46",
+            "description": "Enable county and tribal closure and no-travel entries in SD511 for transmission to navigation providers.",
+            "status": "Workflow reported",
+            "location": "South Dakota",
+            "actors": [
+              "South Dakota DOT",
+              "counties and tribes"
+            ],
+            "time": "Winter 2024–25",
+            "codes": [
+              "E4",
+              "F1"
+            ],
+            "questions": [
+              "Actual receipt unverified; related summit material describes this initiative."
+            ],
+            "evidence": [
+              {
+                "locator": "2024 annual report, winter closure response"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_47",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4",
+        "F6"
+      ],
+      "sources": [
+        {
+          "id": "4330276",
+          "title": "Pedestrian Traffic Fatalities by State: Preliminary Data for 2021",
+          "publisher": "GHSA: Governors Highway Safety Association",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://www.ghsa.org/sites/default/files/2025-03/Pedestrian%20Traffic%20Fatalities%20by%20State%20-%202021%20Preliminary%20Data%20%28January-December%29.pdf",
+          "trial": {
+            "id": "PC_TRIAL_50_47",
+            "description": "Deploy digital incident alerts disseminated through Waze.",
+            "status": "Implemented as reported",
+            "location": "Pennsylvania Turnpike",
+            "actors": [
+              "Pennsylvania Turnpike Commission"
+            ],
+            "time": "Reported 2022",
+            "codes": [
+              "E4",
+              "F6"
+            ],
+            "questions": [
+              "PC4330284 repeats the program evidence; effects unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "GHSA report, printed p. 36, and agency corroboration"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_48",
+      "reviewStatus": "pending",
+      "codes": [
+        "F1"
+      ],
+      "sources": [
+        {
+          "id": "57194942",
+          "title": "District of Columbia Plan for Electric Vehicle Infrastructure Deployment",
+          "publisher": "FHWA: Federal Highway Administration",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/57194942/district-of-columbia-plan-for-electric-vehicle-infrastructure-deployment/58093162/view/?search=Waze",
+          "trial": {
+            "id": "PC_TRIAL_50_48",
+            "description": "Plan free release of charging-station data to third parties including Google and Waze.",
+            "status": "Planned",
+            "location": "Washington, DC",
+            "actors": [
+              "District Department of Transportation"
+            ],
+            "time": "Plan date to verify",
+            "codes": [
+              "F1"
+            ],
+            "questions": [
+              "No third-party uptake or routing use verified."
+            ],
+            "evidence": [
+              {
+                "locator": "Printed p. 23, Information Dissemination Regarding Station Availability"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_49",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "26774315",
+          "title": "Crowdsourcing Transportation Systems Data",
+          "publisher": "State of Michigan",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://policycommons.net/artifacts/26774315/crowdsourcing-transportation-systems-data/27674190/view/?search=Waze",
+          "trial": {
+            "id": "PC_TRIAL_50_49",
+            "description": "Use a Waze map-editor account to post closures, incidents and construction, with dissemination to Google Maps.",
+            "status": "Operational practice reported",
+            "location": "Macomb County, MI",
+            "actors": [
+              "Macomb County traffic operations staff"
+            ],
+            "time": "Report date to verify",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "Specific routing outcomes unverified."
+            ],
+            "evidence": [
+              {
+                "locator": "Viewer pp. 43, 61"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PC_TRIAL_50_50",
+      "reviewStatus": "pending",
+      "codes": [
+        "E4"
+      ],
+      "sources": [
+        {
+          "id": "3476004",
+          "title": "Evanston City Council Meeting Agenda - November 28, 2022",
+          "publisher": "City of Evanston, Illinois",
+          "candidate": false,
+          "pdf": "",
+          "original": "https://cityofevanston.civicweb.net/document/90209/Authorization%20to%20enter%20into%20a%20contract%20with%20SP_.pdf?handle=CC4C3EE3C25C41CFB3A7B32FA27CCD65",
+          "trial": {
+            "id": "PC_TRIAL_50_50",
+            "description": "Propose assessing placement of Evanston municipal garages on Waze.",
+            "status": "Bidder proposal",
+            "location": "Evanston, IL",
+            "actors": [
+              "SP+"
+            ],
+            "time": "RFP 22-57",
+            "codes": [
+              "E4"
+            ],
+            "questions": [
+              "The Chicago example does not demonstrate Evanston implementation."
+            ],
+            "evidence": [
+              {
+                "locator": "Agenda attachment, Third Party Applications"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
