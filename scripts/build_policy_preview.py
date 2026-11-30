@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 from urllib.parse import quote, urlsplit
 
 from news_importer.site_navigation import render_site_navigation
+from scripts.sync_policy_measure_review import sync_policy_measure_review
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -71,8 +72,8 @@ def read_trials(data):
 
 def build_measure_review(rows):
     # Use the same code names, categories, and definitions as the Overview's Measures panel.
-    overview = (REPO / "docs/index.html").read_text(encoding="utf-8")
-    payload, _ = json.JSONDecoder().raw_decode(overview.split("let DATA = ", 1)[1])
+    bundle = (REPO / "docs/data/news_site_bundle.js").read_text(encoding="utf-8")
+    payload, _ = json.JSONDecoder().raw_decode(bundle.split("window.NEWS_DASHBOARD_DATA = ", 1)[1])
     panel = payload["measures"]
     instances = {}
     for row in rows:
@@ -271,6 +272,7 @@ def build_public_site(source):
     with TemporaryDirectory() as directory:
         output = Path(directory)
         build_preview(source, output, public=True)
+        sync_policy_measure_review(output)
         for filename in SITE_FILES:
             shutil.copyfile(output / filename, REPO / "docs" / filename)
 

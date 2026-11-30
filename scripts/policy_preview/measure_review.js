@@ -46,6 +46,8 @@ function sourceEvidence(source) {
     trial.description,
     trial.status && "Intervention status: " + trial.status,
     trial.location && "Reported location: " + trial.location,
+    trial.actors?.length && "Actors: " + trial.actors.join(", "),
+    trial.time && "Reported timing: " + trial.time,
     "Source candidate codes: " + trial.codes.join(", "),
   ]) {
     if (value) block.append(element("p", value, "mt-2 break-words text-slate-300"));
@@ -54,7 +56,8 @@ function sourceEvidence(source) {
     const pdf = evidence.pdf_page ?? evidence.page ?? "unknown";
     const printed = evidence.printed_page ? ` (printed p. ${evidence.printed_page})` : "";
     const quote = element("blockquote", "", "mt-2 border-l-2 border-slate-600 pl-3 text-slate-200");
-    quote.append(element("p", evidence.quote), element("cite", `PDF p. ${pdf}${printed}`, "text-xs not-italic text-slate-400"));
+    if (evidence.quote) quote.append(element("p", evidence.quote));
+    quote.append(element("cite", evidence.locator || `PDF p. ${pdf}${printed}`, "text-xs not-italic text-slate-400"));
     block.append(quote);
   }
   if (trial.questions.length) {
