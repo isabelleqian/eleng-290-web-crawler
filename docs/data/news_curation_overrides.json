@@ -454,7 +454,7 @@
   "nexis_urn:contentItem:63ST-04D1-F03R-N3SF-00000-00": {
     "publisher": "International Business Times News",
     "measures": "A1",
-    "url": "https://blog.google/products/maps/3-new-ways-navigate-more-sustainably-maps/"
+    "url": "https://www.ibtimes.com/lower-your-carbon-footprint-google-maps-new-eco-friendly-routing-feature-3310983"
   },
   "nexis_urn:contentItem:6J95-XG13-S8D4-T0J7-00000-00": {
     "relevance_score": 15
@@ -1653,8 +1653,7 @@
     "url": "https://abcnews.com/Technology/story?id=3428247&page=1"
   },
   "nexis_urn:contentItem:5S2H-F8K1-JB20-G3PJ-00000-00": {
-    "final_url": "https://www.cbsnews.com/losangeles/news/residents-finding-their-waze-to-once-hidden-streets-in-la/",
-    "title": "Baxter Street in Los Angeles Plagued by Accidents Due to Navigation Apps",
+    "title": "Los Angeles residents: GPS apps, particularly Waze, creates \"insanity\" on their street",
     "actual_jurisdiction": "Los Angeles, CA",
     "target_location": "Los Angeles, CA",
     "measures": "A1",
