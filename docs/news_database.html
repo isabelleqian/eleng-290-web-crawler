@@ -88,6 +88,11 @@
       </div>
 
       <div class="flex flex-wrap items-center gap-3">
+        <!-- Year Filter Dropdown -->
+        <select id="year-filter" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500 max-w-[160px]">
+          <option value="">All Years</option>
+        </select>
+
         <!-- Place Filter Dropdown -->
         <select id="place-filter" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500 max-w-[210px]">
           <option value="">All Places</option>
@@ -98,6 +103,17 @@
       </div>
     </div>
   </div>
+  <section id="year-chart" aria-labelledby="year-heading" class="max-w-7xl mx-auto mb-4 bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2.5">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div>
+        <h2 id="year-heading" class="text-sm font-semibold text-white">Articles by publication year</h2>
+        <p class="text-xs text-slate-400 mt-0.5">Click any bar to filter the table by year (click again for All Years). Counts reflect active filters.</p>
+      </div>
+      <button type="button" id="year-chart-all-btn" class="hidden px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition">Show All Years</button>
+    </div>
+    <div id="year-bars" class="flex items-end gap-1.5 h-28 pt-5 pb-1 border-b border-slate-800"></div>
+    <div id="year-labels" class="flex gap-1.5 text-[11px] select-none"></div>
+  </section>
   <div class="max-w-7xl mx-auto overflow-x-auto border border-slate-800 rounded-xl bg-slate-950">
     <table class="w-full text-left text-xs table-fixed border-collapse">
       <thead class="bg-slate-950 text-slate-400 uppercase text-[11px] tracking-wider sticky top-0 border-b border-slate-800 z-10">
@@ -119,6 +135,10 @@
     const query = document.getElementById('query');
     const count = document.getElementById('count');
     const placeSelect = document.getElementById('place-filter');
+    const yearSelect = document.getElementById('year-filter');
+    const yearBarsEl = document.getElementById('year-bars');
+    const yearLabelsEl = document.getElementById('year-labels');
+    const yearChartAllBtn = document.getElementById('year-chart-all-btn');
     const govPills = document.querySelectorAll('#gov-pills .gov-pill');
     const topicPills = document.querySelectorAll('#topic-pills .topic-pill');
     const scorePills = document.querySelectorAll('#score-pills .score-pill');
@@ -129,6 +149,12 @@
     let activeScore = '';
     let activeGov = '';
     let activePlace = '';
+    let activeYear = '';
+
+    function extractYear(row) {
+      const m = String(row.date || '').match(/\b(19\d{2}|20\d{2})\b/);
+      return m ? m[1] : '';
+    }
 
     function topicColor(cat) {
       if (!cat) return 'bg-slate-800 text-slate-300 border-slate-700';
@@ -346,9 +372,84 @@
       }
     }
 
+    function renderYearChart(baseList) {
+      if (!yearBarsEl || !yearLabelsEl) return;
+      const allYearsSet = new Set();
+      ROWS.forEach(r => {
+        const y = extractYear(r);
+        if (y) allYearsSet.add(y);
+      });
+      const allYears = Array.from(allYearsSet).sort();
+      const counts = new Map();
+      baseList.forEach(r => {
+        const y = extractYear(r);
+        if (y) counts.set(y, (counts.get(y) || 0) + 1);
+      });
+
+      const maxCnt = Math.max(1, ...allYears.map(y => counts.get(y) || 0));
+      if (yearChartAllBtn) {
+        yearChartAllBtn.classList.toggle('hidden', !activeYear);
+      }
+
+      yearBarsEl.replaceChildren();
+      yearLabelsEl.replaceChildren();
+
+      allYears.forEach((yr, idx) => {
+        const cnt = counts.get(yr) || 0;
+        const isSelected = activeYear === yr;
+        const barHeightPx = cnt > 0 ? Math.max(4, Math.round((76 * cnt) / maxCnt)) : 0;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.title = `${yr}: ${cnt} ${cnt === 1 ? 'article' : 'articles'}`;
+        btn.setAttribute('aria-pressed', String(isSelected));
+        btn.className = 'flex-1 h-full flex flex-col justify-end items-center rounded-t cursor-pointer focus:outline-none hover:bg-slate-800/60 px-0.5';
+        btn.addEventListener('click', () => {
+          activeYear = isSelected ? '' : yr;
+          if (yearSelect) yearSelect.value = activeYear;
+          applyFilter();
+        });
+
+        const countSpan = document.createElement('span');
+        countSpan.textContent = cnt > 0 ? String(cnt) : '';
+        countSpan.className = 'text-[10px] leading-none mb-1 tabular-nums';
+        countSpan.style.color = isSelected ? 'var(--blue)' : 'var(--ink)';
+        if (isSelected) countSpan.style.fontWeight = '700';
+
+        const bar = document.createElement('div');
+        bar.setAttribute('aria-hidden', 'true');
+        bar.style.height = `${barHeightPx}px`;
+        bar.className = 'w-full rounded-t';
+        if (isSelected) {
+          bar.style.backgroundColor = 'var(--gold)';
+          bar.style.boxShadow = '0 0 0 1.5px var(--blue)';
+        } else {
+          bar.style.backgroundColor = 'var(--blue)';
+        }
+
+        btn.append(countSpan, bar);
+        yearBarsEl.appendChild(btn);
+
+        const lbl = document.createElement('div');
+        lbl.className = 'flex-1 text-center truncate tabular-nums';
+        lbl.style.color = isSelected ? 'var(--blue)' : 'var(--ink)';
+        if (isSelected) lbl.style.fontWeight = '700';
+        lbl.textContent = (idx % 2 === 0 || idx === allYears.length - 1 || isSelected) ? ("'" + yr.slice(2)) : '';
+        yearLabelsEl.appendChild(lbl);
+      });
+    }
+
+    if (yearChartAllBtn) {
+      yearChartAllBtn.addEventListener('click', () => {
+        activeYear = '';
+        if (yearSelect) yearSelect.value = '';
+        applyFilter();
+      });
+    }
+
     function applyFilter(triggerHash = true) {
       const needle = query.value.trim().toLowerCase();
-      const list = ROWS.filter(row => {
+      const baseList = ROWS.filter(row => {
         if (activeTopic) {
           if (activeTopic === '__in_scope__') {
             if (row.is_relevant !== 1) return false;
@@ -371,7 +472,9 @@
         }
         return true;
       });
+      const list = activeYear ? baseList.filter(row => extractYear(row) === activeYear) : baseList;
       render(list);
+      renderYearChart(baseList);
       updatePillsUI();
       if (triggerHash) revealHash();
     }
@@ -388,7 +491,9 @@
           activeScore = '';
           activeGov = '';
           activePlace = '';
+          activeYear = '';
           if (placeSelect) placeSelect.value = '';
+          if (yearSelect) yearSelect.value = '';
           query.value = '';
           applyFilter(false);
           row = document.getElementById(id);
@@ -439,6 +544,10 @@
       }
       if (p.has('gov')) activeGov = p.get('gov');
       if (p.has('place')) activePlace = p.get('place');
+      if (p.has('year')) {
+        activeYear = p.get('year');
+        if (yearSelect) yearSelect.value = activeYear;
+      }
       applyFilter(false);
     }
 
@@ -475,6 +584,36 @@
 
     populatePlaceDropdown();
 
+    function populateYearDropdown() {
+      if (!yearSelect) return;
+      const currentVal = yearSelect.value;
+      yearSelect.replaceChildren();
+      const defaultOpt = document.createElement('option');
+      defaultOpt.value = '';
+      defaultOpt.textContent = 'All Years';
+      yearSelect.appendChild(defaultOpt);
+
+      const yearCounts = new Map();
+      ROWS.forEach(r => {
+        const yr = extractYear(r);
+        if (yr) yearCounts.set(yr, (yearCounts.get(yr) || 0) + 1);
+      });
+      const sortedYears = Array.from(yearCounts.keys()).sort((a, b) => b.localeCompare(a));
+      sortedYears.forEach(yr => {
+        const opt = document.createElement('option');
+        opt.value = yr;
+        opt.textContent = yr + ' (' + yearCounts.get(yr) + ')';
+        if (yr === currentVal) opt.selected = true;
+        yearSelect.appendChild(opt);
+      });
+      yearSelect.addEventListener('change', () => {
+        activeYear = yearSelect.value;
+        applyFilter();
+      });
+    }
+
+    populateYearDropdown();
+
     if (resetBtn) {
       resetBtn.addEventListener('click', () => {
         activeTopic = '';
@@ -482,8 +621,10 @@
         activeScore = '';
         activeGov = '';
         activePlace = '';
+        activeYear = '';
         query.value = '';
         if (placeSelect) placeSelect.value = '';
+        if (yearSelect) yearSelect.value = '';
         window.history.replaceState(null, '', window.location.pathname);
         updatePillsUI();
         applyFilter();

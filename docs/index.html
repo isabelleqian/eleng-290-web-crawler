@@ -263,6 +263,21 @@
             </div>
           </div>
 
+          <!-- Article Distribution Bar Chart -->
+          <div id="timeline-barchart-card" class="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-semibold text-white">Articles by publication year</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Click any year to filter the map &amp; leaderboard (click again for All Years).</p>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <button type="button" id="barchart-all-btn" onclick="selectYearFromBar(DATA.all_years.length)" class="hidden px-2.5 py-1 rounded-md border border-slate-700 bg-slate-800 hover:bg-slate-700 text-slate-200 transition">Show All</button>
+              </div>
+            </div>
+            <div id="year-bars" class="flex items-end gap-1.5 h-32 pt-5 pb-1 border-b border-slate-300"></div>
+            <div id="year-labels" class="flex gap-1.5 text-[11px] select-none"></div>
+          </div>
+
         </div>
 
       </div>
@@ -1294,6 +1309,7 @@
       renderLeaderboard();
       updateSelectedEraCard();
       updateNationwideHud();
+      renderTimelineBarChart();
 
       document.getElementById('json-file-input').addEventListener('change', handleFileUpload);
     }
@@ -1333,7 +1349,83 @@
       updateNationwideHud();
       renderMap();
       renderLeaderboard();
+      renderTimelineBarChart();
       if (selectedLocation) selectLocation(selectedLocation, false);
+    }
+
+    function selectYearFromBar(idx) {
+      const targetIdx = (idx === activeYearIndex && idx < DATA.all_years.length)
+        ? DATA.all_years.length
+        : idx;
+      const slider = document.getElementById('timeline-slider');
+      if (slider) slider.value = targetIdx;
+      onTimelineChange(targetIdx);
+    }
+
+    function renderTimelineBarChart() {
+      const barsEl = document.getElementById('year-bars');
+      const labelsEl = document.getElementById('year-labels');
+      const allBtn = document.getElementById('barchart-all-btn');
+      if (!barsEl || !labelsEl || !DATA || !Array.isArray(DATA.all_years)) return;
+
+      const yearCounts = DATA.all_years.map(yr => {
+        let cnt = (DATA.nationwide && DATA.nationwide.years && DATA.nationwide.years[yr]) || 0;
+        (DATA.locations || []).forEach(loc => {
+          if (loc.years && loc.years[yr]) cnt += loc.years[yr];
+        });
+        return { yr, cnt };
+      });
+
+      const maxCnt = Math.max(1, ...yearCounts.map(d => d.cnt));
+      const activeYear = getActiveYear();
+      if (allBtn) {
+        allBtn.classList.toggle('hidden', activeYear === 'ALL');
+      }
+
+      barsEl.innerHTML = '';
+      labelsEl.innerHTML = '';
+
+      yearCounts.forEach((d, idx) => {
+        const isSelected = activeYear === d.yr;
+        const isIncluded = activeYear === 'ALL' || isSelected || (isCumulativeMode && d.yr <= activeYear);
+        const barHeightPx = d.cnt > 0 ? Math.max(4, Math.round((84 * d.cnt) / maxCnt)) : 0;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.title = `${d.yr}: ${d.cnt} ${d.cnt === 1 ? 'article' : 'articles'}`;
+        btn.setAttribute('aria-pressed', String(isSelected));
+        btn.onclick = () => selectYearFromBar(idx);
+        btn.className = 'flex-1 h-full flex flex-col justify-end items-center rounded-t cursor-pointer focus:outline-none hover:bg-slate-200/60 px-0.5';
+
+        const countSpan = document.createElement('span');
+        countSpan.textContent = d.cnt > 0 ? String(d.cnt) : '';
+        countSpan.className = 'text-[10px] leading-none mb-1 tabular-nums';
+        countSpan.style.color = isSelected ? 'var(--blue)' : 'var(--ink)';
+        if (isSelected) countSpan.style.fontWeight = '700';
+
+        const bar = document.createElement('div');
+        bar.setAttribute('aria-hidden', 'true');
+        bar.style.height = `${barHeightPx}px`;
+        bar.className = 'w-full rounded-t';
+        if (isSelected) {
+          bar.style.backgroundColor = 'var(--gold)';
+          bar.style.boxShadow = '0 0 0 1.5px var(--blue)';
+        } else if (isIncluded) {
+          bar.style.backgroundColor = 'var(--blue)';
+        } else {
+          bar.style.backgroundColor = '#cbd5e1';
+        }
+
+        btn.append(countSpan, bar);
+        barsEl.appendChild(btn);
+
+        const lbl = document.createElement('div');
+        lbl.className = 'flex-1 text-center truncate tabular-nums';
+        lbl.style.color = isSelected ? 'var(--blue)' : 'var(--ink)';
+        if (isSelected) lbl.style.fontWeight = '700';
+        lbl.textContent = (idx % 2 === 0 || idx === yearCounts.length - 1 || isSelected) ? ("'" + d.yr.slice(2)) : '';
+        labelsEl.appendChild(lbl);
+      });
     }
 
     function toggleCumulativeMode() {
@@ -1344,6 +1436,7 @@
         : 'bg-slate-800 text-slate-300 border border-slate-700 text-xs px-3 py-1.5 rounded-lg transition font-medium';
       renderMap();
       renderLeaderboard();
+      renderTimelineBarChart();
     }
 
     function togglePlayTimeline() {
