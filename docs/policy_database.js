@@ -178,8 +178,8 @@ async function main() {
       console.warn("Failed to parse embedded policy data, falling back to fetch", e);
     }
   }
-  if (!all) {
-    const response = await fetch("data/policy_screening.json");
+  if (!all || !all.some(row => Object.hasOwn(row, "hasExtractedMeasure"))) {
+    const response = await fetch("data/policy_screening.json?v=extracted-documents-1");
     if (!response.ok) throw new Error("Policy dataset could not be loaded");
     all = await response.json();
   }
