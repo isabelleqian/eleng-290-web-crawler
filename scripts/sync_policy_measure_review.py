@@ -32,12 +32,21 @@ def sync_policy_measure_review(site):
             "id": row["measure_instance_id"],
             "description": row["description"],
             "status": row["status"],
-            "location": row["location"],
+            "location": row["location"] or "",
             "actors": row["actors"],
             "time": row["time"],
             "codes": row["codes"],
             "questions": [row["missing_information"]],
-            "evidence": [{"locator": row["evidence"]["locator"]}],
+            "evidence": [{"locator": row["evidence"]["locator"]}] + [
+                {
+                    "locator": (
+                        f"PC {source['document_id']} · {source['locator']}"
+                        if source.get("document_id") else source["locator"]
+                    ),
+                    "source_url": source["source_url"],
+                }
+                for source in row["evidence"].get("related", [])
+            ],
         }
         instances.append({
             "id": trial["id"],

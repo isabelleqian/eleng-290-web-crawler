@@ -1,0 +1,125 @@
+[
+  {
+    "document_id": "11706480",
+    "measure_instance_id": "PC_CAND_20261201_40",
+    "description": "Rutgers field-tested a paratransit driver interface with Google Maps route guidance as part of a passenger pickup notification prototype.",
+    "actors": [
+      "Rutgers CAIT research team"
+    ],
+    "location": "Essex County, New Jersey",
+    "time": null,
+    "status": "field-tested prototype",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "CAIT-UTC-069 PDF pp. 3 and 8, route guidance and field test",
+      "source_url": "https://cait.rutgers.edu/wp-content/uploads/2018/05/cait-utc-069-final_0.pdf"
+    },
+    "missing_information": "Regular service adoption and any change to Google's routing criteria are unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "63424119",
+    "measure_instance_id": "PC_CAND_20261201_41",
+    "description": "BikeBR v3 offered bicycle trip planning with origins, destinations, optional waypoints, and turn-by-turn directions.",
+    "actors": [
+      "BikeBR project; operator to verify"
+    ],
+    "location": "Baton Rouge, Louisiana",
+    "time": "Documented July 2014",
+    "status": "available as described in user guide",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "BikeBR v3 guide, Custom Route, PDF p. 9, figure 5",
+      "source_url": "https://www.brla.gov/DocumentCenter/View/2578/BikeBR-User-Guide-PDF#page=9"
+    },
+    "missing_information": "Verify exact launch date, system operator and current availability.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10873959",
+    "measure_instance_id": "PC_CAND_20261201_42",
+    "description": "Bellevue submitted repeated Google Maps requests to reflect pilot turn restrictions.",
+    "actors": [
+      "City of Bellevue",
+      "Google Maps (recipient)"
+    ],
+    "location": "Bellevue, Washington",
+    "time": "By 2017-09-28",
+    "status": "requests submitted; update not yet reflected",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "September 28 meeting summary, PDF p. 2",
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/NTMC%20Mtg%2010%20-%20Summary092817.pdf#page=2"
+    },
+    "missing_information": "Waze already reflected the restrictions but this source does not establish who updated it. Check restriction locations and any overlap with prior Bellevue correction candidates before merging.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "20761370",
+    "measure_instance_id": "PC_CAND_20261201_43",
+    "description": "Los Gatos staff reported that VIMOC provided Waze access to data from the Montebello parking pilot after earlier municipal discussions with Waze about parking technology.",
+    "actors": [
+      "VIMOC",
+      "Waze",
+      "Town of Los Gatos (project context)"
+    ],
+    "location": "Montebello area, Los Gatos, California",
+    "time": "By 2016-04-14",
+    "status": "data access reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "April 14 minutes, p. 3, item 6; March 17 source documents discussions only",
+      "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/04142016-743#page=3",
+      "related": [
+        {
+          "document_id": "20761370",
+          "locator": "March 17 minutes p. 2, item B.6, ongoing discussions",
+          "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/_03172016-713"
+        }
+      ]
+    },
+    "missing_information": "F1 provisional pending clarification of municipal role. Exact fields, transfer mechanism and use in routing unverified. April minutes say the pilot had expired.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10796079",
+    "measure_instance_id": "PC_CAND_20261201_44",
+    "description": "Pasadena Heritage supported the Local Mobility Analysis update, citing app-directed cut-through. The city staff proposal would add neighborhood intrusion and cut-through analysis to development review.",
+    "actors": [
+      "Pasadena Heritage (commenter)",
+      "City of Pasadena Department of Transportation (staff proposer)"
+    ],
+    "location": "Pasadena, California",
+    "time": "2021",
+    "status": "staff proposal with public support; adoption unverified",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "source_url": "https://www.cityofpasadena.net/commissions/wp-content/uploads/sites/31/2021-12-08-Planning-Commission-4.-Transportation-Impact-Study-Guidelines-Update.pdf#page=5",
+      "related": [
+        {
+          "source_url": "https://policycommons.net/artifacts/10796079/flores-alejandra/11673834/view/",
+          "locator": "October 28 Pasadena Heritage letter",
+          "document_id": "10796079"
+        },
+        {
+          "source_url": "https://policycommons.net/artifacts/10861481/flores-alejandra/11739374/view/",
+          "locator": "Same letter in companion packet",
+          "document_id": "10861481"
+        }
+      ],
+      "locator": "Pasadena Local Mobility Analysis Update, December 8, 2021, printed pp. 5–6"
+    },
+    "missing_information": "The app connection is from the commenter. Verify final adoption and whether the adopted method tests app-induced routing specifically. The same letter is one item of evidence.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

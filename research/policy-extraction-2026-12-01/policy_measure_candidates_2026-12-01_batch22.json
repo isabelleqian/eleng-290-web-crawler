@@ -1,0 +1,82 @@
+[
+  {
+    "document_id": "10138175",
+    "measure_instance_id": "PC_CAND_20261201_110",
+    "description": "A Woodridge committee meeting recorded a suggestion to install an all-way stop at 128th Avenue SE and SE 26th Place.",
+    "actors": [
+      "Woodridge committee participants"
+    ],
+    "location": "Bellevue, Washington",
+    "time": "2017 committee meeting",
+    "status": "suggested",
+    "codes": [
+      "C2"
+    ],
+    "evidence": {
+      "locator": "Meeting 1 summary, pp. 3–5",
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Summary.pdf"
+    },
+    "missing_information": "Staff identified app-directed diversion at project level. The suggestion is not expressly linked to it and adoption is unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10115984",
+    "measure_instance_id": "PC_CAND_20261201_111",
+    "description": "The Aragon High School travel plan proposed targeted enforcement and radar monitoring in response to a set of school traffic concerns that included increased navigation-app traffic.",
+    "actors": [
+      "San Mateo school travel planning team"
+    ],
+    "location": "Aragon High School, San Mateo, California",
+    "time": "December 2016 draft",
+    "status": "proposed; app nexus at program level",
+    "codes": [
+      "C4"
+    ],
+    "evidence": {
+      "locator": "Draft plan, printed p. 16 and action matrix",
+      "source_url": "https://www.cityofsanmateo.org/DocumentCenter/View/51272"
+    },
+    "missing_information": "Verify enforcement target and separate monitoring from enforcement when implementation evidence allows. No demonstrated app-specific targeting.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "58814451",
+    "measure_instance_id": "PC_CAND_20261201_112",
+    "description": "The I-684/I-84 corridor study recommended real-time traveler information to help reduce local-road diversion.",
+    "actors": [
+      "I-684/I-84 corridor study team"
+    ],
+    "location": "I-684/I-84 corridor",
+    "time": null,
+    "status": "study recommendation",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Study PDF pp. 7 and 19–20",
+      "source_url": "https://policycommons.net/artifacts/58814451/interstate-684-i-684-interstate-84-i-84-transportation-corridor-study-findings-report/59712581/view/?search=diversion"
+    },
+    "missing_information": "Apps were one of several identified diversion factors. Delivery channel and implementation unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11704609",
+    "measure_instance_id": "PC_CAND_20261201_113",
+    "description": "A TDOT research report proposed using Waze incident patterns to inform freeway service patrol timing and placement around Nashville.",
+    "actors": [
+      "TDOT research team"
+    ],
+    "location": "Nashville area, Tennessee",
+    "time": null,
+    "status": "research scenario; deployment unverified",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "RES2019-10, printed pp. 42–43, figure 4-26",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/66928/dot_66928_DS1.pdf"
+    },
+    "missing_information": "The proposed operational use of the feed remains unverified. Compare with the related rural patrol proposal in RES2019-11 before final counting.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

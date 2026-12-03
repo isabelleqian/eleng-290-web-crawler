@@ -1,0 +1,240 @@
+[
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_23",
+    "description": "FHWA identifies Florida as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Florida state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Florida",
+    "time": "FDOT collaboration reported in 2014; two-way agreement date unverified",
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf",
+      "related": [
+        {
+          "document_id": "11735899",
+          "locator": "Comparative state agency inventory, Florida DOT row; Waze collaboration reported in 2014",
+          "source_url": "https://rosap.ntl.bts.gov/view/dot/32726/dot_32726_DS1.pdf"
+        }
+      ]
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_24",
+    "description": "FHWA identifies Pennsylvania as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Pennsylvania state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Pennsylvania",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_25",
+    "description": "FHWA identifies Oregon as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Oregon state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Oregon",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_26",
+    "description": "FHWA identifies New York as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "New York state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "New York",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_27",
+    "description": "FHWA identifies California as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "California state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "California",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_28",
+    "description": "FHWA identifies Utah as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Utah state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Utah",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_29",
+    "description": "FHWA identifies Massachusetts as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Massachusetts state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Massachusetts",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_30",
+    "description": "FHWA identifies Maine as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Maine state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Maine",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_31",
+    "description": "FHWA identifies Vermont as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Vermont state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Vermont",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_32",
+    "description": "FHWA identifies New Hampshire as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "New Hampshire state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "New Hampshire",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11740264",
+    "measure_instance_id": "PC_CAND_20261201_33",
+    "description": "FHWA identifies Iowa as a participant in a two-way traffic data-sharing partnership with Waze.",
+    "actors": [
+      "Iowa state transportation agency; exact signatory to verify",
+      "Waze"
+    ],
+    "location": "Iowa",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+    },
+    "missing_information": "Verify agreement terms, signatories, dates and data types. The multi-state list does not establish a specific weather data feed or a change in route recommendations.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

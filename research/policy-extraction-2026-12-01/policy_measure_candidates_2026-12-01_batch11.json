@@ -1,0 +1,104 @@
+[
+  {
+    "document_id": "11696599",
+    "measure_instance_id": "PC_CAND_20261201_45",
+    "description": "VTrans deployed the Go! Vermont OpenTripPlanner with flexible transit options surfaced in origin-to-destination itineraries.",
+    "actors": [
+      "Vermont Agency of Transportation"
+    ],
+    "location": "Vermont",
+    "time": null,
+    "status": "deployed and evaluated",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "FTA Report 0185, executive summary and flexible-transit comparison, PDF pp. 12, 26",
+      "source_url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2021-02/FTA-Report-No-0185_0.pdf#page=12"
+    },
+    "missing_information": "Google Maps was a comparator. Verify the launch date separately.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11895956",
+    "measure_instance_id": "PC_CAND_20261201_46",
+    "description": "The regional planning study proposed exploring integration with navigation apps to direct truck drivers to appropriate clean-fuel stations.",
+    "actors": [
+      "New York Metropolitan Transportation Council (study sponsor)"
+    ],
+    "location": "New York metropolitan planning region",
+    "time": null,
+    "status": "exploratory proposal",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "NYMTC Task 5D technical memorandum, app integration recommendation",
+      "source_url": "https://www.nymtc.org/sites/default/files/rfp/Task%205D%20Tech%20Memo.pdf"
+    },
+    "missing_information": "Provider, data mechanism, commitment and implementation unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "19024997",
+    "measure_instance_id": "PC_CAND_20261201_47",
+    "description": "Aquabella wildfire preparedness guidance gives project-specific evacuation routes and directs occupants to follow official instructions instead of relying on apps that could route toward fire.",
+    "actors": [
+      "Aquabella project planning team",
+      "Evacuating occupants (audience)"
+    ],
+    "location": "Aquabella project, Moreno Valley, California",
+    "time": null,
+    "status": "published planning guidance; activation unverified",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Specific Plan Update Appendix N, Wildfire Preparedness Quick Reference, printed p. 1",
+      "source_url": "https://moval.gov/cdd/pdfs/projects/aquabella/AppN.pdf"
+    },
+    "missing_information": "Verify approving authority and adoption. No app data updates or actual evacuation use established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "20359307",
+    "measure_instance_id": "PC_CAND_20261201_48",
+    "description": "The Wiley Canyon evacuation plan identifies project evacuation routes and directs occupants to follow authorities and avoid app routing that could lead toward fire.",
+    "actors": [
+      "Dudek (plan preparer)",
+      "Evacuating occupants (audience)"
+    ],
+    "location": "Wiley Canyon project, California",
+    "time": "2024-02 plan",
+    "status": "documented preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Wiley Canyon wildfire evacuation plan, printed p. 1",
+      "source_url": "https://files.ceqanet.lci.ca.gov/277395-2/attachment/qSaFAeZW8VLWK_hn67jvzwJWHSCmyYATVlQyvOeQa2ZOPuMge9KvHxwmqr0lkG78e1G33OVVp9-lcquR0"
+    },
+    "missing_information": "Verify adoption and use in a real evacuation. No evidence of a feed to routing apps.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "36514387",
+    "measure_instance_id": "PC_CAND_20261201_49",
+    "description": "The Green Hills Ranch II draft plan assigns evacuation education to the HOA and advises residents to avoid app guidance that could direct them toward a wildfire.",
+    "actors": [
+      "Green Hills Ranch II HOA (proposed education lead)"
+    ],
+    "location": "Green Hills Ranch II, San Diego County, California",
+    "time": "2023-12 draft",
+    "status": "draft preparedness action",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Green Hills Ranch II Wildfire Evacuation Plan, printed p. 10",
+      "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/GreenhillsRanch/Greenhills-Wildfire-Evac-Plan-Dec-2023.pdf"
+    },
+    "missing_information": "Verify adoption and delivery of education. Routing platform involvement is unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

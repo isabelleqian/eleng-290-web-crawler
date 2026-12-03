@@ -1,0 +1,98 @@
+[
+  {
+    "document_id": "11059940",
+    "measure_instance_id": null,
+    "related_measure_id": "PC_CAND_20261201_39",
+    "status": "companion evidence reviewed",
+    "codes": [],
+    "evidence": {
+      "locator": "May 2018 2C agenda, public outreach lists Waze. This corroborates program context but does not establish feed deployment.",
+      "source_url": "https://policycommons.net/artifacts/11059940/2c-advisory-committee-agenda-may-24-2018-1030-1130-am/11938605/view/"
+    },
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "16632105",
+    "measure_instance_id": null,
+    "related_measure_id": "PC_CAND_20261201_13",
+    "status": "companion evidence reviewed",
+    "codes": [],
+    "evidence": {
+      "locator": "GHSA 2023 preliminary report, printed p. 38. Program-level evidence of digital alerts as a grant use; individual states and app delivery not established.",
+      "source_url": "https://www.ghsa.org/sites/default/files/2024-11/2023%20Pedestrian%20Traffic%20Fatalities%20by%20State.pdf"
+    },
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "27714137",
+    "measure_instance_id": null,
+    "related_measure_id": "PC_CAND_20261201_93",
+    "status": "companion evidence reviewed",
+    "codes": [],
+    "evidence": {
+      "locator": "State annual report is companion corroboration for SD511 county and tribal closure updates. Exact indexed summit slides remain unverified.",
+      "source_url": "https://dot.sd.gov/inside-sddot/media/press-releases/2024-sddot-annual-report/"
+    },
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "4662804",
+    "measure_instance_id": null,
+    "related_measure_id": "PILOT_MI_003",
+    "status": "companion evidence reviewed",
+    "codes": [],
+    "evidence": {
+      "locator": "CMAP strategy paper, Kentucky example and footnote 62, corroborates Kentucky–Waze data exchange.",
+      "source_url": "https://cmap.illinois.gov/wp-content/uploads/Climate-Resilience-Strategy-Paper.pdf"
+    },
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "21075093",
+    "measure_instance_id": null,
+    "related_measure_id": "PILOT_MI_006",
+    "status": "companion evidence reviewed",
+    "codes": [],
+    "evidence": {
+      "locator": "GovLab Waze case, Noe Veloso passage. Supports commute-hour turn restrictions in Fremont generally; exact intersection correspondence unverified.",
+      "source_url": "https://thegovlab.org/static/files/publications/social-media-data.pdf"
+    },
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "24258704",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Survey report PDF pp. 34 and 42",
+      "source_url": "https://policycommons.net/artifacts/24258704/2021-oregon-tsap-stakeholder-survey-summary/25158581/view/"
+    },
+    "missing_information": "The respondent identifies app-directed truck traffic and asks ODOT to regulate platforms and stop truck drivers. No specific regulatory instrument, platform change, or enforcement mechanism is proposed in the reviewed response.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "53161472",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Consultation PDF p. 4, Arborview response",
+      "source_url": "https://policycommons.net/artifacts/53161472/community-feedback-on-healthy-streets-program-in-ann-arbor/54059965/view/?search=Waze"
+    },
+    "missing_information": "Respondent selects Make No Changes and reports near misses involving app-related cut-through. No distinct affirmative intervention is described.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "10116972",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Indexed meeting PDF pp. 18–19",
+      "source_url": "https://policycommons.net/artifacts/10116972/city-of-rockville-planning-commission/11022017/view/"
+    },
+    "missing_information": "The street extension proposal and testimony about existing app-era cut-through are documented. The reviewed passages do not show that the extension was designed to redirect app-driven traffic.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  }
+]

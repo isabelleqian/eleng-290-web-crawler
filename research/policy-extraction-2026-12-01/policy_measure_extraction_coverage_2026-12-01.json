@@ -1,0 +1,3437 @@
+[
+  {
+    "document_id": "10022877",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_55",
+        "locator": "2019 Midyear Construction Guide, PDF p. 1, Improving Denton",
+        "source_url": "https://www.cityofdenton.com/ArchiveCenter/ViewFile/Item/619"
+      }
+    ]
+  },
+  {
+    "document_id": "10024725",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Old Auburn Road plan, p. 8, diversion and StreetLight data",
+        "source_url": "https://www.citrusheights.net/DocumentCenter/View/14152/Old-Auburn-Road-Complete-Street-Plan"
+      }
+    ]
+  },
+  {
+    "document_id": "10029073",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_72",
+        "locator": "Meeting 8 summary, PDF p. 3",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/NTMC-Summary-Mtg8-041017.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10036611",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_13",
+        "locator": "2021 Year in Review, PDF p. 5",
+        "source_url": "https://policycommons.net/artifacts/10036611/allegheny-county-department-of-public-works/10941656/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10037296",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_60",
+        "locator": "Council packet, printed attachment p. 10",
+        "source_url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2023-11-14%20Special%20Agenda%20Packet%20-%20Council.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10078777",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_119",
+        "locator": "Kickoff deck slides 14–20",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_120",
+        "locator": "Kickoff deck slides 14–20",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10079237",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_65",
+        "locator": "Area 2 consultation, PDF p. 43, comment 3495",
+        "source_url": "https://policycommons.net/artifacts/10079237/area-2/10984282/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10101307",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_56",
+        "locator": "2021 draft, CE 6.1.X3, earlier policy text",
+        "source_url": "https://www.newportbeachca.gov/PLN/General_Plan_Update/Circulation_Element/2021DRAFT_Circulation_%20Element.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10102074",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Project or event notice, detour instructions and Waze referral",
+        "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/chapter90contract16/massaveroadwaymillingpavingoperations82615.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10115984",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch22.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_111",
+        "locator": "Draft plan, printed p. 16 and action matrix",
+        "source_url": "https://www.cityofsanmateo.org/DocumentCenter/View/51272"
+      }
+    ]
+  },
+  {
+    "document_id": "10116972",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Indexed meeting PDF pp. 18–19",
+        "source_url": "https://policycommons.net/artifacts/10116972/city-of-rockville-planning-commission/11022017/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10138175",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch22.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_110",
+        "locator": "Meeting 1 summary, pp. 3–5",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Summary.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10149951",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_114",
+        "locator": "Appendix B, printed p. B-15",
+        "source_url": "https://www.portland.gov/transportation/rose-lanes/documents/appendix-b-open-ended-comments/download"
+      }
+    ]
+  },
+  {
+    "document_id": "10157203",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_21",
+        "locator": "Adopted Circulation Element CE 6.1.6",
+        "source_url": "https://www.newportbeachca.gov/home/showpublisheddocument/72126/637969491946670000"
+      }
+    ]
+  },
+  {
+    "document_id": "10208456",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice pp. 1–2",
+        "source_url": "https://policycommons.net/artifacts/10208456/by-studying-our-road-closure-list-and-alternate/11113501/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10277814",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_04",
+        "locator": "Parking guide, PDF p. 1",
+        "source_url": "https://www.a2gov.org/media/35gd0psx/vetsparkingguide.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "document_id": "10424156",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_18",
+        "locator": "Project Q&A, PDF p. 2, questions 6–7",
+        "source_url": "https://www.portland.gov/transportation/pbot-projects/documents/lincoln-harrison-greenway-rna-question-and-answer/download#page=2"
+      }
+    ]
+  },
+  {
+    "document_id": "10442489",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch19.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_96",
+        "locator": "2019 public involvement summary, PDF p. 4",
+        "source_url": "https://policycommons.net/artifacts/10442489/2019-public-involvement-summary-report/11347534/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10444919",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_115",
+        "locator": "Meeting packet, PDF p. 22, April 27 annotated map input",
+        "source_url": "https://policycommons.net/artifacts/10444919/may-11-neighborhood-traffic-mitigation-committee-meeting-1/11349964/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10460798",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_25",
+        "locator": "Printed pp. 10, 23",
+        "source_url": "https://www.portland.gov/sites/default/files/2020-06/sw-garden-home-multnomah-blvd-intersection-public-engagement-report.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10622562",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "exploratory_measure_extraction.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PILOT_MI_002",
+        "locator": "Meeting 3 summary, proposed SE 32nd Street restriction and possible SE 30th Street support",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC3Summary.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10651523",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_66",
+        "locator": "Woodridge feedback log, row 20",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2018-CommentLog.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10789221",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_67",
+        "locator": "Task 5 content, viewer p. 49",
+        "source_url": "https://policycommons.net/artifacts/10789221/task-4/11666976/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10796079",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_44",
+        "locator": "Pasadena Local Mobility Analysis Update, December 8, 2021, printed pp. 5–6",
+        "source_url": "https://www.cityofpasadena.net/commissions/wp-content/uploads/sites/31/2021-12-08-Planning-Commission-4.-Transportation-Impact-Study-Guidelines-Update.pdf#page=5"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_44",
+        "locator": "October 28 Pasadena Heritage letter",
+        "source_url": "https://policycommons.net/artifacts/10796079/flores-alejandra/11673834/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10801564",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Project or event notice, detour instructions and Waze referral",
+        "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/alewifesewerseparation/2017projectwideupdates/170302_cam004springeventspostcard.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10802364",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_61",
+        "locator": "Correspondence viewer p. 35, March 7, 2018 city reply",
+        "source_url": "https://policycommons.net/artifacts/10802364/from/11680119/view/?search=Waze"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_62",
+        "locator": "Correspondence viewer p. 35, March 7, 2018 city reply",
+        "source_url": "https://policycommons.net/artifacts/10802364/from/11680119/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "10808465",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "exploratory_measure_extraction.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PILOT_MI_002",
+        "locator": "May 2018 open house proposed turn restrictions and anticipated navigation-app recognition",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge-May2018-OpenHouseBoards.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "10861481",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_44",
+        "locator": "Same letter in companion packet",
+        "source_url": "https://policycommons.net/artifacts/10861481/flores-alejandra/11739374/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "10867904",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Questionnaire export, viewer p. 2",
+        "source_url": "https://policycommons.net/artifacts/10867904/city-of-bellevue-woodridge-traffic-changes-community-feedback/11745797/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "10873959",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_42",
+        "locator": "September 28 meeting summary, PDF p. 2",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/NTMC%20Mtg%2010%20-%20Summary092817.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "document_id": "11059940",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PC_CAND_20261201_39",
+        "locator": "May 2018 2C agenda, public outreach lists Waze. This corroborates program context but does not establish feed deployment.",
+        "source_url": "https://policycommons.net/artifacts/11059940/2c-advisory-committee-agenda-may-24-2018-1030-1130-am/11938605/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "11064169",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Indexed Meeting 2 packet, matched appraisal of local-access signs; city summary and tool exercise available",
+        "source_url": "https://policycommons.net/artifacts/11064169/woodridge-neighborhood-traffic-committee-meeting-2/11942978/"
+      }
+    ]
+  },
+  {
+    "document_id": "11093833",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch21.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_108",
+        "locator": "Indexed matched passages addressing persons and visitors; county CEQA appendix is a companion link",
+        "source_url": "https://policycommons.net/artifacts/11093833/draft-conceptual-wildland-fire-evacuation-plan-for-the-rancho-guejito-wine-tasting-and-event-venue-county-of-san-diego-plannning-and-development-services-rancho-guejito-17224-san-pasqual-valley-road-april-2020/11972642/view/?search=%22navigation%20apps%22"
+      }
+    ]
+  },
+  {
+    "document_id": "11121100",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch21.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_107",
+        "locator": "County-hosted plan PDF p. 5; matching indexed warning",
+        "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/OBR/Updated-New/Conceptual%20%20Wildland%20Fire%20Evacuation%20Plan.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "document_id": "11135721",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_103",
+        "locator": "Directors' meeting addendum, PDF p. 6",
+        "source_url": "https://policycommons.net/artifacts/11135721/in-lieu-of-directors-meeting-addendum/12014687/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "11271878",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch21.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_106",
+        "locator": "County draft, PDF pp. 5 and 47",
+        "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/PC/180511/2-Valiano/Evacuation%20Plan.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "document_id": "11683352",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch04.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_17",
+        "locator": "FHWA report chapter 2, RITIS Waze data integration use case and figure 5",
+        "source_url": "https://ops-dr.fhwa.dot.gov/publications/fhwahop18084/ch2.htm"
+      }
+    ]
+  },
+  {
+    "document_id": "11683978",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch03.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_15",
+        "locator": "FHWA-JPO-19-771, printed pp. 36–37, Figures 10–13",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/44056/dot_44056_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11686880",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_05",
+        "locator": "BDV-24-977-22 §2.4.5.2, printed p. 90",
+        "source_url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdv24-977-22-rpt.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11687390",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch04.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_18",
+        "locator": "USDOT archived report, PDF p. 5, Introduction",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/56823/dot_56823_DS1.pdf#page=5"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch04.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_19",
+        "locator": "USDOT archived report, PDF p. 5, Introduction",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/56823/dot_56823_DS1.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "document_id": "11687734",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_99",
+        "locator": "Project deliverable 0-6907-P1, toll route builder",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/64533/dot_64533_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11688057",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_05",
+        "locator": "Printed pp. 13–14",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/42227/dot_42227_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11688331",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_07",
+        "locator": "FTA Report 0216, emerging technology review; survey results printed p. 25",
+        "source_url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2022-05/FTA-Report-No-0216.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11693769",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_06",
+        "locator": "FHWA-GA-20-1834 PDF p. 60",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/53905/dot_53905_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11694690",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_35",
+        "locator": "PDF p. 34",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/55240/dot_55240_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11695076",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "Volpe Annual Accomplishments, PDF p. 6",
+        "source_url": "https://www.volpe.dot.gov/sites/volpe.dot.gov/files/docs/news/63241/volpecenter2018annualaccomplishments.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11696599",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch11.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_45",
+        "locator": "FTA Report 0185, executive summary and flexible-transit comparison, PDF pp. 12, 26",
+        "source_url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2021-02/FTA-Report-No-0185_0.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "document_id": "11697392",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_04",
+        "locator": "Printed pp. 15–16",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/36053/dot_36053_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11698337",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch03.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_14",
+        "locator": "ATTRI white paper, printed pp. 24–25, Project Background and Field Implementation Data",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/49254/dot_49254_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11704609",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch22.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_113",
+        "locator": "RES2019-10, printed pp. 42–43, figure 4-26",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/66928/dot_66928_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11705001",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch05.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_21",
+        "locator": "RES2019-11, printed p. iv, Key Recommendations",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/66932/dot_66932_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch05.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_22",
+        "locator": "RES2019-11, printed p. iv, Key Recommendations",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/66932/dot_66932_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11706480",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_40",
+        "locator": "CAIT-UTC-069 PDF pp. 3 and 8, route guidance and field test",
+        "source_url": "https://cait.rutgers.edu/wp-content/uploads/2018/05/cait-utc-069-final_0.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11706549",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_75",
+        "locator": "Phase 1 report, section 2.2.11, printed p. 23",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/60126/dot_60126_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11708893",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_25_06",
+        "locator": "FDOT project BDV24-977-37 summary, Waze detection option",
+        "source_url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdv24-977-37-sum.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11714032",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_04",
+        "locator": "CATM-2023-R1-VTTI pp. 22–23",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/67299/dot_67299_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11714268",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_03",
+        "locator": "Printed pp. 8–9 and Fig. 3",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/12454/dot_12454_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11716847",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch07.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_34",
+        "locator": "Sibling catalog record, matching viewer p. 5; byte identity unverified",
+        "source_url": "https://policycommons.net/artifacts/11716847/emergency-management-peer-exchange-summary-report/12608073/view/?search=Waze"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch07.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_35",
+        "locator": "Sibling catalog record, matching viewer p. 7; byte identity unverified",
+        "source_url": "https://policycommons.net/artifacts/11716847/emergency-management-peer-exchange-summary-report/12608073/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "11716849",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch07.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_34",
+        "locator": "FHWA peer exchange report, PDF p. 5, North Carolina DOT presentation",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/53779/dot_53779_DS1.pdf#page=5"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch07.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_35",
+        "locator": "FHWA peer exchange report, PDF p. 7, South Carolina DOT presentation",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/53779/dot_53779_DS1.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "document_id": "11717105",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_37",
+        "locator": "FRA brief RR 22-02 p. 1",
+        "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_38",
+        "locator": "FRA brief RR 22-02 p. 1",
+        "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_39",
+        "locator": "FRA brief RR 22-02 p. 1",
+        "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11720579",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch04.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_20",
+        "locator": "FHWA case study, Project Overview",
+        "source_url": "https://ops.fhwa.dot.gov/publications/fhwahop19050/index.htm"
+      }
+    ]
+  },
+  {
+    "document_id": "11722116",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_33",
+        "locator": "STRIDE report §1",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/66938/dot_66938_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11722769",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_78",
+        "locator": "FHWA guidance, chapter 6, PDF p. 71",
+        "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo76558/pdf/GOVPUB-TD2-PURL-gpo76558.pdf#page=71"
+      }
+    ]
+  },
+  {
+    "document_id": "11723478",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_89",
+        "locator": "NYSERDA report, summary and printed p. 46",
+        "source_url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Research/Transportation/21-17-Integrated-Corridor-Management-Concept-Exploration-Suffolk-County.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_90",
+        "locator": "NYSERDA report, summary and printed p. 46",
+        "source_url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Research/Transportation/21-17-Integrated-Corridor-Management-Concept-Exploration-Suffolk-County.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11732071",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch02.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_08",
+        "locator": "Report pp. 18–19",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/31979/dot_31979_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11732161",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_06",
+        "locator": "Final report BDV24-977-37, SunGuide integration discussion and conclusion",
+        "source_url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdv24-977-37-rpt.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11735899",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_23",
+        "locator": "Comparative state agency inventory, Florida DOT row; Waze collaboration reported in 2014",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/32726/dot_32726_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_25_01",
+        "locator": "Comparative agency inventory, Tennessee DOT row",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/32726/dot_32726_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11739579",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch02.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_11",
+        "locator": "Final report printed p. 118",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/49875/dot_49875_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11740264",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_23",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_24",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_25",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_26",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_27",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_28",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_29",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_30",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_31",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_32",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch06.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_33",
+        "locator": "FHWA-JPO-18-648, chapter 2, printed pp. 20–21, Waze state-partnership list",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/35625/dot_35625_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11855587",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_07",
+        "locator": "Matching two-page advocacy paper",
+        "source_url": "https://www.sheriffs.org/sites/default/files/uploads/WHY%20YOU%20SHOULD%20BE%20CONCERNED%20With%20WAZE%20v2pdf.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11885426",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_25_07",
+        "locator": "Publisher information sheet PDF p. 1, requested feature removals",
+        "source_url": "https://www.sheriffs.org/sites/default/files/uploads/PR/Google%20Waze%20Info%20Sheet.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11895956",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch11.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_46",
+        "locator": "NYMTC Task 5D technical memorandum, app integration recommendation",
+        "source_url": "https://www.nymtc.org/sites/default/files/rfp/Task%205D%20Tech%20Memo.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "11925552",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_12",
+        "locator": "PDF pp. 3–5",
+        "source_url": "https://www.nascio.org/wp-content/uploads/2020/09/ITS-Data-Project-NASCIO.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13022707",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_18",
+        "locator": "Draft EIR §§2.3–2.3.1",
+        "source_url": "https://files.ceqanet.lci.ca.gov/261014-3/attachment/Vc3uYwP4qTSwfLlao1fXETkbJw6Yt1lgeoketwWyebkcFOcJ73dWR78lUaDpqIakOMLdHn2-QJ1zjeh50"
+      }
+    ]
+  },
+  {
+    "document_id": "13064731",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_86",
+        "locator": "Seamless Seattle Digital Strategy, section 2, companion publisher source",
+        "source_url": "https://www.seattle.gov/documents/Departments/SDOT/UrbanDesignProgram/PedestrianWayfindingProgram/Seamless%20Seattle%20Digital%20Strategy%20190628.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13098147",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_08",
+        "locator": "Viewer p. 2, printed p. 1",
+        "source_url": "https://policycommons.net/artifacts/13098147/frequently-asked-questions-about-the-waze-app/13995936/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "13153794",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_12",
+        "locator": "Oxcart permit guide p. 1",
+        "source_url": "https://www.joliet.gov/files/assets/city/v/1/residents/documents/permits-and-forms/using-google-maps.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13162325",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_22",
+        "locator": "Reconnect West Seattle plan p. 28",
+        "source_url": "https://www.seattle.gov/Documents/Departments/SDOT/BridgeStairsProgram/West%20Seattle%20Bridge/ReconnectWS_Implementation_Plan%20%28002%29.pdf#page=28"
+      }
+    ]
+  },
+  {
+    "document_id": "13167663",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_58",
+        "locator": "Standalone Smart Mobility chapter, same Waze for Cities program",
+        "source_url": "https://media.alexandriava.gov/docs-archives/tes/info/alexandriamobilityplan%3Dsmartmobilitychapter.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_16",
+        "locator": "Smart Mobility chapter, Waze for Cities discussion",
+        "source_url": "https://media.alexandriava.gov/docs-archives/tes/info/alexandriamobilityplan%3Dsmartmobilitychapter.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13180995",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_39",
+        "locator": "2C Advisory Committee agenda, Public Outreach/Reporting",
+        "source_url": "https://policycommons.net/artifacts/13180995/2c-advisory-committee-agenda-july-13-2016-1030-am/14078781/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "13267660",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_83",
+        "locator": "County Board staff report, public API and third-party trip-planning passage",
+        "source_url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/transportation/documents/parkingmeter_performanceparking_-ordinance-rta-board-report-final-published.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13270860",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_40",
+        "locator": "Draft minutes, San Pablo Avenue Multimodal Corridor Program item",
+        "source_url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-minutes/2023-07-20%20Minutes%20DRAFT%20and%20attachment.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13277683",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_24",
+        "locator": "Official emergency warning guide, Genasys data-flow description",
+        "source_url": "https://berkeleyca.gov/sites/default/files/documents/Detailed%20Information%20about%20Alert%20and%20Warning%20System_20230810.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "13283372",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_14",
+        "locator": "Meeting packet, PDF pp. 42, 55–60",
+        "source_url": "https://policycommons.net/artifacts/13283372/hennepin-county-gis-users/14181152/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "14171836",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_15",
+        "locator": "City update p. 7",
+        "source_url": "https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/2622"
+      }
+    ]
+  },
+  {
+    "document_id": "16632105",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PC_CAND_20261201_13",
+        "locator": "GHSA 2023 preliminary report, printed p. 38. Program-level evidence of digital alerts as a grant use; individual states and app delivery not established.",
+        "source_url": "https://www.ghsa.org/sites/default/files/2024-11/2023%20Pedestrian%20Traffic%20Fatalities%20by%20State.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "16886881",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Indexed commission packet, navigation-app search hit",
+        "source_url": "https://policycommons.net/artifacts/16886881/councilmember-duties-and-procedures/17771800/"
+      }
+    ]
+  },
+  {
+    "document_id": "16896181",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_36",
+        "locator": "Woodridge survey export, free-text response 46",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-PreMeetingSurveyResults.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "17075051",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_92",
+        "locator": "City Manager request update, item R-23",
+        "source_url": "https://www.longbeach.gov/globalassets/city-manager/media-library/documents/memos-to-the-mayor-tabbed-file-list-folders/2021/april-8--2021---update-on-city-council-requests"
+      }
+    ]
+  },
+  {
+    "document_id": "17535937",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_67",
+        "locator": "Companion version, viewer p. 48, same passage",
+        "source_url": "https://policycommons.net/artifacts/17535937/task-4/18427879/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "18485525",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch08.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_37",
+        "locator": "Privacy notice, driving directions paragraph",
+        "source_url": "https://www.rwjbh.org/cooperman-barnabas-medical-center/patients-visitors/rwjbarnabas-health-find-your-way-mobile-applicat/rwjbarnabas-health-find-your-way-mobile-applicat/"
+      }
+    ]
+  },
+  {
+    "document_id": "19024997",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch11.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_47",
+        "locator": "Specific Plan Update Appendix N, Wildfire Preparedness Quick Reference, printed p. 1",
+        "source_url": "https://moval.gov/cdd/pdfs/projects/aquabella/AppN.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "19039408",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_17",
+        "locator": "Supplemental packet, reproduced 7–0 commission motion",
+        "source_url": "https://berkeleyca.gov/sites/default/files/documents/2023-11-14%20SPECIAL%20Item%20%231%20San%20Pablo%20Avenue%20Mulitmodal%20PW%20-%20Supp1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "19632755",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_79",
+        "locator": "Taming Traffic in Fremont, printed p. 5",
+        "source_url": "https://www.fremont.gov/home/showpublisheddocument/359/637745827802530000"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_80",
+        "locator": "Taming Traffic in Fremont, printed p. 5",
+        "source_url": "https://www.fremont.gov/home/showpublisheddocument/359/637745827802530000"
+      }
+    ]
+  },
+  {
+    "document_id": "20359307",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch11.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_48",
+        "locator": "Wiley Canyon wildfire evacuation plan, printed p. 1",
+        "source_url": "https://files.ceqanet.lci.ca.gov/277395-2/attachment/qSaFAeZW8VLWK_hn67jvzwJWHSCmyYATVlQyvOeQa2ZOPuMge9KvHxwmqr0lkG78e1G33OVVp9-lcquR0"
+      }
+    ]
+  },
+  {
+    "document_id": "20677665",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_63",
+        "locator": "Commission minutes, PDF p. 2",
+        "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/07092015-532"
+      }
+    ]
+  },
+  {
+    "document_id": "20761370",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_43",
+        "locator": "April 14 minutes, p. 3, item 6; March 17 source documents discussions only",
+        "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/04142016-743#page=3"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_43",
+        "locator": "March 17 minutes p. 2, item B.6, ongoing discussions",
+        "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/_03172016-713"
+      }
+    ]
+  },
+  {
+    "document_id": "20798924",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_22",
+        "locator": "Weekend Traffic Q&A, What Is the Town Doing",
+        "source_url": "https://www.losgatosca.gov/DocumentCenter/View/19892/Weekend-Cut-Through-Traffic-Draft-Update?bidId="
+      }
+    ]
+  },
+  {
+    "document_id": "20837848",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_64",
+        "locator": "Commission agenda, item 5.B.3",
+        "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Agenda/08132015-533"
+      }
+    ]
+  },
+  {
+    "document_id": "20847277",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-vPA.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "20865115",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://pirg.org/wp-content/uploads/2013/09/A-New-Way-to-Go-vMA.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "21075093",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PILOT_MI_006",
+        "locator": "GovLab Waze case, Noe Veloso passage. Supports commute-hour turn restrictions in Fremont generally; exact intersection correspondence unverified.",
+        "source_url": "https://thegovlab.org/static/files/publications/social-media-data.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "21449879",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "RMI report, PDF p. 9",
+        "source_url": "https://rmi.org/app/uploads/2017/03/consortium_approach_to_ITD_report2016.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "document_id": "21629564",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_15",
+        "locator": "Webinar transcript, PDF p. 7, 00:14:29–00:15:33",
+        "source_url": "https://policycommons.net/artifacts/21629564/national-address-database-update/22529753/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "21633011",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_09",
+        "locator": "Webinar FAQ, PDF p. 2",
+        "source_url": "https://www.911.gov/assets/January-2025-State-of-911-Webinar---Q%26A.docx.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "21663088",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_25_09",
+        "locator": "National 911 webinar and Q&A PDF p. 2",
+        "source_url": "https://www.911.gov/assets/January-2025-State-of-911-Webinar---Q%26A.docx.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "2198203",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-vMO.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "2204326",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-wesbite.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "23010145",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_71",
+        "locator": "Atlanta strategic plan, implementation matrix",
+        "source_url": "https://nacto.org/wp-content/uploads/Part-II-Citation-11_-Atlanta-Strategic-Plan.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "24032678",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "DDOT crash evaluation, PDF p. 11, field observations",
+        "source_url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/DDOT%202017%20High%20Crash%20Eval%20Connecticut-R-S-20-21-Florida%20NW.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "24125734",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_76",
+        "locator": "2021 Governor Year-End Report, Oklahoma Turnpike Authority section",
+        "source_url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/2021%20Gov%20Year%20End%20Report.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "24144122",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_76",
+        "locator": "Sibling index, matching report passage",
+        "source_url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/2021%20Gov%20Year%20End%20Report.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "24258704",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Survey report PDF pp. 34 and 42",
+        "source_url": "https://policycommons.net/artifacts/24258704/2021-oregon-tsap-stakeholder-survey-summary/25158581/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "24388018",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_41",
+        "locator": "Commission minutes, Director's Report",
+        "source_url": "https://www.oklahoma.gov/content/dam/ok/en/odot/about-us/transportation-comission/minutes/2021/tc_minutes-202108.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_42",
+        "locator": "Commission minutes, Director's Report",
+        "source_url": "https://www.oklahoma.gov/content/dam/ok/en/odot/about-us/transportation-comission/minutes/2021/tc_minutes-202108.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "2487136",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch19.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_98",
+        "locator": "Mobility Action Plan pp. 5 and 23 and closing checklist",
+        "source_url": "https://www.fremont.gov/home/showpublisheddocument/389/637747541503800000"
+      }
+    ]
+  },
+  {
+    "document_id": "25347889",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_100",
+        "locator": "Resident submission, PDF p. 1",
+        "source_url": "https://policycommons.net/artifacts/25347889/opposition-to-zoning-waiver-for-the-river-school-expansion-in-au-park/26247764/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "26076581",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_10",
+        "locator": "Plan PDF pp. 3, 7",
+        "source_url": "https://commerce.mt.gov/_shared/brand/Regions-CVBs/docs/Marketing-Plans/FY24-Marketing-Plans/June-2023/008-Belgrad-FY24-DMO-Plan.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "document_id": "26146863",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_46",
+        "locator": "2024 annual report, winter closure response",
+        "source_url": "https://dot.sd.gov/media/8ae5fc4f/SDDOT_Annual_Report_2024.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "26210374",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch05.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_21",
+        "locator": "Same report edition, viewer p. 6",
+        "source_url": "https://policycommons.net/artifacts/26210374/waze-data-reporting/27110249/view/"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch05.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_22",
+        "locator": "Same report edition, viewer p. 6",
+        "source_url": "https://policycommons.net/artifacts/26210374/waze-data-reporting/27110249/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "2636205",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "Bellevue Vision Zero Summit packet, PDF p. 44",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/VisionZeroSummit_ProgramCompilation.pdf#page=44"
+      }
+    ]
+  },
+  {
+    "document_id": "2636240",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_11",
+        "locator": "Case brief, PDF p. 2",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/subdoc/831/2019-bellevue-case-study-brief.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "26550876",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_81",
+        "locator": "June 19 lessons-learned memo, transit data integration passage",
+        "source_url": "https://policycommons.net/artifacts/26550876/lessons-learned-from-the-transparent-data-sets-website-optimization-project/27450751/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "26762123",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_43",
+        "locator": "Report to the legislature, Wayfinding recommendations, printed p. 9",
+        "source_url": "https://www.mass.gov/doc/december-15-2021-report-on-safe-patient-access-to-emergency-departments-pdf/download"
+      }
+    ]
+  },
+  {
+    "document_id": "26766024",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_87",
+        "locator": "GTFS-Flex white paper, printed pp. 19–21",
+        "source_url": "https://policycommons.net/artifacts/26766024/gtfs-flex/27665899/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "26774315",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_49",
+        "locator": "Viewer pp. 43, 61",
+        "source_url": "https://policycommons.net/artifacts/26774315/crowdsourcing-transportation-systems-data/27674190/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "27714137",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PC_CAND_20261201_93",
+        "locator": "State annual report is companion corroboration for SD511 county and tribal closure updates. Exact indexed summit slides remain unverified.",
+        "source_url": "https://dot.sd.gov/inside-sddot/media/press-releases/2024-sddot-annual-report/"
+      }
+    ]
+  },
+  {
+    "document_id": "27785624",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_93",
+        "locator": "Tribal Transportation Program deck, viewer slides 117–118",
+        "source_url": "https://policycommons.net/artifacts/27785624/tribal-transportation-program-ttp-bipartisan-infrastructure-law-bil-overview/28685477/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "30358305",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_23",
+        "locator": "Rowena, Waverly and Angus study, printed p. 29",
+        "source_url": "https://cityclerk.lacity.org/onlinedocs/2011/11-2130-S4_misc_10-20-18.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "30898534",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_02",
+        "locator": "PDF p. 66",
+        "source_url": "https://policycommons.net/artifacts/30898534/southwest-industrial-corridors-transportation-study/31798353/view/?search=navigation"
+      }
+    ]
+  },
+  {
+    "document_id": "31187426",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_28",
+        "locator": "Audit printed pp. 44–46, recommendation 48",
+        "source_url": "https://www.denvergov.org/files/assets/public/v/1/vision-zero/documents/rsa_quebec.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "31525672",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_101",
+        "locator": "FY22 budget question list, printed p. 4",
+        "source_url": "https://www.boston.gov/sites/default/files/file/2021/05/5.14%20FY22%20WS%20BTD%20PWD%20Question%20List%20FINAL.docx_.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "31574044",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch12.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_54",
+        "locator": "Ash Center report, PDF p. 16 and note 10",
+        "source_url": "https://ash.harvard.edu/wp-content/uploads/2024/02/020520_hvd_ash_effectively_managed_connected_mobility_marketplaces_report.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "document_id": "31593420",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_101",
+        "locator": "Matching indexed passage",
+        "source_url": "https://www.boston.gov/sites/default/files/file/2021/05/5.14%20FY22%20WS%20BTD%20PWD%20Question%20List%20FINAL.docx_.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "31697395",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch12.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_50",
+        "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+        "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch12.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_51",
+        "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+        "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch12.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_52",
+        "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+        "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "31871607",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Briefly Noted, PDF p. 12",
+        "source_url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/2014/10/regulationv37n3-8.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "document_id": "32001721",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_88",
+        "locator": "GHSA workshop slides, PDF pp. 37 and 40",
+        "source_url": "https://www.ghsa.org/sites/default/files/2025-09/Speed%20Wksp%20GHSA2025%20COMBINED.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "32373532",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_105",
+        "locator": "Boston Smart City Challenge application PDF p. 28, corroborated by 2018 policy brief",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/MA%20Boston.pdf#page=28"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_105",
+        "locator": "2018 transportation data policy brief, Boston example",
+        "source_url": "https://www.americanprogress.org/article/opportunities-potential-bias-new-transportation-data/"
+      }
+    ]
+  },
+  {
+    "document_id": "32568076",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_24",
+        "locator": "Association master plan, quoted comprehensive-plan policy F-11",
+        "source_url": "https://www.mlpa.org/wp-content/uploads/2019/02/MorningsideMPfinal2.11.19doublepage.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "3461640",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_29",
+        "locator": "Smart Signal Corridors, printed p. 176",
+        "source_url": "https://www.boston.gov/sites/default/files/file/document_files/2017/03/go_boston_2030_-_7_projects_and_policies_spreads_1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "3463864",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_30",
+        "locator": "Program C 17, printed p. 5-18 and appendix p. C-9",
+        "source_url": "https://www.hayward-ca.gov/sites/default/files/documents/DTSP-Final-Adopted-Plan-Code-R.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "3476004",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_50",
+        "locator": "Agenda attachment, Third Party Applications",
+        "source_url": "https://cityofevanston.civicweb.net/document/90209/Authorization%20to%20enter%20into%20a%20contract%20with%20SP_.pdf?handle=CC4C3EE3C25C41CFB3A7B32FA27CCD65"
+      }
+    ]
+  },
+  {
+    "document_id": "3478311",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PC_CAND_20261201_116",
+        "locator": "Indexed GPS cut-through and 30% through-trip passage matches Riverland Road justification in city capital plan",
+        "source_url": "https://policycommons.net/artifacts/3478311/city-of-fort-lauderdale/4278853/"
+      }
+    ]
+  },
+  {
+    "document_id": "3482835",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_102",
+        "locator": "Archived Vision Zero action plan, PDF p. 17",
+        "source_url": "https://policycommons.net/artifacts/3482835/vision-zero-action-planour-vision-zero-action-plan-outlines-our-goals-and-how-we-plan-to-reach-them/4283436/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "3511867",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_73",
+        "locator": "Fairview Specific Plan, section 5.5.3, printed p. 5-21",
+        "source_url": "https://alamedacountyca.gov/cda/planning/generalplans/documents/FairviewSpecificPlan-Adopted060321.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_74",
+        "locator": "Fairview Specific Plan, section 5.5.3, printed p. 5-21",
+        "source_url": "https://alamedacountyca.gov/cda/planning/generalplans/documents/FairviewSpecificPlan-Adopted060321.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "3517319",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch02.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_09",
+        "locator": "Smart City Strategic Roadmap recommendation 10d",
+        "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/performance-management/smart-city/scottsdale-smart-city-strategic-roadmap.pdf?sfvrsn=40335d78_1"
+      }
+    ]
+  },
+  {
+    "document_id": "3519009",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_69",
+        "locator": "Go Boston 2030, Smart Signal Corridors, printed p. 176",
+        "source_url": "https://www.boston.gov/sites/default/files/document-file-03-2017/go_boston_2030_-_full_report_to_view.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "3522410",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_58",
+        "locator": "Alexandria Mobility Plan, Smart Mobility chapter, Waze for Cities",
+        "source_url": "https://media.alexandriava.gov/content/planning/CitywideChapters/AlexandriaMobilityPlanCurrent.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "36324935",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch21.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_109",
+        "locator": "County draft PDF pp. 5 and 45",
+        "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ProjectPlanning/hgvs/HGVSweb/ProjectDocs/Draft%20HGVS%20Evac%20Plan_05-03-18.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "document_id": "36429354",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_91",
+        "locator": "Draft evacuation plan, printed p. 1 and §6.2",
+        "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/TM-5643/DEIR/TechAppendices/Appendix%20M2%20-%20Evacuation%20Plan.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "36464200",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch21.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_106",
+        "locator": "Matching warning in sibling indexed Valiano draft",
+        "source_url": "https://policycommons.net/artifacts/36464200/wildland-fire-evacuation-plan-for-the-valiano-community-san-diego-county/37363610/"
+      }
+    ]
+  },
+  {
+    "document_id": "36514387",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch11.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_49",
+        "locator": "Green Hills Ranch II Wildfire Evacuation Plan, printed p. 10",
+        "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/GreenhillsRanch/Greenhills-Wildfire-Evac-Plan-Dec-2023.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "36858461",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_94",
+        "locator": "NREL roadmap, printed pp. x and 55–56",
+        "source_url": "https://www.nlr.gov/docs/fy23osti/82470.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "37104568",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "USDOT dashboard demonstration transcript, Bellevue pilot",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/subdoc/996/wazesdi-state-and-local-tools-dashboard-demotranscript.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "37251881",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch16.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_77",
+        "locator": "NREL report 87448, Dallas Area Rapid Transit tour, PDF pp. 11–12",
+        "source_url": "https://docs.nlr.gov/docs/fy24osti/87448.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "document_id": "37510348",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "USDOT SDI overview, viewer p. 8",
+        "source_url": "https://policycommons.net/artifacts/37510348/safety-data-initiative/38409545/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "3787871",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_31",
+        "locator": "Federal publication, action T12, printed p. 53",
+        "source_url": "https://rosap.ntl.bts.gov/view/dot/50795/dot_50795_DS1.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "38085078",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "USDOT April 2019 project presentation, Bellevue crash dashboard and Tennessee modeling",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/mission/office-policy/transportation-policy/338901/safety-applications-crowd-sourced-traffic-data-dan-flynn-2019-04-09.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "4312434",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch03.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_13",
+        "locator": "GHSA report, printed p. 36, Federal Grant Programs",
+        "source_url": "https://www.ghsa.org/sites/default/files/2024-12/2022-ped-report.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "4330276",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_47",
+        "locator": "GHSA report, printed p. 36, and agency corroboration",
+        "source_url": "https://www.ghsa.org/sites/default/files/2025-03/Pedestrian%20Traffic%20Fatalities%20by%20State%20-%202021%20Preliminary%20Data%20%28January-December%29.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "4330284",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_50_47",
+        "locator": "GHSA 2021 preliminary report, printed p. 36",
+        "source_url": "https://www.ghsa.org/sites/default/files/2025-03/Pedestrian%20Traffic%20Fatalities%20by%20State%20-%202021%20Preliminary%20Data%20%28January-December%29.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "44383853",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_19",
+        "locator": "Plan chapter §3, printed p. 3-15",
+        "source_url": "https://www.greatermadisonmpo.org/planning/documents/FullPlan-ConnectRTP-web.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "46388282",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_11",
+        "locator": "Technical memo p. 3",
+        "source_url": "https://www.mass.gov/doc/milton-route-28-corridor-road-diet-memo/download"
+      }
+    ]
+  },
+  {
+    "document_id": "46537919",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch14.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "ODOT consultation PDF p. 38, public submission",
+        "source_url": "https://policycommons.net/artifacts/46537919/i-205-toll-project/47436692/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "46592237",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_01",
+        "locator": "Indexed two-page statement, September 22, 2017",
+        "source_url": "https://policycommons.net/artifacts/46592237/waze-data-reporting-for-traffic-incident-management/47491008/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "46604708",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_32",
+        "locator": "ITS Strategic Plan, action B.3",
+        "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/TSMO/ITS/MDOT-ITS-Strategic-Plan.pdf?hash=D63BDB398576A20F98523E07A55D9F0E&rev=6783dae4925f450f8d2f1d9f830e9207"
+      }
+    ]
+  },
+  {
+    "document_id": "4662508",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_118",
+        "locator": "Illinois Tollway SmartRoad one-pager, How It Works",
+        "source_url": "https://agency.illinoistollway.com/documents/20184/582259/SmartRoad%2BOne%2BPager.pdf/102f501d-e64b-4f80-8797-ecbb98a241c8#page=1"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_118",
+        "locator": "Indexed CMAP matched passage, shoulder lanes and sharing with Waze",
+        "source_url": "https://policycommons.net/artifacts/4662508/transportation-trends-and-emerging-technologies-for-the/5487090/"
+      }
+    ]
+  },
+  {
+    "document_id": "4662804",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PILOT_MI_003",
+        "locator": "CMAP strategy paper, Kentucky example and footnote 62, corroborates Kentucky–Waze data exchange.",
+        "source_url": "https://cmap.illinois.gov/wp-content/uploads/Climate-Resilience-Strategy-Paper.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "4674611",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_70",
+        "locator": "Complete Streets Design Guidelines, data discussion",
+        "source_url": "https://wwwx.miamidade.gov/neatstreets/library/complete-streets-design-guidelines.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "4679935",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_06",
+        "locator": "Executive summary, printed p. 11; plan action 1.4.b, printed p. 105",
+        "source_url": "https://t.meridiancity.org/media/gopgwwfh/meridian-parks-and-recreation-master-plan-2023-update.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "47084238",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_26",
+        "locator": "ODOT public comment report p. 21",
+        "source_url": "https://policycommons.net/artifacts/47084238/portland-area-value-pricing-feasibility-analysis/47983001/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "4724503",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_116",
+        "locator": "City capital plan, Riverland Road project description and justification, PDF p. 63",
+        "source_url": "https://fortlauderdale-redesign.prod.govaccess.org/home/showpublisheddocument/90097/638851449325400000#page=63"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch24.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_116",
+        "locator": "Indexed budget discussion, Riverland Road and GPS diversion",
+        "source_url": "https://www.fortlauderdale.gov/home/showpublisheddocument/50838/637292969369470000"
+      }
+    ]
+  },
+  {
+    "document_id": "4724734",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "reviewed_companion_evidence",
+        "measure_instance_id": "PC_CAND_20261201_116",
+        "locator": "Indexed GPS cut-through and 30% through-trip passage matches Riverland Road justification in city capital plan",
+        "source_url": "https://policycommons.net/artifacts/4724734/fy-2023-departmental-budget-review-sessions-with-the-budget-advisory-board/5551861/"
+      }
+    ]
+  },
+  {
+    "document_id": "4730003",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch02.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_10",
+        "locator": "Hampshire Street survey results, Broadway turn-change response",
+        "source_url": "https://www.cambridgema.gov/-/media/files/traffic/2023/hampshirest/hampshirestreetsafetyimprovementprojectsurveyresults_plussurvey.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "47395279",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_25",
+        "locator": "Board report, PDF p. 5",
+        "source_url": "https://policycommons.net/artifacts/47395279/rail-and-transit-report/48294036/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "48365290",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_10",
+        "locator": "Indexed nine-page update, p. 8",
+        "source_url": "https://policycommons.net/artifacts/48365290/massachusetts-department-of-transportation-highway-division-updates/49264042/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "48655268",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_27",
+        "locator": "MassDOT meeting notes, printed p. 24",
+        "source_url": "https://www.mass.gov/doc/meeting-minutes-072319/download"
+      }
+    ]
+  },
+  {
+    "document_id": "49506287",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_84",
+        "locator": "Freight Advisory Committee minutes, printed p. 6",
+        "source_url": "https://www.mass.gov/doc/december-2017-fac-5-meeting-summary-pdf-289-kb/download"
+      }
+    ]
+  },
+  {
+    "document_id": "49510617",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_19",
+        "locator": "Stakeholder notes, pp. 12–13",
+        "source_url": "https://www.mass.gov/doc/mt-auburn-minutes-2016-11-1/download"
+      },
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_20",
+        "locator": "Stakeholder notes, pp. 12–13",
+        "source_url": "https://www.mass.gov/doc/mt-auburn-minutes-2016-11-1/download"
+      }
+    ]
+  },
+  {
+    "document_id": "49522645",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_TRIAL_25_10",
+        "locator": "July 17, 2017 Acting Highway Administrator update, installation underway",
+        "source_url": "https://policycommons.net/artifacts/49522645/massdot-update/50421368/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "50779636",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_44",
+        "locator": "Technical report, printed p. 50",
+        "source_url": "https://content.presspage.com/uploads/2983/73691d63-0a08-45c4-9013-246b9c1c82a4/aaaftsslowdownmoveovertechnicalreportfinal.pdf?10000="
+      }
+    ]
+  },
+  {
+    "document_id": "50899600",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch19.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "July 24, 2025 agenda PDF p. 5, item 21",
+        "source_url": "https://policycommons.net/artifacts/50899600/city-of-brockton-traffic-commission-agenda/51798297/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "50932147",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_59",
+        "locator": "North 1 West UEP information packet, printed p. 10",
+        "source_url": "https://www.capecoral.gov/Documents/Departments/Public%20Works/UEP/North%201%20West%20UEP%20Informational%20Packet.pdf?t=202604271542440"
+      }
+    ]
+  },
+  {
+    "document_id": "50949790",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_117",
+        "locator": "Publisher report, proposed system components",
+        "source_url": "https://manhattan.institute/article/how-to-price-congestion-the-benefits-of-dynamic-variable-tolling"
+      }
+    ]
+  },
+  {
+    "document_id": "51486047",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch19.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_95",
+        "locator": "Agenda PDF p. 3, item 4",
+        "source_url": "https://policycommons.net/artifacts/51486047/jackson-city-council-meeting-agenda/52384700/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "51622717",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_07",
+        "locator": "Operation Green Light minutes, item 4",
+        "source_url": "https://policycommons.net/artifacts/51622717/ogl-steering-committee-meeting-minutes/52521361/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "52416673",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_57",
+        "locator": "Working group summary, PDF p. 4",
+        "source_url": "https://policycommons.net/artifacts/52416673/working-group-summary-june-4-2018/53315276/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "52933414",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_68",
+        "locator": "Final existing conditions memo, section 2.4, printed p. 8",
+        "source_url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Business%20Services/Planning/Transportation%20Planning/Existing%20Conditions%20Memo%20FINAL_8.9.2020_w%20Appendices_Reduced%20%281%29.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "52935746",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch15.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_68",
+        "locator": "June 29 draft, section 2.4, printed p. 8",
+        "source_url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Business%20Services/Planning/Transportation%20Planning/Existing%20Conditions%20Memo%20FINAL%20DRAFT_6.29.2020_w%20Appendix.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "52961574",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_03",
+        "locator": "MyRide user guide p. 5",
+        "source_url": "https://policycommons.net/artifacts/52961574/myride-broward-real-time-bus-information-user-guide/53860108/view/?search=Google"
+      }
+    ]
+  },
+  {
+    "document_id": "53161472",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch23.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Consultation PDF p. 4, Arborview response",
+        "source_url": "https://policycommons.net/artifacts/53161472/community-feedback-on-healthy-streets-program-in-ann-arbor/54059965/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "53312441",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_45",
+        "locator": "Transportation Advisory Committee minutes, 2024-11-21",
+        "source_url": "https://www.everettwa.gov/AgendaCenter/ViewFile/Minutes/_12192024-2239"
+      }
+    ]
+  },
+  {
+    "document_id": "53319508",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_08",
+        "locator": "FHWA catalog, Work Zone Management",
+        "source_url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_09",
+        "locator": "FHWA catalog, Incident Management",
+        "source_url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "53719659",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch03.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_16",
+        "locator": "TDM strategies guide, viewer p. 23, Arlington County case study",
+        "source_url": "https://policycommons.net/artifacts/53719659/transportation-demand-management-tdm-strategies-guide-for-fort-lauderdale/54618086/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "54909828",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/54909828/special-notification/55808150/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "56159037",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_05",
+        "locator": "MUTCD rulemaking comments, PDF p. 3",
+        "source_url": "https://www.georgetownclimate.org/files/report/GCC-Comment-on-FHWA-MUTCD.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "document_id": "56871139",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_104",
+        "locator": "East Lake MARTA study, printed p. 20, Neighborhood Traffic Calming",
+        "source_url": "https://policycommons.net/artifacts/56871139/make-east-lake-marta-yours/57769378/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "57108398",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_14",
+        "locator": "Docket printed p. 8",
+        "source_url": "https://www.alexandriava.gov/sites/default/files/2025-05/trafficparkingboarddocketmay2025.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "57194942",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_48",
+        "locator": "Printed p. 23, Information Dissemination Regarding Station Availability",
+        "source_url": "https://policycommons.net/artifacts/57194942/district-of-columbia-plan-for-electric-vehicle-infrastructure-deployment/58093162/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "57268594",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch02.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_12",
+        "locator": "Indexed Florida PIRG edition, viewer p. 37",
+        "source_url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/view/?search=TriMet"
+      },
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/view/?search=TriMet"
+      }
+    ]
+  },
+  {
+    "document_id": "57863843",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/57863843/ironman-santa-rosa-703-event-on-saturday-july-27-2019/58762035/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "58814451",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch22.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_112",
+        "locator": "Study PDF pp. 7 and 19–20",
+        "source_url": "https://policycommons.net/artifacts/58814451/interstate-684-i-684-interstate-84-i-84-transportation-corridor-study-findings-report/59712581/view/?search=diversion"
+      }
+    ]
+  },
+  {
+    "document_id": "59358245",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "May 11, 2019 Countryside Drive notice, neighborhood access and Waze recommendation",
+        "source_url": "https://policycommons.net/artifacts/59358245/countryside-drive-neighborhood/60256355/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "59361408",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_85",
+        "locator": "ATTRI Innovation Scan §3.1.7, printed p. 23",
+        "source_url": "https://publications.ri.cmu.edu/storage/publications/2017/04/2_ATTRI_INNO_2017-04.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "59992379",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/59992379/west-9th-street-neighborhood/60890431/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "60144408",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_01",
+        "locator": "USDOT presentation, slides 14–16",
+        "source_url": "https://www.nga.org/wp-content/uploads/2019/08/3.-Turning-Big-Data-Into-Useful-Data.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "60391906",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "Wisconsin PIRG edition pp. 29–30, related TriMet data example",
+        "source_url": "https://policycommons.net/artifacts/60391906/a-new-way-to-go/61289899/view/?search=TriMet"
+      }
+    ]
+  },
+  {
+    "document_id": "60392656",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/60392656/a-new-way-to-go/61290649/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "60636346",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice pp. 1–2",
+        "source_url": "https://policycommons.net/artifacts/60636346/special-notification/61534323/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "60795644",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/60795644/copperfield-neighborhood/61693621/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61212866",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/61212866/a-street-neighborhood/62110835/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61213081",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/61213081/ironman-santa-rosa-703-event-special-notification/62111050/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61298807",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/61298807/ironman-santa-rosa-703-event-on-saturday-july-27-2019/62196746/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61455178",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_trials_2026-11-18.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "TRIAL_20261118_01",
+        "locator": {
+          "physical_pdf_page": 2,
+          "section": "Traveler Information",
+          "file": "inputs/expanded_audit_2026-11-17/PC61455178.pdf"
+        },
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "document_id": "61495438",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/61495438/a-new-way-to-go/62393376/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61503391",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/61503391/a-new-way-to-go/62401329/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61740798",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/61740798/ironman-santa-rosa-703-event-notification/62638711/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61879107",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/61879107/a-street-neighborhood/62777009/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61880030",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice pp. 1–2",
+        "source_url": "https://policycommons.net/artifacts/61880030/ironman-santa-rosa-703-event-on-saturday-july-27-2019/62777932/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "61961201",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice pp. 1–2",
+        "source_url": "https://policycommons.net/artifacts/61961201/west-9th-street-ruth-place-neighborhood-special-notification/62859098/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "62011352",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/62011352/west-end-neighborhood/62909247/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "62239116",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_21",
+        "locator": "Packet, printed p. 29",
+        "source_url": "https://meetings.cob.org/Documents/DownloadFileBytes/Transportation_Commission_4334_Agenda_Packet_4_14_2026_6_00_00_PM.pdf?documentType=5&meetingId=4334"
+      }
+    ]
+  },
+  {
+    "document_id": "62328762",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch17.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_82",
+        "locator": "Pennsylvania Geoboard annual report, PDF p. 9",
+        "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/geoboard_2025annualreport.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "document_id": "62349167",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/62349167/a-new-way-to-go/63247019/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "62349861",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/62349861/a-new-way-to-go/63247713/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "62534108",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch19.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_97",
+        "locator": "FindKC survey analysis, physical wayfinding recommendations",
+        "source_url": "https://speakeasy.kcmo.gov/uploads/6680960a-28b6-49ca-a790-0f95a4b3c4d5/files/file/content/041c1d9f-9b77-453b-ac53-054f0412d1bf/2025_1007_FindKC_Wayfinding_Survey_Results_Published.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "62611776",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch08.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_38",
+        "locator": "Chapter Two, Vehicle Circulation, Congestion and Cut-Through Traffic",
+        "source_url": "https://rwcmoves.com/wp-content/uploads/2017/11/20171031_RWCmoves-Transportation-Plan.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "62866168",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_16",
+        "locator": "DOE review slides, PDF p. 14; NREL report 81097, printed p. 41",
+        "source_url": "https://www1.eere.energy.gov/vehiclesandfuels/downloads/2025_AMR/EEMS112_Gonder_2025_o.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "document_id": "63074314",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "companion evidence",
+        "measure_instance_id": "PC_CAND_20261201_02",
+        "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+        "source_url": "https://policycommons.net/artifacts/63074314/a-new-way-to-go/63972103/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "63373106",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/63373106/downtown-residents-businesses-special-notification/64270863/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "63424119",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch10.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_41",
+        "locator": "BikeBR v3 guide, Custom Route, PDF p. 9, figure 5",
+        "source_url": "https://www.brla.gov/DocumentCenter/View/2578/BikeBR-User-Guide-PDF#page=9"
+      }
+    ]
+  },
+  {
+    "document_id": "63498515",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch12.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_53",
+        "locator": "Phase 1 update Q&A, questions 20 and 23",
+        "source_url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Projects/Lakewashingtonblvd/LWBPhase1Update_Q%26A-a_170842.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "63554149",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "PDF p. 2, race-day routing",
+        "source_url": "https://www.srcity.org/DocumentCenter/View/23952/Downtown-Notification"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_13",
+        "locator": "Downtown operational notice p. 2",
+        "source_url": "https://www.srcity.org/DocumentCenter/View/23952/Downtown-Notification"
+      }
+    ]
+  },
+  {
+    "document_id": "64026147",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_01",
+        "locator": "FHWA case study p. 1",
+        "source_url": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/view/"
+      },
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_02",
+        "locator": "FHWA case study p. 2, December 2019 incident",
+        "source_url": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "64071475",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_03",
+        "locator": "Annual report, PDF pp. 3–4, Third Party Providers and Google Maps",
+        "source_url": "https://www.cityofmadison.com/metro/documents/annual-reports/2011.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "document_id": "64095683",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_23",
+        "locator": "Meeting summary, item 35, printed p. 28",
+        "source_url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/assets/meeting-materials/2018/board/july31-board-summary.pdf"
+      }
+    ]
+  },
+  {
+    "document_id": "64146355",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/64146355/a-street-neighborhood-special-notification/65044047/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "64147029",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/64147029/west-college-north-neighborhood-special-notification/65044721/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "64264796",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/64264796/west-end-neighborhood-special-notice/65162483/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "64270029",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch09.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Reviewed notice, race-day routing and access instructions",
+        "source_url": "https://policycommons.net/artifacts/64270029/west-9th-street-apartment-complex-neighborhood-special-notice/65167716/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "64718343",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch20.json",
+        "status": "reviewed_no_candidate_provisional",
+        "measure_instance_id": null,
+        "locator": "Project or event notice, detour instructions and Waze referral",
+        "source_url": "https://policycommons.net/artifacts/64718343/west-9th-street-neighborhood-special-notification/65615994/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "9821425",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_25.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_25_17",
+        "locator": "Commission minutes, printed p. 9",
+        "source_url": "https://www.cityofwhiteplains.com/AgendaCenter/ViewFile/Minutes/_06162021-1634"
+      }
+    ]
+  },
+  {
+    "document_id": "9860818",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_20",
+        "locator": "Annual Development Report p. 5; council item 18-173",
+        "source_url": "https://policycommons.net/artifacts/9860818/annual-development-report/10765751/view/"
+      }
+    ]
+  },
+  {
+    "document_id": "9862090",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch13.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_56",
+        "locator": "Adopted Circulation Element, CE 6.1.6",
+        "source_url": "https://www.newportbeachca.gov/home/showpublisheddocument/72126/637969491946670000"
+      }
+    ]
+  },
+  {
+    "document_id": "9862166",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_2026-12-01_batch08.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_CAND_20261201_36",
+        "locator": "Site Plan Review Committee packet, viewer p. 19",
+        "source_url": "https://policycommons.net/artifacts/9862166/site-plan-review-committee/10767099/view/?search=Waze"
+      }
+    ]
+  },
+  {
+    "document_id": "9977984",
+    "screening_status": "INCLUDE",
+    "references": [
+      {
+        "file": "policy_measure_candidates_50.json",
+        "status": "exploratory_pending_human_review",
+        "measure_instance_id": "PC_TRIAL_50_34",
+        "locator": "Community meeting summary, printed p. 6",
+        "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-March2MeetingSummary.pdf"
+      }
+    ]
+  }
+]

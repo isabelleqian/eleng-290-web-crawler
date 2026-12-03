@@ -1,0 +1,63 @@
+[
+  {
+    "document_id": "9862166",
+    "measure_instance_id": "PC_CAND_20261201_36",
+    "description": "A community participant opposed reconnecting N. Wakefield Street to the I-66 off-ramp, citing expected Waze-related cut-through traffic.",
+    "actors": [
+      "Community participant"
+    ],
+    "location": "N. Wakefield Street near Fairfax Drive and Glebe Road, Arlington, Virginia",
+    "time": "Date to verify",
+    "status": "public comment on proposed connection",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Site Plan Review Committee packet, viewer p. 19",
+      "source_url": "https://policycommons.net/artifacts/9862166/site-plan-review-committee/10767099/view/?search=Waze"
+    },
+    "missing_information": "Candidate planning intervention only. Verify decision and distinguish retaining the existing street layout from constructing a new closure.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "18485525",
+    "measure_instance_id": "PC_CAND_20261201_37",
+    "description": "RWJBarnabas Health's Find Your Way app offers to pass origin and destination street addresses to the user's Google Maps, Apple Maps or Waze app for driving directions after consent.",
+    "actors": [
+      "RWJBarnabas Health",
+      "Find Your Way app"
+    ],
+    "location": "New Jersey",
+    "time": null,
+    "status": "workflow specified in operational privacy notice",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Privacy notice, driving directions paragraph",
+      "source_url": "https://www.rwjbh.org/cooperman-barnabas-medical-center/patients-visitors/rwjbarnabas-health-find-your-way-mobile-applicat/rwjbarnabas-health-find-your-way-mobile-applicat/"
+    },
+    "missing_information": "Candidate relates to a structured traveler-information handoff. The notice does not establish usage, a public-agency feed, or changes to routing algorithms.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "62611776",
+    "measure_instance_id": "PC_CAND_20261201_38",
+    "description": "Redwood City identified routing-app cut-through in its transportation plan and proposed pursuing traffic calming in affected neighborhoods.",
+    "actors": [
+      "City of Redwood City"
+    ],
+    "location": "Redwood City, California",
+    "time": "2017 draft; passage retained in July 2018 edition",
+    "status": "plan-level action; specific site or construction unverified",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Chapter Two, Vehicle Circulation, Congestion and Cut-Through Traffic",
+      "source_url": "https://rwcmoves.com/wp-content/uploads/2017/11/20171031_RWCmoves-Transportation-Plan.pdf"
+    },
+    "missing_information": "Individual speed humps, pinchpoints and chicanes are design examples. Do not count site-level implementations based on the plan language.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

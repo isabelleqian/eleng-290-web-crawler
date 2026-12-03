@@ -1,0 +1,201 @@
+[
+  {
+    "document_id": "11687734",
+    "measure_instance_id": "PC_CAND_20261201_99",
+    "description": "TxDOT research proposed a public toll route builder spanning multiple toll agencies.",
+    "actors": [
+      "TxDOT research team"
+    ],
+    "location": "Texas",
+    "time": null,
+    "status": "proposed",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "Project deliverable 0-6907-P1, toll route builder",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/64533/dot_64533_DS1.pdf"
+    },
+    "missing_information": "Verify implementation and operator. Google and Bing are comparisons.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "25347889",
+    "measure_instance_id": "PC_CAND_20261201_100",
+    "description": "A resident opposed the River School expansion zoning waiver, citing predicted GPS and Waze diversion onto residential streets.",
+    "actors": [
+      "Resident commenter"
+    ],
+    "location": "American University Park, Washington, DC",
+    "time": "2021-10-26",
+    "status": "public objection",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Resident submission, PDF p. 1",
+      "source_url": "https://policycommons.net/artifacts/25347889/opposition-to-zoning-waiver-for-the-river-school-expansion-in-au-park/26247764/view/"
+    },
+    "missing_information": "No agency acceptance or observed diversion established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "31525672",
+    "measure_instance_id": "PC_CAND_20261201_101",
+    "description": "A Boston councilor suggested traffic calming in East Fens and referred to a planned site walk with BTD after raising Waze-related cut-through traffic.",
+    "actors": [
+      "Boston city councilor",
+      "Boston Transportation Department"
+    ],
+    "location": "East Fens, Boston, Massachusetts",
+    "time": "FY22 budget discussion",
+    "status": "proposal and planned site walk",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "FY22 budget question list, printed p. 4",
+      "source_url": "https://www.boston.gov/sites/default/files/file/2021/05/5.14%20FY22%20WS%20BTD%20PWD%20Question%20List%20FINAL.docx_.pdf",
+      "related": [
+        {
+          "document_id": "31593420",
+          "locator": "Matching indexed passage",
+          "source_url": "https://www.boston.gov/sites/default/files/file/2021/05/5.14%20FY22%20WS%20BTD%20PWD%20Question%20List%20FINAL.docx_.pdf"
+        }
+      ]
+    },
+    "missing_information": "The intervention type is unspecified. Preserve the sibling index as the same reported proposal.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3482835",
+    "measure_instance_id": "PC_CAND_20261201_102",
+    "description": "The 2016 Vision Zero action plan reported a Waze data partnership to evaluate before-and-after congestion.",
+    "actors": [
+      "City of Boston",
+      "Waze"
+    ],
+    "location": "Boston, Massachusetts",
+    "time": "Agreement began February 2015 according to Boston Smart City Challenge application",
+    "status": "ongoing as reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Archived Vision Zero action plan, PDF p. 17",
+      "source_url": "https://policycommons.net/artifacts/3482835/vision-zero-action-planour-vision-zero-action-plan-outlines-our-goals-and-how-we-plan-to-reach-them/4283436/view/",
+      "related": [
+        {
+          "locator": "Boston Smart City Challenge application, PDF p. 28",
+          "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/MA%20Boston.pdf#page=28"
+        }
+      ]
+    },
+    "missing_information": "Verify agreement terms and compare with other Boston partnership source records before counting.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11135721",
+    "measure_instance_id": "PC_CAND_20261201_103",
+    "description": "Lincoln reported uploading street closures to Waze as part of its construction communications.",
+    "actors": [
+      "City of Lincoln",
+      "Waze"
+    ],
+    "location": "Lincoln, Nebraska",
+    "time": "Reported 2020-03-30",
+    "status": "operational as reported",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "Directors' meeting addendum, PDF p. 6",
+      "source_url": "https://policycommons.net/artifacts/11135721/in-lieu-of-directors-meeting-addendum/12014687/view/"
+    },
+    "missing_information": "Specific South Beltway closure uploads and routing responses remain unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "56871139",
+    "measure_instance_id": "PC_CAND_20261201_104",
+    "description": "The East Lake MARTA planning draft identified routing-app diversion in its neighborhood traffic calming recommendation.",
+    "actors": [
+      "East Lake MARTA study planning team"
+    ],
+    "location": "Atlanta and Decatur, Georgia",
+    "time": "2018-04-30 draft",
+    "status": "plan recommendation",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "East Lake MARTA study, printed p. 20, Neighborhood Traffic Calming",
+      "source_url": "https://policycommons.net/artifacts/56871139/make-east-lake-marta-yours/57769378/view/"
+    },
+    "missing_information": "Verify adoption and identify particular treatments before extracting implemented physical measures.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10801564",
+    "measure_instance_id": null,
+    "status": "no standalone routing measure established",
+    "codes": [],
+    "evidence": {
+      "locator": "Project or event notice, detour instructions and Waze referral",
+      "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/alewifesewerseparation/2017projectwideupdates/170302_cam004springeventspostcard.pdf"
+    },
+    "missing_information": "The notice recommends Waze alongside specific detours. The reviewed text does not establish a platform submission or an action responding to app-driven traffic. Revisit if referral alone is adjudicated as F6.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "10102074",
+    "measure_instance_id": null,
+    "status": "no standalone routing measure established",
+    "codes": [],
+    "evidence": {
+      "locator": "Project or event notice, detour instructions and Waze referral",
+      "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/chapter90contract16/massaveroadwaymillingpavingoperations82615.pdf"
+    },
+    "missing_information": "The notice recommends Waze alongside specific detours. The reviewed text does not establish a platform submission or an action responding to app-driven traffic. Revisit if referral alone is adjudicated as F6.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "64718343",
+    "measure_instance_id": null,
+    "status": "no standalone routing measure established",
+    "codes": [],
+    "evidence": {
+      "locator": "Project or event notice, detour instructions and Waze referral",
+      "source_url": "https://policycommons.net/artifacts/64718343/west-9th-street-neighborhood-special-notification/65615994/view/"
+    },
+    "missing_information": "The notice recommends Waze alongside specific detours. The reviewed text does not establish a platform submission or an action responding to app-driven traffic. Revisit if referral alone is adjudicated as F6.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "32373532",
+    "measure_instance_id": "PC_CAND_20261201_105",
+    "description": "Boston Traffic Management Center retimed signals at a key intersection and used Waze data to inform signal management and assess changes in jams.",
+    "actors": [
+      "Boston Traffic Management Center"
+    ],
+    "location": "Boston, Massachusetts",
+    "time": "Reported by 2018",
+    "status": "implemented as reported",
+    "codes": [
+      "C1"
+    ],
+    "evidence": {
+      "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/MA%20Boston.pdf#page=28",
+      "locator": "Boston Smart City Challenge application PDF p. 28, corroborated by 2018 policy brief",
+      "related": [
+        {
+          "source_url": "https://www.americanprogress.org/article/opportunities-potential-bias-new-transportation-data/",
+          "document_id": "32373532",
+          "locator": "2018 transportation data policy brief, Boston example"
+        }
+      ]
+    },
+    "missing_information": "The city reports reduced jams at a key intersection. Exact location and independent causal impact are unverified. Distinguish from the Go Boston 2030 proposal and later Google Project Green Light.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

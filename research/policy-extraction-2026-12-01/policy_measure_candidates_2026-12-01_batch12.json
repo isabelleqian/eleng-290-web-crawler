@@ -1,0 +1,104 @@
+[
+  {
+    "document_id": "31697395",
+    "measure_instance_id": "PC_CAND_20261201_50",
+    "description": "Baltimore DOT presented one-way street restrictions as an option for managing expected diversion during the Harford Road bridge closure.",
+    "actors": [
+      "Baltimore DOT"
+    ],
+    "location": "Harford Road bridge area, Baltimore, Maryland",
+    "time": "2018-08-29",
+    "status": "option presented",
+    "codes": [
+      "A3"
+    ],
+    "evidence": {
+      "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+      "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+    },
+    "missing_information": "The slide anticipates diversion shaped by Waze and Google Maps. It does not identify a selected street or establish adoption.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "31697395",
+    "measure_instance_id": "PC_CAND_20261201_51",
+    "description": "Baltimore DOT presented speed bumps as an option for mitigating local diversion during the Harford Road bridge closure.",
+    "actors": [
+      "Baltimore DOT"
+    ],
+    "location": "Harford Road bridge area, Baltimore, Maryland",
+    "time": "2018-08-29",
+    "status": "option presented",
+    "codes": [
+      "B2"
+    ],
+    "evidence": {
+      "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+      "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+    },
+    "missing_information": "Locations, approval and installation are not established. The slide identifies navigation apps as part of the anticipated diversion context.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "31697395",
+    "measure_instance_id": "PC_CAND_20261201_52",
+    "description": "Baltimore DOT presented time-specific turn restrictions as an option for mitigating local diversion during the Harford Road bridge closure.",
+    "actors": [
+      "Baltimore DOT"
+    ],
+    "location": "Harford Road bridge area, Baltimore, Maryland",
+    "time": "2018-08-29",
+    "status": "option presented",
+    "codes": [
+      "A1"
+    ],
+    "evidence": {
+      "locator": "Harford Road Bridge Replacement presentation, PDF p. 10",
+      "source_url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/"
+    },
+    "missing_information": "Specific turns, hours, approvals and installation are unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "63498515",
+    "measure_instance_id": "PC_CAND_20261201_53",
+    "description": "SDOT committed to regular traffic-volume counts at previously studied sites near Lake Washington Boulevard to monitor diversion into neighboring streets.",
+    "actors": [
+      "Seattle Department of Transportation"
+    ],
+    "location": "Mount Baker Beach to Seward Park area, Seattle, Washington",
+    "time": null,
+    "status": "monitoring commitment",
+    "codes": [
+      "F3"
+    ],
+    "evidence": {
+      "locator": "Phase 1 update Q&A, questions 20 and 23",
+      "source_url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Projects/Lakewashingtonblvd/LWBPhase1Update_Q%26A-a_170842.pdf"
+    },
+    "missing_information": "Q23 identifies app-related diversion as a concern. Q20 does not describe separating app-directed trips in the counts. F3 eligibility is provisional.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "31574044",
+    "measure_instance_id": "PC_CAND_20261201_54",
+    "description": "Los Angeles Councilmember David Ryu asked the city to consider legal action against Waze over neighborhood routing impacts.",
+    "actors": [
+      "Councilmember David Ryu",
+      "City of Los Angeles (requested reviewer)",
+      "Waze (subject)"
+    ],
+    "location": "Los Angeles, California",
+    "time": "2018-04-17 as cited",
+    "status": "request for legal review, reported",
+    "codes": [
+      "E6"
+    ],
+    "evidence": {
+      "locator": "Ash Center report, PDF p. 16 and note 10",
+      "source_url": "https://ash.harvard.edu/wp-content/uploads/2024/02/020520_hvd_ash_effectively_managed_connected_mobility_marketplaces_report.pdf#page=16"
+    },
+    "missing_information": "This is a request to consider action. Verify the original letter and any ensuing governmental action before final E6 coding. Do not conflate with the April 10 council motion or October 2019 municipal-code motion.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "document_id": "11705001",
+    "location": "Tennessee",
+    "time": "2022 report",
+    "status": "recommended; deployment unverified",
+    "extraction_status": "exploratory_pending_human_review",
+    "measure_instance_id": "PC_CAND_20261201_21",
+    "description": "The report recommends that TDOT use real-time Waze reports to disseminate incidents, stop-and-go traffic and work-zone information.",
+    "actors": [
+      "TDOT (proposed operator)"
+    ],
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "RES2019-11, printed p. iv, Key Recommendations",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/66932/dot_66932_DS1.pdf",
+      "related": [
+        {
+          "document_id": "26210374",
+          "locator": "Same report edition, viewer p. 6",
+          "source_url": "https://policycommons.net/artifacts/26210374/waze-data-reporting/27110249/view/"
+        }
+      ]
+    },
+    "missing_information": "Public dissemination channel and adoption unverified."
+  },
+  {
+    "document_id": "11705001",
+    "location": "Tennessee",
+    "time": "2022 report",
+    "status": "recommended; deployment unverified",
+    "extraction_status": "exploratory_pending_human_review",
+    "measure_instance_id": "PC_CAND_20261201_22",
+    "description": "The report recommends using Waze incident statistics and real-time reports to expand rural freeway service patrol and inform dispatch.",
+    "actors": [
+      "TDOT (proposed operator)"
+    ],
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "RES2019-11, printed p. iv, Key Recommendations",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/66932/dot_66932_DS1.pdf",
+      "related": [
+        {
+          "document_id": "26210374",
+          "locator": "Same report edition, viewer p. 6",
+          "source_url": "https://policycommons.net/artifacts/26210374/waze-data-reporting/27110249/view/"
+        }
+      ]
+    },
+    "missing_information": "F1 is provisional pending confirmation of an agency feed for dispatch. Compare with RES2019-10 before counting separate patrol measures."
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "document_id": "20677665",
+    "measure_instance_id": "PC_CAND_20261201_63",
+    "description": "A Los Gatos commissioner requested that possible contact with Google and Waze be reported to the Town Council as part of work on Highway 17 cut-through traffic.",
+    "actors": [
+      "Commissioner Ristow",
+      "Los Gatos Transportation and Parking Commission"
+    ],
+    "location": "Los Gatos, California",
+    "time": "2015-07-09",
+    "status": "proposed outreach lead",
+    "codes": [
+      "F2"
+    ],
+    "evidence": {
+      "locator": "Commission minutes, PDF p. 2",
+      "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Minutes/07092015-532"
+    },
+    "missing_information": "No contact, cooperation or implementation documented by the minutes.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "20837848",
+    "measure_instance_id": "PC_CAND_20261201_64",
+    "description": "The Los Gatos commission put examination of Waze's directions on its agenda as part of the Highway 17 cut-through discussion.",
+    "actors": [
+      "Los Gatos Transportation and Parking Commission"
+    ],
+    "location": "Los Gatos, California",
+    "time": "2015-08-13",
+    "status": "investigation listed on agenda",
+    "codes": [
+      "F3"
+    ],
+    "evidence": {
+      "locator": "Commission agenda, item 5.B.3",
+      "source_url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Agenda/08132015-533"
+    },
+    "missing_information": "Verify who conducted the analysis, if anyone, and whether it led to an action.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10079237",
+    "measure_instance_id": "PC_CAND_20261201_65",
+    "description": "An Arlington consultation respondent opposed a proposed connector from Lee Highway, citing current Google Maps and Waze routing down Columbus Street and anticipated extra diversion.",
+    "actors": [
+      "Public consultation respondent"
+    ],
+    "location": "Columbus Street, Arlington, Virginia",
+    "time": null,
+    "status": "public objection to proposed connection",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Area 2 consultation, PDF p. 43, comment 3495",
+      "source_url": "https://policycommons.net/artifacts/10079237/area-2/10984282/view/"
+    },
+    "missing_information": "County acceptance and observed route changes unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10651523",
+    "measure_instance_id": "PC_CAND_20261201_66",
+    "description": "A Woodridge resident asked whether Waze could stop directing drivers through the neighborhood for freeway access in connection with the local turn-restriction project.",
+    "actors": [
+      "Woodridge resident"
+    ],
+    "location": "Woodridge, Bellevue, Washington",
+    "time": "2018-06-15",
+    "status": "public suggestion or question",
+    "codes": [
+      "E1"
+    ],
+    "evidence": {
+      "locator": "Woodridge feedback log, row 20",
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2018-CommentLog.pdf"
+    },
+    "missing_information": "Verify intended route exclusions and city response. Do not count as an agreement or platform change.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10867904",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Questionnaire export, viewer p. 2",
+      "source_url": "https://policycommons.net/artifacts/10867904/city-of-bellevue-woodridge-traffic-changes-community-feedback/11745797/view/?search=Waze"
+    },
+    "missing_information": "Acknowledges existing Google Maps and Waze approach and criticizes signs. No distinct platform action or actionable alternative identified in the reviewed response.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "46537919",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "ODOT consultation PDF p. 38, public submission",
+      "source_url": "https://policycommons.net/artifacts/46537919/i-205-toll-project/47436692/view/"
+    },
+    "missing_information": "The commenter predicts a rerouting response to tolling of diversion routes. The official design material reviewed describes toll rates and gantry placement on the interstate; it does not corroborate the proposed local-route tolling attributed to ODOT by this comment. No attributable app-linked action established.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  }
+]

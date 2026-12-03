@@ -1,0 +1,104 @@
+[
+  {
+    "document_id": "11732071",
+    "measure_instance_id": "PC_CAND_20261201_08",
+    "description": "KYTC began publishing Waze incident reports on Kentucky's 511 web and mobile traveler-information channels.",
+    "actors": [
+      "Kentucky Transportation Cabinet",
+      "Waze"
+    ],
+    "location": "Kentucky",
+    "time": "2015-08",
+    "status": "implemented as reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Report pp. 18–19",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/31979/dot_31979_DS1.pdf"
+    },
+    "missing_information": "Separate publication action from existing KYTC–Waze feed candidate. Google routing feature is separately described.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3517319",
+    "measure_instance_id": "PC_CAND_20261201_09",
+    "description": "Scottsdale proposed an Old Town smart parking pilot with navigation-app parking assistance as a possible component.",
+    "actors": [
+      "City of Scottsdale"
+    ],
+    "location": "Old Town Scottsdale, Arizona",
+    "time": null,
+    "status": "proposed; app component optional",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Smart City Strategic Roadmap recommendation 10d",
+      "source_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/performance-management/smart-city/scottsdale-smart-city-strategic-roadmap.pdf?sfvrsn=40335d78_1"
+    },
+    "missing_information": "Platform, route selection mechanism and deployment unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "4730003",
+    "measure_instance_id": "PC_CAND_20261201_10",
+    "description": "A public commenter proposed updating navigation information to reflect proposed Broadway turn changes.",
+    "actors": [
+      "Public survey respondent"
+    ],
+    "location": "Broadway, Cambridge, Massachusetts",
+    "time": null,
+    "status": "suggested in public consultation",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "Hampshire Street survey results, Broadway turn-change response",
+      "source_url": "https://www.cambridgema.gov/-/media/files/traffic/2023/hampshirest/hampshirestreetsafetyimprovementprojectsurveyresults_plussurvey.pdf"
+    },
+    "missing_information": "No city adoption or transmission established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11739579",
+    "measure_instance_id": "PC_CAND_20261201_11",
+    "description": "FDOT District 2 attempted to contact Waze to distribute detour routing information.",
+    "actors": [
+      "Florida Department of Transportation District 2",
+      "Waze (intended recipient)"
+    ],
+    "location": "FDOT District 2, Florida",
+    "time": null,
+    "status": "attempted; unsuccessful",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "Final report printed p. 118",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/49875/dot_49875_DS1.pdf"
+    },
+    "missing_information": "No integration or Waze route update. Dynamic signs and 511 were used separately.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "57268594",
+    "measure_instance_id": "PC_CAND_20261201_12",
+    "description": "TriMet made an open-source multimodal trip planner available, as reported in the 2013 PIRG report.",
+    "actors": [
+      "TriMet"
+    ],
+    "location": "Portland, Oregon",
+    "time": "By 2013",
+    "status": "implemented as reported",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "Indexed Florida PIRG edition, viewer p. 37",
+      "source_url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/view/?search=TriMet"
+    },
+    "missing_information": "Keep separate from GTFS data provision to Google Transit; verify launch date and specific routing features.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "document_id": "60144408",
+    "measure_instance_id": "PC_CAND_20261201_01",
+    "description": "Waze supplied crowdsourced incident data through Connected Citizens to USDOT for the Safety Data Initiative, including the Tennessee and Bellevue pilots.",
+    "actors": [
+      "Waze",
+      "USDOT Volpe Center"
+    ],
+    "location": "United States; Tennessee and Bellevue, Washington",
+    "time": "2019; transfer start date unverified",
+    "status": "implemented data supply; analytical pilots",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "USDOT presentation, slides 14–16",
+      "source_url": "https://www.nga.org/wp-content/uploads/2019/08/3.-Turning-Big-Data-Into-Useful-Data.pdf",
+      "related": [
+        {
+          "document_id": "2636205",
+          "locator": "Bellevue Vision Zero Summit packet, PDF p. 44",
+          "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/VisionZeroSummit_ProgramCompilation.pdf#page=44"
+        },
+        {
+          "locator": "Volpe webinar transcript, PDF p. 11",
+          "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/subdoc/1011/safety-data-initiative-nofo-webinar-transcript.pdf#page=11"
+        },
+        {
+          "document_id": "38085078",
+          "locator": "USDOT April 2019 project presentation, Bellevue crash dashboard and Tennessee modeling",
+          "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/mission/office-policy/transportation-policy/338901/safety-applications-crowd-sourced-traffic-data-dan-flynn-2019-04-09.pdf"
+        },
+        {
+          "document_id": "37104568",
+          "locator": "USDOT dashboard demonstration transcript, Bellevue pilot",
+          "source_url": "https://www.transportation.gov/sites/dot.gov/files/docs/subdoc/996/wazesdi-state-and-local-tools-dashboard-demotranscript.pdf"
+        },
+        {
+          "document_id": "37510348",
+          "locator": "USDOT SDI overview, viewer p. 8",
+          "source_url": "https://policycommons.net/artifacts/37510348/safety-data-initiative/38409545/view/"
+        },
+        {
+          "document_id": "11695076",
+          "locator": "Volpe Annual Accomplishments, PDF p. 6",
+          "source_url": "https://www.volpe.dot.gov/sites/volpe.dot.gov/files/docs/news/63241/volpecenter2018annualaccomplishments.pdf"
+        }
+      ]
+    },
+    "missing_information": "No reciprocal feed, separate Bellevue–Waze agreement, or route recommendation change established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "21449879",
+    "measure_instance_id": "PC_CAND_20261201_02",
+    "description": "Google and TriMet established GTFS to allow fixed-route public transit information to be imported into route planners such as Google Maps.",
+    "actors": [
+      "Google",
+      "TriMet"
+    ],
+    "location": "Portland, Oregon",
+    "time": "2006",
+    "status": "established as reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "RMI report, PDF p. 9",
+      "source_url": "https://rmi.org/app/uploads/2017/03/consortium_approach_to_ITD_report2016.pdf#page=9",
+      "related": [
+        {
+          "document_id": "61495438",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/61495438/a-new-way-to-go/62393376/view/"
+        },
+        {
+          "document_id": "62349861",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/62349861/a-new-way-to-go/63247713/view/"
+        },
+        {
+          "document_id": "20847277",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-vPA.pdf"
+        },
+        {
+          "document_id": "20865115",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://pirg.org/wp-content/uploads/2013/09/A-New-Way-to-Go-vMA.pdf"
+        },
+        {
+          "document_id": "57268594",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/view/?search=TriMet"
+        },
+        {
+          "document_id": "62349167",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/62349167/a-new-way-to-go/63247019/view/"
+        },
+        {
+          "document_id": "60392656",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/60392656/a-new-way-to-go/61290649/view/"
+        },
+        {
+          "document_id": "61503391",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/61503391/a-new-way-to-go/62401329/view/"
+        },
+        {
+          "document_id": "63074314",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://policycommons.net/artifacts/63074314/a-new-way-to-go/63972103/view/"
+        },
+        {
+          "document_id": "2204326",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-wesbite.pdf"
+        },
+        {
+          "document_id": "2198203",
+          "locator": "PIRG edition p. 30, related TriMet/Google Transit evidence",
+          "source_url": "https://pirg.org/wp-content/uploads/2013/10/A-New-Way-to-Go-vMO.pdf"
+        },
+        {
+          "document_id": "60391906",
+          "locator": "Wisconsin PIRG edition pp. 29–30, related TriMet data example",
+          "source_url": "https://policycommons.net/artifacts/60391906/a-new-way-to-go/61289899/view/?search=TriMet"
+        }
+      ]
+    },
+    "missing_information": "Cross-check against existing TriMet evidence before counting. Distinguish original GTFS from GTFS Realtime.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "64071475",
+    "measure_instance_id": "PC_CAND_20261201_03",
+    "description": "Madison Metro made schedule data public and Google Maps added Metro bus stops and routes to its trip planner.",
+    "actors": [
+      "Madison Metro Transit",
+      "Google Maps"
+    ],
+    "location": "Madison, Wisconsin",
+    "time": "2011",
+    "status": "implemented as reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Annual report, PDF pp. 3–4, Third Party Providers and Google Maps",
+      "source_url": "https://www.cityofmadison.com/metro/documents/annual-reports/2011.pdf#page=4"
+    },
+    "missing_information": "No bilateral agreement or real-time Google feed established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10277814",
+    "measure_instance_id": "PC_CAND_20261201_04",
+    "description": "Ann Arbor published a park access guide identifying four parking entrances and their served facilities in response to unreliable app directions.",
+    "actors": [
+      "City of Ann Arbor"
+    ],
+    "location": "Veterans Memorial Park, Ann Arbor, Michigan",
+    "time": null,
+    "status": "guide published",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Parking guide, PDF p. 1",
+      "source_url": "https://www.a2gov.org/media/35gd0psx/vetsparkingguide.pdf#page=1"
+    },
+    "missing_information": "Publication date and usage effects unverified. No platform correction request identified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "56159037",
+    "measure_instance_id": "PC_CAND_20261201_05",
+    "description": "Georgetown Climate Center asked FHWA to permit highway signs identifying EV charging facilities, citing distraction from using routing apps while driving.",
+    "actors": [
+      "Georgetown Climate Center",
+      "FHWA (recipient)"
+    ],
+    "location": "United States",
+    "time": "2021-05-14",
+    "status": "proposed in rulemaking comment",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "MUTCD rulemaking comments, PDF p. 3",
+      "source_url": "https://www.georgetownclimate.org/files/report/GCC-Comment-on-FHWA-MUTCD.pdf#page=3"
+    },
+    "missing_information": "Proposal only. Adoption and installation unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "4679935",
+    "measure_instance_id": "PC_CAND_20261201_06",
+    "description": "Meridian proposed adding a park and pathway wayfinding app and identified AllTrails as a potential partner.",
+    "actors": [
+      "City of Meridian Parks and Recreation",
+      "AllTrails (potential partner)"
+    ],
+    "location": "Meridian, Idaho",
+    "time": "2023",
+    "status": "short-term plan action",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "Executive summary, printed p. 11; plan action 1.4.b, printed p. 105",
+      "source_url": "https://t.meridiancity.org/media/gopgwwfh/meridian-parks-and-recreation-master-plan-2023-update.pdf"
+    },
+    "missing_information": "Specific route-selection function, partnership and implementation remain unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11688331",
+    "measure_instance_id": "PC_CAND_20261201_07",
+    "description": "Waze provided proximity warnings to drivers near rail grade crossings in freight and passenger rail settings.",
+    "actors": [
+      "Waze"
+    ],
+    "location": "United States and Canada; U.S. sites unspecified",
+    "time": null,
+    "status": "in use as reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "FTA Report 0216, emerging technology review; survey results printed p. 25",
+      "source_url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2022-05/FTA-Report-No-0216.pdf"
+    },
+    "missing_information": "Identify U.S. deployments before counting distinct instances. Survey does not establish data sharing by responding agencies.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

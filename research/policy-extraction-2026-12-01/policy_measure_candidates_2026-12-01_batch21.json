@@ -1,0 +1,95 @@
+[
+  {
+    "document_id": "11271878",
+    "measure_instance_id": "PC_CAND_20261201_106",
+    "description": "The project evacuation plan advises using designated evacuation routes or official instructions and warns against relying on navigation apps that may direct evacuees toward a wildfire.",
+    "actors": [
+      "Project evacuation planning team"
+    ],
+    "location": "Valiano Community, San Marcos area, California",
+    "time": "March 2018 draft",
+    "status": "draft or conceptual preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "County draft, PDF pp. 5 and 47",
+      "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/PC/180511/2-Valiano/Evacuation%20Plan.pdf#page=5",
+      "related": [
+        {
+          "document_id": "36464200",
+          "locator": "Matching warning in sibling indexed Valiano draft",
+          "source_url": "https://policycommons.net/artifacts/36464200/wildland-fire-evacuation-plan-for-the-valiano-community-san-diego-county/37363610/"
+        }
+      ]
+    },
+    "missing_information": "Verify adoption and activation. These documents establish preparedness guidance, without evidence of a platform update or an actual evacuation response.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11121100",
+    "measure_instance_id": "PC_CAND_20261201_107",
+    "description": "The project evacuation plan advises using designated evacuation routes or official instructions and warns against relying on navigation apps that may direct evacuees toward a wildfire.",
+    "actors": [
+      "Project evacuation planning team"
+    ],
+    "location": "Ocean Breeze Community, San Diego County, California",
+    "time": "November 2019 indexed conceptual plan",
+    "status": "draft or conceptual preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "County-hosted plan PDF p. 5; matching indexed warning",
+      "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/OBR/Updated-New/Conceptual%20%20Wildland%20Fire%20Evacuation%20Plan.pdf#page=5"
+    },
+    "missing_information": "Verify adoption and activation. These documents establish preparedness guidance, without evidence of a platform update or an actual evacuation response.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11093833",
+    "measure_instance_id": "PC_CAND_20261201_108",
+    "description": "The project evacuation plan advises using designated evacuation routes or official instructions and warns against relying on navigation apps that may direct evacuees toward a wildfire.",
+    "actors": [
+      "Project evacuation planning team"
+    ],
+    "location": "Rancho Guejito Wine Tasting and Event Venue, San Diego County, California",
+    "time": "April 2020 indexed draft",
+    "status": "draft or conceptual preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Indexed matched passages addressing persons and visitors; county CEQA appendix is a companion link",
+      "source_url": "https://policycommons.net/artifacts/11093833/draft-conceptual-wildland-fire-evacuation-plan-for-the-rancho-guejito-wine-tasting-and-event-venue-county-of-san-diego-plannning-and-development-services-rancho-guejito-17224-san-pasqual-valley-road-april-2020/11972642/view/?search=%22navigation%20apps%22",
+      "related": [
+        {
+          "locator": "County CEQA Appendix P; exact indexed copy unverified",
+          "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/RanchoGuejitoWineandEvents/Appendix%20P_%20Evacuation%20Plan.pdf"
+        }
+      ]
+    },
+    "missing_information": "Verify adoption and activation. These documents establish preparedness guidance, without evidence of a platform update or an actual evacuation response.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "36324935",
+    "measure_instance_id": "PC_CAND_20261201_109",
+    "description": "The project evacuation plan advises using designated evacuation routes or official instructions and warns against relying on navigation apps that may direct evacuees toward a wildfire.",
+    "actors": [
+      "Project evacuation planning team"
+    ],
+    "location": "Harmony Grove Village South, San Diego County, California",
+    "time": "May 2018 county-hosted draft",
+    "status": "draft or conceptual preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "County draft PDF pp. 5 and 45",
+      "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ProjectPlanning/hgvs/HGVSweb/ProjectDocs/Draft%20HGVS%20Evac%20Plan_05-03-18.pdf#page=5"
+    },
+    "missing_information": "Verify adoption and activation. These documents establish preparedness guidance, without evidence of a platform update or an actual evacuation response.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

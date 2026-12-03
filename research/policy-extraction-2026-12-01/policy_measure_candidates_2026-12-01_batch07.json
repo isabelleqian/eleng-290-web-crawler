@@ -1,0 +1,61 @@
+[
+  {
+    "document_id": "11716849",
+    "measure_instance_id": "PC_CAND_20261201_34",
+    "description": "North Carolina DOT shared its roadway data with Google and Waze, as described during a presentation about its emergency-management GIS dashboard.",
+    "actors": [
+      "North Carolina DOT",
+      "Google",
+      "Waze"
+    ],
+    "location": "North Carolina",
+    "time": "By 2019 peer exchange",
+    "status": "sharing reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA peer exchange report, PDF p. 5, North Carolina DOT presentation",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/53779/dot_53779_DS1.pdf#page=5",
+      "related": [
+        {
+          "document_id": "11716847",
+          "locator": "Sibling catalog record, matching viewer p. 5; byte identity unverified",
+          "source_url": "https://policycommons.net/artifacts/11716847/emergency-management-peer-exchange-summary-report/12608073/view/?search=Waze"
+        }
+      ]
+    },
+    "missing_information": "The source does not identify exactly which data were shared, the agreement terms, or whether the proposed new closure web service was subsequently deployed.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11716849",
+    "measure_instance_id": "PC_CAND_20261201_35",
+    "description": "South Carolina DOT joined Waze Connected Citizens and reported providing state road information for use by Waze and Google Maps.",
+    "actors": [
+      "South Carolina DOT",
+      "Waze",
+      "Google Maps (reported downstream service)"
+    ],
+    "location": "South Carolina",
+    "time": "2019",
+    "status": "partnership and provision of road data reported",
+    "codes": [
+      "F1",
+      "F2"
+    ],
+    "evidence": {
+      "locator": "FHWA peer exchange report, PDF p. 7, South Carolina DOT presentation",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/53779/dot_53779_DS1.pdf#page=7",
+      "related": [
+        {
+          "document_id": "11716847",
+          "locator": "Sibling catalog record, matching viewer p. 7; byte identity unverified",
+          "source_url": "https://policycommons.net/artifacts/11716847/emergency-management-peer-exchange-summary-report/12608073/view/?search=Waze"
+        }
+      ]
+    },
+    "missing_information": "A dedicated all-closures feed and higher-level editor access were goals. Do not infer they were achieved or that lane reversals could be modeled in either app.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]
