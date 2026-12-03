@@ -18,7 +18,7 @@ const labels = {
   shared: "Shared",
 };
 const human = row => row.human || "pending";
-const extraction = row => row.trials.length ? "trial" : "unextracted";
+const extraction = row => row.hasExtractedMeasure || row.trials.length ? "trial" : "unextracted";
 const year = row => row.year || "unknown";
 const facets = [
   ["human", "Human decision", row => [human(row)], true],
@@ -26,7 +26,6 @@ const facets = [
     ["model", "Round 3 model proposal", row => [row.model], false],
     ["membership", "Candidate membership", row => [row.candidate ? "candidate" : "other"], false],
   ] : [
-    ["extraction", "Measure extraction", row => [extraction(row)], true],
     ["year", "Publication year", row => [year(row)], false],
     ["publisher", "Publisher", row => [row.publisher || "unknown"], false],
   ]),
@@ -184,10 +183,10 @@ async function main() {
     if (!response.ok) throw new Error("Policy dataset could not be loaded");
     all = await response.json();
   }
-  const candidates = all.filter(row => row.candidate);
-  const records = archiveMode ? all : candidates;
+  const extractedDocuments = all.filter(row => row.hasExtractedMeasure);
+  const records = archiveMode ? all : extractedDocuments;
   const groups = new Map();
-  for (const row of candidates) {
+  for (const row of extractedDocuments) {
     if (!groups.has(row.group)) groups.set(row.group, []);
     groups.get(row.group).push(row);
   }
@@ -195,11 +194,11 @@ async function main() {
   const modelCounts = countValues(all, row => [row.model]);
   byId("scope-summary").textContent = archiveMode
     ? `Round 3 screening snapshot · ${format(all.length)} records · Model proposals: ${modelCounts.get("INCLUDE")} include, ${modelCounts.get("UNCERTAIN")} uncertain, ${modelCounts.get("EXCLUDE")} exclude.`
-    : `${candidates.length} source records · ${groups.size} tentative document groups · ${candidates.filter(row => row.trials.length).length} documents with exploratory coding.`;
+    : `${format(extractedDocuments.length)} documents with extracted measure candidates.`;
   const switchView = byId("switch-view");
   switchView.href = archiveMode ? "policy_database.html" : "policy_database_archive.html";
   switchView.textContent = archiveMode
-    ? `← Policy Database (${candidates.length} candidates)`
+    ? `← Policy Database (${format(extractedDocuments.length)} documents with extracted measures)`
     : `View Screening Archive (${format(all.length)} records) →`;
   populateFilters(records);
   byId("year-chart").hidden = archiveMode;
