@@ -1,0 +1,126 @@
+[
+  {
+    "document_id": "26550876",
+    "measure_instance_id": "PC_CAND_20261201_81",
+    "description": "Detroit People Mover's data redesign made station arrival times available in Google Maps through GTFS for the first time, as reported in the project memo.",
+    "actors": [
+      "Detroit People Mover project team",
+      "Google Maps"
+    ],
+    "location": "Detroit, Michigan",
+    "time": "Reported June 2019",
+    "status": "integration reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "June 19 lessons-learned memo, transit data integration passage",
+      "source_url": "https://policycommons.net/artifacts/26550876/lessons-learned-from-the-transparent-data-sets-website-optimization-project/27450751/view/"
+    },
+    "missing_information": "Verify whether the Google Maps feed was static or real-time.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "62328762",
+    "measure_instance_id": "PC_CAND_20261201_82",
+    "description": "Pennsylvania and its county partners exchanged updated roadway data for local and NG911 use following a documented emergency misrouting problem involving stale roadway data.",
+    "actors": [
+      "Pennsylvania state geospatial program",
+      "County partners"
+    ],
+    "location": "Pennsylvania",
+    "time": null,
+    "status": "agency data exchange reported",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "Pennsylvania Geoboard annual report, PDF p. 9",
+      "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/geoboard_2025annualreport.pdf#page=9"
+    },
+    "missing_information": "Verify whether consumer navigation platforms received the correction and identify the exact local implementation.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "13267660",
+    "measure_instance_id": "PC_CAND_20261201_83",
+    "description": "Arlington proposed distributing parking prices and availability via a public API for third-party trip planners as part of its performance parking pilot.",
+    "actors": [
+      "Arlington County"
+    ],
+    "location": "Arlington County, Virginia",
+    "time": null,
+    "status": "planned capability",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "County Board staff report, public API and third-party trip-planning passage",
+      "source_url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/transportation/documents/parkingmeter_performanceparking_-ordinance-rta-board-report-final-published.pdf"
+    },
+    "missing_information": "No deployed API or participating route app is established by this passage.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "49506287",
+    "measure_instance_id": "PC_CAND_20261201_84",
+    "description": "MassDOT reported a Waze partnership to distinguish vehicle types in data collection.",
+    "actors": [
+      "MassDOT",
+      "Waze"
+    ],
+    "location": "Massachusetts",
+    "time": "Reported December 8, 2017",
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Freight Advisory Committee minutes, printed p. 6",
+      "source_url": "https://www.mass.gov/doc/december-2017-fac-5-meeting-summary-pdf-289-kb/download"
+    },
+    "missing_information": "Truck inclusion was discussed as a possibility. Data fields, traffic coverage and routing changes remain unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "59361408",
+    "measure_instance_id": "PC_CAND_20261201_85",
+    "description": "A deployed University of Pittsburgh area trip planner combined shuttle and pedestrian routes and offered accessibility-based route filtering.",
+    "actors": [
+      "University of Pittsburgh researchers"
+    ],
+    "location": "Pittsburgh, Pennsylvania",
+    "time": null,
+    "status": "deployed as reported",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "ATTRI Innovation Scan §3.1.7, printed p. 23",
+      "source_url": "https://publications.ri.cmu.edu/storage/publications/2017/04/2_ATTRI_INNO_2017-04.pdf"
+    },
+    "missing_information": "Verify operational dates and institutional adoption.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "13064731",
+    "measure_instance_id": "PC_CAND_20261201_86",
+    "description": "SDOT proposed publishing accessible pedestrian route information through its open data program and approaching routing providers including Google Maps.",
+    "actors": [
+      "Seattle Department of Transportation",
+      "Google Maps (prospective recipient)"
+    ],
+    "location": "Seattle, Washington",
+    "time": "2019 strategy",
+    "status": "proposed data dissemination",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Seamless Seattle Digital Strategy, section 2, companion publisher source",
+      "source_url": "https://www.seattle.gov/documents/Departments/SDOT/UrbanDesignProgram/PedestrianWayfindingProgram/Seamless%20Seattle%20Digital%20Strategy%20190628.pdf"
+    },
+    "missing_information": "Exact indexed version and platform receipt remain unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

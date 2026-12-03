@@ -58,6 +58,7 @@ function sourceEvidence(source) {
     const quote = element("blockquote", "", "mt-2 border-l-2 border-slate-600 pl-3 text-slate-200");
     if (evidence.quote) quote.append(element("p", evidence.quote));
     quote.append(element("cite", evidence.locator || `PDF p. ${pdf}${printed}`, "text-xs not-italic text-slate-400"));
+    if (evidence.source_url) quote.append(" ", link("Supporting source", evidence.source_url, true));
     block.append(quote);
   }
   if (trial.questions.length) {

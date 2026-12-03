@@ -1,0 +1,183 @@
+[
+  {
+    "document_id": "10022877",
+    "measure_instance_id": "PC_CAND_20261201_55",
+    "description": "Denton launched a Waze partnership that displayed planned road closures supplied by the city.",
+    "actors": [
+      "City of Denton",
+      "Waze"
+    ],
+    "location": "Denton, Texas",
+    "time": "2019",
+    "status": "launched as reported",
+    "codes": [
+      "F1",
+      "F2"
+    ],
+    "evidence": {
+      "locator": "2019 Midyear Construction Guide, PDF p. 1, Improving Denton",
+      "source_url": "https://www.cityofdenton.com/ArchiveCenter/ViewFile/Item/619"
+    },
+    "missing_information": "Verify feed start date and route-selection effects.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "9862090",
+    "measure_instance_id": "PC_CAND_20261201_56",
+    "description": "Newport Beach adopted a policy directing monitoring and communication with navigation providers to reduce neighborhood routing.",
+    "actors": [
+      "City of Newport Beach",
+      "Waze and Google Maps (named providers)"
+    ],
+    "location": "Newport Beach, California",
+    "time": "2022-10-25",
+    "status": "policy adopted; implementation unverified",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Adopted Circulation Element, CE 6.1.6",
+      "source_url": "https://www.newportbeachca.gov/home/showpublisheddocument/72126/637969491946670000",
+      "related": [
+        {
+          "document_id": "10101307",
+          "locator": "2021 draft, CE 6.1.X3, earlier policy text",
+          "source_url": "https://www.newportbeachca.gov/PLN/General_Plan_Update/Circulation_Element/2021DRAFT_Circulation_%20Element.pdf"
+        }
+      ]
+    },
+    "missing_information": "Verify whether providers acted or data were transmitted.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "52416673",
+    "measure_instance_id": "PC_CAND_20261201_57",
+    "description": "Fort Lauderdale staff worked with the city's Legal Department to join the Waze Government Agency Partnership Program.",
+    "actors": [
+      "City of Fort Lauderdale",
+      "Waze (prospective partner)"
+    ],
+    "location": "Fort Lauderdale, Florida",
+    "time": "2018-06-04",
+    "status": "enrollment being pursued",
+    "codes": [
+      "F2"
+    ],
+    "evidence": {
+      "locator": "Working group summary, PDF p. 4",
+      "source_url": "https://policycommons.net/artifacts/52416673/working-group-summary-june-4-2018/53315276/view/"
+    },
+    "missing_information": "Signature, enrollment and operational data exchange are unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3522410",
+    "measure_instance_id": "PC_CAND_20261201_58",
+    "description": "Alexandria enrolled in Waze for Cities, allowing the city to use incident and slowdown information and communicate construction, crash and closure notices to drivers.",
+    "actors": [
+      "City of Alexandria",
+      "Waze"
+    ],
+    "location": "Alexandria, Virginia",
+    "time": null,
+    "status": "enrolled as reported",
+    "codes": [
+      "F1",
+      "F2"
+    ],
+    "evidence": {
+      "locator": "Alexandria Mobility Plan, Smart Mobility chapter, Waze for Cities",
+      "source_url": "https://media.alexandriava.gov/content/planning/CitywideChapters/AlexandriaMobilityPlanCurrent.pdf",
+      "related": [
+        {
+          "locator": "Standalone Smart Mobility chapter, same Waze for Cities program",
+          "document_id": "13167663",
+          "source_url": "https://media.alexandriava.gov/docs-archives/tes/info/alexandriamobilityplan%3Dsmartmobilitychapter.pdf"
+        }
+      ]
+    },
+    "missing_information": "Verify enrollment date, feed details and effects on recommended routes.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "50932147",
+    "measure_instance_id": "PC_CAND_20261201_59",
+    "description": "Cape Coral identified Waze as a channel for North 1 West project detour updates when contractors report changing field conditions.",
+    "actors": [
+      "City of Cape Coral project team",
+      "Project contractors"
+    ],
+    "location": "Cape Coral, Florida",
+    "time": null,
+    "status": "planned reporting workflow",
+    "codes": [
+      "E4"
+    ],
+    "evidence": {
+      "locator": "North 1 West UEP information packet, printed p. 10",
+      "source_url": "https://www.capecoral.gov/Documents/Departments/Public%20Works/UEP/North%201%20West%20UEP%20Informational%20Packet.pdf?t=202604271542440"
+    },
+    "missing_information": "Verify submitted notifications and platform publication.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10037296",
+    "measure_instance_id": "PC_CAND_20261201_60",
+    "description": "Berkeley's commission recommended exploring ways to have navigation apps avoid directing traffic onto bicycle boulevards in future projects.",
+    "actors": [
+      "Berkeley Transportation and Infrastructure Commission"
+    ],
+    "location": "Berkeley, California",
+    "time": "Documented in 2023-11-14 council packet",
+    "status": "commission recommendation for exploration",
+    "codes": [
+      "E1"
+    ],
+    "evidence": {
+      "locator": "Council packet, printed attachment p. 10",
+      "source_url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2023-11-14%20Special%20Agenda%20Packet%20-%20Council.pdf"
+    },
+    "missing_information": "Verify council action and intended vehicle mode and geographic scope. Compare with earlier bike-route requests without assuming the same action.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10802364",
+    "measure_instance_id": "PC_CAND_20261201_61",
+    "description": "Installed right-turn-only signage at SE 16th Street and 108th Avenue SE as part of a pilot.",
+    "actors": [
+      "City of Bellevue"
+    ],
+    "location": "SE 16th Street and 108th Avenue SE, Bellevue, Washington",
+    "time": "Mid-January 2018, reported March 7",
+    "status": "installed as reported",
+    "codes": [
+      "A1"
+    ],
+    "evidence": {
+      "locator": "Correspondence viewer p. 35, March 7, 2018 city reply",
+      "source_url": "https://policycommons.net/artifacts/10802364/from/11680119/view/?search=Waze"
+    },
+    "missing_information": "City reports that Google and Waze reflected the traffic restrictions but does not identify a submission mechanism or show that the all-way stop was separately encoded. Confirm action-level routing nexus and overlap with earlier Bellevue records.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10802364",
+    "measure_instance_id": "PC_CAND_20261201_62",
+    "description": "Installed all-way stop control at SE 16th Street and 108th Avenue SE as part of a pilot.",
+    "actors": [
+      "City of Bellevue"
+    ],
+    "location": "SE 16th Street and 108th Avenue SE, Bellevue, Washington",
+    "time": "Mid-January 2018, reported March 7",
+    "status": "installed as reported",
+    "codes": [
+      "C2"
+    ],
+    "evidence": {
+      "locator": "Correspondence viewer p. 35, March 7, 2018 city reply",
+      "source_url": "https://policycommons.net/artifacts/10802364/from/11680119/view/?search=Waze"
+    },
+    "missing_information": "City reports that Google and Waze reflected the traffic restrictions but does not identify a submission mechanism or show that the all-way stop was separately encoded. Confirm action-level routing nexus and overlap with earlier Bellevue records.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "document_id": "11683352",
+    "measure_instance_id": "PC_CAND_20261201_17",
+    "description": "The University of Maryland CATT Lab integrated real-time Waze incident data into RITIS, which public agencies use to access and combine operational feeds.",
+    "actors": [
+      "University of Maryland CATT Laboratory",
+      "Waze",
+      "Participating public agencies"
+    ],
+    "location": "United States",
+    "time": null,
+    "status": "operational as reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA report chapter 2, RITIS Waze data integration use case and figure 5",
+      "source_url": "https://ops-dr.fhwa.dot.gov/publications/fhwahop18084/ch2.htm"
+    },
+    "missing_information": "The use case does not identify each receiving agency or establish a reciprocal feed. Do not infer a distinct intervention in each state.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11687390",
+    "measure_instance_id": "PC_CAND_20261201_18",
+    "description": "Los Angeles police warned drivers against relying on mobile navigation in fire-affected areas after apps recommended roads closed for fire hazards.",
+    "actors": [
+      "Los Angeles police"
+    ],
+    "location": "Southern California, Thomas Fire context as reported",
+    "time": "2017",
+    "status": "warning issued as reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "USDOT archived report, PDF p. 5, Introduction",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/56823/dot_56823_DS1.pdf#page=5"
+    },
+    "missing_information": "Secondary account. Verify incident attribution, date, and geographic scope against original statements.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11687390",
+    "measure_instance_id": "PC_CAND_20261201_19",
+    "description": "Navigation-app developers intervened to stop recommendations of dangerous routes during the wildfire described in the report.",
+    "actors": [
+      "Navigation app developers; identities unverified"
+    ],
+    "location": "Southern California, Thomas Fire context as reported",
+    "time": "2017",
+    "status": "intervention reported; mechanism unverified",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "USDOT archived report, PDF p. 5, Introduction",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/56823/dot_56823_DS1.pdf#page=5"
+    },
+    "missing_information": "Verify platforms, exact incident and whether developers corrected closure data or separately changed route selection. Treat as a candidate distinct from the police warning.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11720579",
+    "measure_instance_id": "PC_CAND_20261201_20",
+    "description": "MnDOT tested collecting lane closure messages from connected maintenance arrow boards and integrating them into state traveler-information systems for public 511 notices.",
+    "actors": [
+      "Minnesota Department of Transportation",
+      "ENTERPRISE Pooled Fund Study"
+    ],
+    "location": "Minneapolis–Saint Paul metropolitan area",
+    "time": "Testing began April 2018",
+    "status": "tested state system integration",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "FHWA case study, Project Overview",
+      "source_url": "https://ops.fhwa.dot.gov/publications/fhwahop19050/index.htm"
+    },
+    "missing_information": "Evidence confirms the state 511 pathway. Third-party navigation delivery and route changes remain unverified; confirm scope eligibility at adjudication.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "document_id": "10789221",
+    "measure_instance_id": "PC_CAND_20261201_67",
+    "description": "The project report documents Bellevue partnering with Waze and other vendors to assess how their data could be used locally.",
+    "actors": [
+      "City of Bellevue",
+      "Waze",
+      "Other vendors (not specified here)"
+    ],
+    "location": "Bellevue, Washington",
+    "time": "Reported March 2019",
+    "status": "active collaboration reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Task 5 content, viewer p. 49",
+      "source_url": "https://policycommons.net/artifacts/10789221/task-4/11666976/view/",
+      "related": [
+        {
+          "document_id": "17535937",
+          "locator": "Companion version, viewer p. 48, same passage",
+          "source_url": "https://policycommons.net/artifacts/17535937/task-4/18427879/view/"
+        }
+      ]
+    },
+    "missing_information": "F1 provisional pending evidence of specific transfer. Compare with existing SDI Bellevue records before counting as a separate arrangement.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "52933414",
+    "measure_instance_id": "PC_CAND_20261201_68",
+    "description": "Aurora's Smart City Playbook recommendation was to use Waze data as an interim step before creating a city transportation management center.",
+    "actors": [
+      "City of Aurora"
+    ],
+    "location": "Aurora, Colorado",
+    "time": "2020",
+    "status": "recommended; use unverified",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Final existing conditions memo, section 2.4, printed p. 8",
+      "source_url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Business%20Services/Planning/Transportation%20Planning/Existing%20Conditions%20Memo%20FINAL_8.9.2020_w%20Appendices_Reduced%20%281%29.pdf",
+      "related": [
+        {
+          "document_id": "52935746",
+          "locator": "June 29 draft, section 2.4, printed p. 8",
+          "source_url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/File/Business%20Services/Planning/Transportation%20Planning/Existing%20Conditions%20Memo%20FINAL%20DRAFT_6.29.2020_w%20Appendix.pdf"
+        }
+      ]
+    },
+    "missing_information": "Provider arrangement, feed details, and implementation unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3519009",
+    "measure_instance_id": "PC_CAND_20261201_69",
+    "description": "Boston proposed coordinating traffic signals using data from sources such as Waze alongside live traffic cameras.",
+    "actors": [
+      "Boston Transportation Department"
+    ],
+    "location": "Boston, Massachusetts",
+    "time": "Go Boston 2030 plan",
+    "status": "proposed signal program",
+    "codes": [
+      "C1"
+    ],
+    "evidence": {
+      "locator": "Go Boston 2030, Smart Signal Corridors, printed p. 176",
+      "source_url": "https://www.boston.gov/sites/default/files/document-file-03-2017/go_boston_2030_-_full_report_to_view.pdf"
+    },
+    "missing_information": "Waze is an example source. Verify which data were used and relation to other Boston signal pilots.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "4674611",
+    "measure_instance_id": "PC_CAND_20261201_70",
+    "description": "Miami-Dade County's design guidelines report a county partnership with Waze in the context of transportation data.",
+    "actors": [
+      "Miami-Dade County",
+      "Waze"
+    ],
+    "location": "Miami-Dade County, Florida",
+    "time": null,
+    "status": "partnership reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Complete Streets Design Guidelines, data discussion",
+      "source_url": "https://wwwx.miamidade.gov/neatstreets/library/complete-streets-design-guidelines.pdf"
+    },
+    "missing_information": "Verify data direction, exact dates, and whether this was distinct from the statewide FDOT arrangement.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "23010145",
+    "measure_instance_id": "PC_CAND_20261201_71",
+    "description": "Atlanta proposed developing third-party data sharing, identifying Waze as a potential source to supplement traffic safety data and prioritize projects.",
+    "actors": [
+      "City of Atlanta",
+      "Waze (example partner)"
+    ],
+    "location": "Atlanta, Georgia",
+    "time": null,
+    "status": "planning recommendation",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Atlanta strategic plan, implementation matrix",
+      "source_url": "https://nacto.org/wp-content/uploads/Part-II-Citation-11_-Atlanta-Strategic-Plan.pdf"
+    },
+    "missing_information": "No executed data agreement or operational transfer documented.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10029073",
+    "measure_instance_id": "PC_CAND_20261201_72",
+    "description": "Bellevue's committee summary listed contacting routing platforms if turn restrictions were implemented so routes would avoid affected streets during restricted hours.",
+    "actors": [
+      "City of Bellevue project team",
+      "Routing platforms (prospective recipients)"
+    ],
+    "location": "Bellevue, Washington",
+    "time": "April 2017 meeting",
+    "status": "conditional recommendation",
+    "codes": [
+      "E4",
+      "E2"
+    ],
+    "evidence": {
+      "locator": "Meeting 8 summary, PDF p. 3",
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/NTMC-Summary-Mtg8-041017.pdf"
+    },
+    "missing_information": "Verify exact pilot sites and relation to later Google update requests. Conditional recommendation is not evidence of completed contact.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3511867",
+    "measure_instance_id": "PC_CAND_20261201_73",
+    "description": "Consider a chicane on Fairview Avenue between Hayward and Maud Avenue.",
+    "actors": [
+      "Alameda County"
+    ],
+    "location": "Fairview, Alameda County, California",
+    "time": "2021-06-03 adopted plan",
+    "status": "site-specific option for consideration",
+    "codes": [
+      "B3"
+    ],
+    "evidence": {
+      "source_url": "https://alamedacountyca.gov/cda/planning/generalplans/documents/FairviewSpecificPlan-Adopted060321.pdf",
+      "locator": "Fairview Specific Plan, section 5.5.3, printed p. 5-21"
+    },
+    "missing_information": "The plan documents resident concerns about app-directed cut-through at neighborhood scale. This option has no separately demonstrated app nexus or implementation.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3511867",
+    "measure_instance_id": "PC_CAND_20261201_74",
+    "description": "Consider a raised crossing at the San Felipe Community Park entrance on D Street.",
+    "actors": [
+      "Alameda County"
+    ],
+    "location": "Fairview, Alameda County, California",
+    "time": "2021-06-03 adopted plan",
+    "status": "site-specific option for consideration",
+    "codes": [
+      "B2"
+    ],
+    "evidence": {
+      "source_url": "https://alamedacountyca.gov/cda/planning/generalplans/documents/FairviewSpecificPlan-Adopted060321.pdf",
+      "locator": "Fairview Specific Plan, section 5.5.3, printed p. 5-21"
+    },
+    "missing_information": "The plan documents resident concerns about app-directed cut-through at neighborhood scale. This option has no separately demonstrated app nexus or implementation.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

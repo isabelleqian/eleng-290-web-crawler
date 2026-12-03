@@ -1,0 +1,94 @@
+[
+  {
+    "document_id": "10149951",
+    "measure_instance_id": "PC_CAND_20261201_114",
+    "description": "A Portland consultation respondent proposed that TriMet consider express MAX and bus routes skipping some stops as an alternative to the Sandy Boulevard proposal, citing anticipated app-assisted diversion onto side streets.",
+    "actors": [
+      "Public consultation respondent",
+      "TriMet (intended recipient)"
+    ],
+    "location": "Sandy Boulevard corridor, Portland, Oregon",
+    "time": "July 2021 compilation",
+    "status": "public proposal",
+    "codes": [
+      "F5"
+    ],
+    "evidence": {
+      "locator": "Appendix B, printed p. B-15",
+      "source_url": "https://www.portland.gov/transportation/rose-lanes/documents/appendix-b-open-ended-comments/download"
+    },
+    "missing_information": "The express service is an alternative in the same comment. The routing-app nexus is indirect and adoption unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10444919",
+    "measure_instance_id": "PC_CAND_20261201_115",
+    "description": "The meeting packet documents an existing local-access-only restriction and a report that GPS services continued to route traffic onto neighborhood streets despite the signs.",
+    "actors": [
+      "Local traffic authority (verify)"
+    ],
+    "location": "Bellevue, Washington",
+    "time": null,
+    "status": "existing restriction reported; app nonrecognition reported",
+    "codes": [
+      "A2"
+    ],
+    "evidence": {
+      "locator": "Meeting packet, PDF p. 22, April 27 annotated map input",
+      "source_url": "https://policycommons.net/artifacts/10444919/may-11-neighborhood-traffic-mitigation-committee-meeting-1/11349964/view/"
+    },
+    "missing_information": "Verify exact street, authority and enforceability. Nearby enforcement proposals are separate comments.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "4724503",
+    "measure_instance_id": "PC_CAND_20261201_116",
+    "description": "Fort Lauderdale specified raised intersections along Riverland Road in a traffic calming project justified in part by GPS-era cut-through traffic.",
+    "actors": [
+      "City of Fort Lauderdale"
+    ],
+    "location": "Riverland Road, Fort Lauderdale, Florida",
+    "time": null,
+    "status": "capital project design and construction; individual site status unverified",
+    "codes": [
+      "B2"
+    ],
+    "evidence": {
+      "locator": "City capital plan, Riverland Road project description and justification, PDF p. 63",
+      "source_url": "https://fortlauderdale-redesign.prod.govaccess.org/home/showpublisheddocument/90097/638851449325400000#page=63",
+      "related": [
+        {
+          "document_id": "4724503",
+          "locator": "Indexed budget discussion, Riverland Road and GPS diversion",
+          "source_url": "https://www.fortlauderdale.gov/home/showpublisheddocument/50838/637292969369470000"
+        }
+      ]
+    },
+    "missing_information": "Specific app use and the installation status at individual intersections are unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "24032678",
+    "measure_instance_id": null,
+    "status": "no standalone app-linked measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "DDOT crash evaluation, PDF p. 11, field observations",
+      "source_url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/DDOT%202017%20High%20Crash%20Eval%20Connecticut-R-S-20-21-Florida%20NW.pdf"
+    },
+    "missing_information": "Apps reportedly recommended a Bancroft Place U-turn to bypass an existing turn restriction. The observed maneuver does not establish an app-directed correction or a recommendation specifically targeting that maneuver in the reviewed passage.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "10024725",
+    "measure_instance_id": null,
+    "status": "no standalone app-linked measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Old Auburn Road plan, p. 8, diversion and StreetLight data",
+      "source_url": "https://www.citrusheights.net/DocumentCenter/View/14152/Old-Auburn-Road-Complete-Street-Plan"
+    },
+    "missing_information": "The analysis counts through trips without distinguishing trips following app recommendations. The reviewed material does not establish an action specifically addressing app-induced routing.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  }
+]

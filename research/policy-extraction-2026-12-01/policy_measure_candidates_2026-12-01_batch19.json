@@ -1,0 +1,95 @@
+[
+  {
+    "document_id": "51486047",
+    "measure_instance_id": "PC_CAND_20261201_95",
+    "description": "Jackson City Council scheduled consideration of a Trillium bid to implement Google Maps.",
+    "actors": [
+      "Jackson City Council",
+      "Trillium Solution, Inc. (bidder as named)"
+    ],
+    "location": "Jackson, Tennessee",
+    "time": "2022-05-03",
+    "status": "bid consideration on agenda",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Agenda PDF p. 3, item 4",
+      "source_url": "https://policycommons.net/artifacts/51486047/jackson-city-council-meeting-agenda/52384700/view/"
+    },
+    "missing_information": "F1 provisional pending procurement scope. The agenda does not establish a feed, award or implementation.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10442489",
+    "measure_instance_id": "PC_CAND_20261201_96",
+    "description": "A respondent proposed locating paired bus and bicycle lanes a block or two away from primary car streets instead of sharing those streets, citing possible residential diversion through Waze and similar apps.",
+    "actors": [
+      "Public consultation respondent"
+    ],
+    "location": null,
+    "time": null,
+    "status": "public proposal",
+    "codes": [
+      "B5"
+    ],
+    "evidence": {
+      "locator": "2019 public involvement summary, PDF p. 4",
+      "source_url": "https://policycommons.net/artifacts/10442489/2019-public-involvement-summary-report/11347534/view/"
+    },
+    "missing_information": "Verify project geography and whether the proposal would reallocate existing road space. Adoption unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "62534108",
+    "measure_instance_id": "PC_CAND_20261201_97",
+    "description": "FindKC proposed orientation maps and directional signage in priority districts as a complement and fallback to app navigation.",
+    "actors": [
+      "FindKC planning team"
+    ],
+    "location": "Kansas City, Missouri",
+    "time": "2025 publisher filename; index date differs",
+    "status": "proposed physical wayfinding",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "FindKC survey analysis, physical wayfinding recommendations",
+      "source_url": "https://speakeasy.kcmo.gov/uploads/6680960a-28b6-49ca-a790-0f95a4b3c4d5/files/file/content/041c1d9f-9b77-453b-ac53-054f0412d1bf/2025_1007_FindKC_Wayfinding_Survey_Results_Published.pdf"
+    },
+    "missing_information": "Confirm final plan, exact edition and installation.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "2487136",
+    "measure_instance_id": "PC_CAND_20261201_98",
+    "description": "Fremont adopted an action agenda calling for consideration of regulatory responses to navigation-driven diversion.",
+    "actors": [
+      "City of Fremont"
+    ],
+    "location": "Fremont, California",
+    "time": "2019-03-05",
+    "status": "plan adopted; regulatory options still under consideration",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "Mobility Action Plan pp. 5 and 23 and closing checklist",
+      "source_url": "https://www.fremont.gov/home/showpublisheddocument/389/637747541503800000"
+    },
+    "missing_information": "No specific rule enacted by this action. Existing turn restrictions and Waze collaboration have separate evidence.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "50899600",
+    "measure_instance_id": null,
+    "status": "no correction action established in reviewed agenda",
+    "codes": [],
+    "evidence": {
+      "locator": "July 24, 2025 agenda PDF p. 5, item 21",
+      "source_url": "https://policycommons.net/artifacts/50899600/city-of-brockton-traffic-commission-agenda/51798297/view/"
+    },
+    "missing_information": "The public works department requested discussion of a specific Google Maps speed discrepancy. Minutes or attachments are needed to establish a request to correct it or submission to Google.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  }
+]

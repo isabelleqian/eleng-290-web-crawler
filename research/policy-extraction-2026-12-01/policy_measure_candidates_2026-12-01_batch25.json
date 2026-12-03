@@ -1,0 +1,152 @@
+[
+  {
+    "document_id": "50949790",
+    "measure_instance_id": "PC_CAND_20261201_117",
+    "description": "The Manhattan Institute proposed disseminating current congestion prices and congestion information via navigation apps as part of a dynamic tolling design.",
+    "actors": [
+      "Manhattan Institute (publisher)"
+    ],
+    "location": "Manhattan central business district, New York",
+    "time": "2010",
+    "status": "policy recommendation",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Publisher report, proposed system components",
+      "source_url": "https://manhattan.institute/article/how-to-price-congestion-the-benefits-of-dynamic-variable-tolling"
+    },
+    "missing_information": "No adoption, named platform or feed established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "4662508",
+    "measure_instance_id": "PC_CAND_20261201_118",
+    "description": "Illinois Tollway described sharing data collected from its I-90 SmartRoad corridor with navigation services including Waze.",
+    "actors": [
+      "Illinois Tollway",
+      "Waze and other navigation providers"
+    ],
+    "location": "Jane Addams Memorial Tollway (I-90), Illinois",
+    "time": null,
+    "status": "sharing reported by operator",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "Illinois Tollway SmartRoad one-pager, How It Works",
+      "source_url": "https://agency.illinoistollway.com/documents/20184/582259/SmartRoad%2BOne%2BPager.pdf/102f501d-e64b-4f80-8797-ecbb98a241c8#page=1",
+      "related": [
+        {
+          "document_id": "4662508",
+          "locator": "Indexed CMAP matched passage, shoulder lanes and sharing with Waze",
+          "source_url": "https://policycommons.net/artifacts/4662508/transportation-trends-and-emerging-technologies-for-the/5487090/"
+        }
+      ]
+    },
+    "missing_information": "The operator and the August 15, 2017 Kane County DOT agenda packet (https://www.kanecountyil.gov/Lists/Events/Attachments/4493/AG%20PKT%20-%2017-08%20KDOT.pdf#page=38) identify I-90 between Barrington Road and the Kennedy Expressway and corroborate sharing corridor data with Waze, MapQuest and Google Maps. Lane and shoulder status are described for roadside signs. The platform payload is not specified. The CMAP index snippet is consistent with this case, but its exact passage and project attribution remain unverified. Do not infer a shoulder-status feed.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "10078777",
+    "measure_instance_id": "PC_CAND_20261201_119",
+    "description": "Bellevue listed forthcoming radar speed feedback signs in its Woodridge commuter cut-through project.",
+    "actors": [
+      "City of Bellevue"
+    ],
+    "location": "Woodridge, Bellevue, Washington",
+    "time": "2017-08-09",
+    "status": "listed as forthcoming",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Kickoff deck slides 14–20",
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf"
+    },
+    "missing_information": "The deck identifies app routing at project level. Verify exact locations, installation and action-level nexus.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "3478311",
+    "measure_instance_id": null,
+    "related_measure_id": "PC_CAND_20261201_116",
+    "status": "provisional companion evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Indexed GPS cut-through and 30% through-trip passage matches Riverland Road justification in city capital plan",
+      "source_url": "https://policycommons.net/artifacts/3478311/city-of-fort-lauderdale/4278853/"
+    },
+    "missing_information": "Exact document contents and which physical treatments, if any, are described by this record remain to verify.",
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "4724734",
+    "measure_instance_id": null,
+    "related_measure_id": "PC_CAND_20261201_116",
+    "status": "provisional companion evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Indexed GPS cut-through and 30% through-trip passage matches Riverland Road justification in city capital plan",
+      "source_url": "https://policycommons.net/artifacts/4724734/fy-2023-departmental-budget-review-sessions-with-the-budget-advisory-board/5551861/"
+    },
+    "missing_information": "Exact document contents and which physical treatments, if any, are described by this record remain to verify.",
+    "extraction_status": "reviewed_companion_evidence"
+  },
+  {
+    "document_id": "31871607",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Briefly Noted, PDF p. 12",
+      "source_url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/2014/10/regulationv37n3-8.pdf#page=12"
+    },
+    "missing_information": "Commentary reports a potential extension of distracted-driving restrictions to voice-activated navigation apps. The underlying federal text reviewed did not establish the specific prohibition as described. Keep the lead pending the original proposal.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "16886881",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Indexed commission packet, navigation-app search hit",
+      "source_url": "https://policycommons.net/artifacts/16886881/councilmember-duties-and-procedures/17771800/"
+    },
+    "missing_information": "The question about how to send street designs for updated directions does not independently establish an assigned or submitted update request.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "11064169",
+    "measure_instance_id": null,
+    "status": "no standalone measure established in reviewed evidence",
+    "codes": [],
+    "evidence": {
+      "locator": "Indexed Meeting 2 packet, matched appraisal of local-access signs; city summary and tool exercise available",
+      "source_url": "https://policycommons.net/artifacts/11064169/woodridge-neighborhood-traffic-committee-meeting-2/11942978/"
+    },
+    "missing_information": "The verified index passage evaluates whether signage would affect navigation, but does not establish selection or implementation of an app-directed action. Inspect full packet options before recording any distinct intervention.",
+    "extraction_status": "reviewed_no_candidate_provisional"
+  },
+  {
+    "document_id": "10078777",
+    "measure_instance_id": "PC_CAND_20261201_120",
+    "description": "Bellevue listed forthcoming residential-area signs in its Woodridge commuter cut-through project.",
+    "actors": [
+      "City of Bellevue"
+    ],
+    "location": "Woodridge, Bellevue, Washington",
+    "time": "2017-08-09",
+    "status": "listed as forthcoming",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "source_url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf",
+      "locator": "Kickoff deck slides 14–20"
+    },
+    "missing_information": "Verify exact locations and installation. The deck does not establish that the signs changed app routing.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

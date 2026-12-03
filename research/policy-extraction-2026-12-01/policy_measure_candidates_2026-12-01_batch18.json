@@ -1,0 +1,167 @@
+[
+  {
+    "document_id": "26766024",
+    "measure_instance_id": "PC_CAND_20261201_87",
+    "description": "Google Maps added Continuous Stops support for traveler itineraries on fixed routes with flag stops.",
+    "actors": [
+      "Google Maps"
+    ],
+    "location": "United States; individual routes to verify",
+    "time": "2020",
+    "status": "implemented as reported",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "GTFS-Flex white paper, printed pp. 19–21",
+      "source_url": "https://policycommons.net/artifacts/26766024/gtfs-flex/27665899/view/"
+    },
+    "missing_information": "Reservation-based dial-a-ride was outside the documented deployment.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "32001721",
+    "measure_instance_id": "PC_CAND_20261201_88",
+    "description": "Maryland used Waze advertisements as outreach for a speed-safety pilot.",
+    "actors": [
+      "Maryland speed pilot team"
+    ],
+    "location": "Maryland",
+    "time": "Summer 2021",
+    "status": "outreach reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "GHSA workshop slides, PDF pp. 37 and 40",
+      "source_url": "https://www.ghsa.org/sites/default/files/2025-09/Speed%20Wksp%20GHSA2025%20COMBINED.pdf"
+    },
+    "missing_information": "Effects of Waze ads and exact target locations unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11723478",
+    "measure_instance_id": "PC_CAND_20261201_89",
+    "description": "Suffolk County public works held discussions with Waze about joining Waze for Cities.",
+    "actors": [
+      "Suffolk County Department of Public Works",
+      "Waze"
+    ],
+    "location": "Suffolk County, New York",
+    "time": null,
+    "status": "discussions underway",
+    "codes": [
+      "F2"
+    ],
+    "evidence": {
+      "locator": "NYSERDA report, summary and printed p. 46",
+      "source_url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Research/Transportation/21-17-Integrated-Corridor-Management-Concept-Exploration-Suffolk-County.pdf"
+    },
+    "missing_information": "Enrollment and operational exchange unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11723478",
+    "measure_instance_id": "PC_CAND_20261201_90",
+    "description": "New York State discussed integrating Waze data feeds with TRANSCOM.",
+    "actors": [
+      "New York State",
+      "Waze",
+      "TRANSCOM"
+    ],
+    "location": "New York region",
+    "time": null,
+    "status": "integration discussions underway",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "NYSERDA report, summary and printed p. 46",
+      "source_url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Research/Transportation/21-17-Integrated-Corridor-Management-Concept-Exploration-Suffolk-County.pdf"
+    },
+    "missing_information": "Actual connection and direction of data transfer unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "36429354",
+    "measure_instance_id": "PC_CAND_20261201_91",
+    "description": "Questhaven's draft wildfire evacuation plan directed people to official guidance and known project evacuation routes and warned against relying on navigation apps.",
+    "actors": [
+      "Dudek (plan preparer)"
+    ],
+    "location": "Questhaven project, San Diego County, California",
+    "time": "April 2021 draft",
+    "status": "draft preparedness guidance",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Draft evacuation plan, printed p. 1 and §6.2",
+      "source_url": "https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/TM-5643/DEIR/TechAppendices/Appendix%20M2%20-%20Evacuation%20Plan.pdf"
+    },
+    "missing_information": "Adoption and real-world activation unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "17075051",
+    "measure_instance_id": "PC_CAND_20261201_92",
+    "description": "Long Beach recorded a City Council request to study working with navigation-app companies to reduce residential cut-through routing.",
+    "actors": [
+      "Long Beach City Council"
+    ],
+    "location": "Long Beach, California",
+    "time": "April 2021 memo",
+    "status": "study requested",
+    "codes": [
+      "F2"
+    ],
+    "evidence": {
+      "locator": "City Manager request update, item R-23",
+      "source_url": "https://www.longbeach.gov/globalassets/city-manager/media-library/documents/memos-to-the-mayor-tabbed-file-list-folders/2021/april-8--2021---update-on-city-council-requests"
+    },
+    "missing_information": "Verify resulting study and any actual cooperation.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "27785624",
+    "measure_instance_id": "PC_CAND_20261201_93",
+    "description": "South Dakota enabled authorized county and tribal staff to enter closures and no-travel advisories for publication through SD511.",
+    "actors": [
+      "SDDOT",
+      "Participating counties and tribes"
+    ],
+    "location": "South Dakota",
+    "time": null,
+    "status": "workflow reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "Tribal Transportation Program deck, viewer slides 117–118",
+      "source_url": "https://policycommons.net/artifacts/27785624/tribal-transportation-program-ttp-bipartisan-infrastructure-law-bil-overview/28685477/view/"
+    },
+    "missing_information": "Commercial navigation receipt unverified. Adjacent discussion of GPS problems provides context; confirm action-level nexus.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "36858461",
+    "measure_instance_id": "PC_CAND_20261201_94",
+    "description": "The DFW mobility roadmap recommended an airport portal and standards for coordinating information release with Google and other navigation providers.",
+    "actors": [
+      "DFW mobility roadmap project team",
+      "Google (prospective recipient)"
+    ],
+    "location": "Dallas Fort Worth International Airport, Texas",
+    "time": null,
+    "status": "recommendation",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "NREL roadmap, printed pp. x and 55–56",
+      "source_url": "https://www.nlr.gov/docs/fy23osti/82470.pdf"
+    },
+    "missing_information": "No operational exchange. Terminal and ground transport scope requires review.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

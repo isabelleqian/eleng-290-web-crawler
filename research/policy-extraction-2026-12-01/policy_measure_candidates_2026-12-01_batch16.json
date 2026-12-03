@@ -1,0 +1,132 @@
+[
+  {
+    "document_id": "11706549",
+    "measure_instance_id": "PC_CAND_20261201_75",
+    "description": "The ATL RIDES project proposed using accessibility-specific impedance values for pedestrian network links to personalize trip-planning routes.",
+    "actors": [
+      "Atlanta Regional Commission deployment team"
+    ],
+    "location": "Atlanta region, Georgia",
+    "time": "Phase 1 design",
+    "status": "proposed; future development and calibration",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "Phase 1 report, section 2.2.11, printed p. 23",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/60126/dot_60126_DS1.pdf"
+    },
+    "missing_information": "Verify delivery, supported modes and release.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "24125734",
+    "measure_instance_id": "PC_CAND_20261201_76",
+    "description": "Oklahoma Turnpike Authority approved adding highway numbers to several turnpikes. The governor's report connects consistent numbering to continuous routes in mapping and routing apps.",
+    "actors": [
+      "Oklahoma Turnpike Authority"
+    ],
+    "location": "Oklahoma",
+    "time": "August 2021 as reported",
+    "status": "approved; implementation unverified",
+    "codes": [
+      "F4"
+    ],
+    "evidence": {
+      "locator": "2021 Governor Year-End Report, Oklahoma Turnpike Authority section",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/2021%20Gov%20Year%20End%20Report.pdf",
+      "related": [
+        {
+          "document_id": "24144122",
+          "locator": "Sibling index, matching report passage",
+          "source_url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/2021%20Gov%20Year%20End%20Report.pdf"
+        }
+      ]
+    },
+    "missing_information": "Verify highway numbers and actual use in platforms. No submission to app providers established.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "37251881",
+    "measure_instance_id": "PC_CAND_20261201_77",
+    "description": "DART integrated its GoLink microtransit service into GoPass so travelers can connect fixed-route and on-demand legs in a multimodal trip.",
+    "actors": [
+      "Dallas Area Rapid Transit"
+    ],
+    "location": "Dallas region, Texas",
+    "time": null,
+    "status": "operational demonstration reported",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "NREL report 87448, Dallas Area Rapid Transit tour, PDF pp. 11–12",
+      "source_url": "https://docs.nlr.gov/docs/fy24osti/87448.pdf#page=12"
+    },
+    "missing_information": "Tour participants used GoPass and were matched to a van. Google and Apple Maps were comparators. Verify service launch timing.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11722769",
+    "measure_instance_id": "PC_CAND_20261201_78",
+    "description": "Chattanooga's transit authority partnered with Code for America to make digital transit schedules available for third-party development.",
+    "actors": [
+      "Chattanooga transit authority",
+      "Code for America"
+    ],
+    "location": "Chattanooga, Tennessee",
+    "time": null,
+    "status": "schedule release reported",
+    "codes": [
+      "F1"
+    ],
+    "evidence": {
+      "locator": "FHWA guidance, chapter 6, PDF p. 71",
+      "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo76558/pdf/GOVPUB-TD2-PURL-gpo76558.pdf#page=71"
+    },
+    "missing_information": "Verify third-party routing uptake and exact feed details. The separate Rio Waze case is outside scope.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "19632755",
+    "measure_instance_id": "PC_CAND_20261201_79",
+    "description": "Fremont participated in Waze Connected Citizens in connection with its cut-through traffic program.",
+    "actors": [
+      "City of Fremont",
+      "Waze"
+    ],
+    "location": "Fremont, California",
+    "time": null,
+    "status": "participation reported",
+    "codes": [
+      "F2"
+    ],
+    "evidence": {
+      "locator": "Taming Traffic in Fremont, printed p. 5",
+      "source_url": "https://www.fremont.gov/home/showpublisheddocument/359/637745827802530000"
+    },
+    "missing_information": "Verify enrollment date and terms. Specific exchange direction and attribution of app updates require corroboration.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "19632755",
+    "measure_instance_id": "PC_CAND_20261201_80",
+    "description": "Fremont reported that Waze stopped recommending cut-through routes after peak-period turn restrictions took effect.",
+    "actors": [
+      "Waze",
+      "City of Fremont (reporting agency)"
+    ],
+    "location": "Fremont, California",
+    "time": null,
+    "status": "platform route change reported",
+    "codes": [
+      "E2"
+    ],
+    "evidence": {
+      "locator": "Taming Traffic in Fremont, printed p. 5",
+      "source_url": "https://www.fremont.gov/home/showpublisheddocument/359/637745827802530000"
+    },
+    "missing_information": "Verify affected streets and time window. No specific edit, data submission mechanism or causal traffic effect established. Physical turn restrictions overlap existing Fremont extraction and need location-level comparison.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]

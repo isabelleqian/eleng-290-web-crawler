@@ -1,0 +1,84 @@
+[
+  {
+    "document_id": "4312434",
+    "measure_instance_id": "PC_CAND_20261201_13",
+    "description": "The federal grant program described by GHSA permits grant spending on digital alert technology that can display roadway hazard warnings in navigation apps.",
+    "actors": [
+      "U.S. federal grant program",
+      "Eligible public grantees"
+    ],
+    "location": "United States",
+    "time": null,
+    "status": "eligible use authorized as reported",
+    "codes": [
+      "F6"
+    ],
+    "evidence": {
+      "locator": "GHSA report, printed p. 36, Federal Grant Programs",
+      "source_url": "https://www.ghsa.org/sites/default/files/2024-12/2022-ped-report.pdf"
+    },
+    "missing_information": "Verify statutory provision and distinguish funding eligibility from actual awards or platform deployments.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11698337",
+    "measure_instance_id": "PC_CAND_20261201_14",
+    "description": "Merakey staff configured standardized routes and trained participants to use WayFinder in an accessibility field implementation.",
+    "actors": [
+      "Merakey",
+      "SMART Wayfinding project team"
+    ],
+    "location": "Western Pennsylvania",
+    "time": null,
+    "status": "field implementation",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "ATTRI white paper, printed pp. 24–25, Project Background and Field Implementation Data",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/49254/dot_49254_DS1.pdf"
+    },
+    "missing_information": "Verify timeframe, participant-level route choices and whether fixed routes were selected automatically or delivered as predefined guidance.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "11683978",
+    "measure_instance_id": "PC_CAND_20261201_15",
+    "description": "The SWaN prototype demonstrated alternative routes between Union Station and the Metro platform, including a route avoiding stairs.",
+    "actors": [
+      "TRX Systems SWaN project team"
+    ],
+    "location": "Washington Union Station, Washington, DC",
+    "time": null,
+    "status": "prototype demonstration; scope pending",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "FHWA-JPO-19-771, printed pp. 36–37, Figures 10–13",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/44056/dot_44056_DS1.pdf"
+    },
+    "missing_information": "Transit interchange indoor routing. Keep out of confirmed counts pending indoor scope review; ordinary operational deployment unverified.",
+    "extraction_status": "exploratory_pending_human_review"
+  },
+  {
+    "document_id": "53719659",
+    "measure_instance_id": "PC_CAND_20261201_16",
+    "description": "The Arlington County case study describes CarFreeAtoZ as a multimodal trip planner for the Washington region.",
+    "actors": [
+      "CarFreeAtoZ project; operator role to verify"
+    ],
+    "location": "Washington metropolitan region",
+    "time": null,
+    "status": "operational as reported",
+    "codes": [
+      "E3"
+    ],
+    "evidence": {
+      "locator": "TDM strategies guide, viewer p. 23, Arlington County case study",
+      "source_url": "https://policycommons.net/artifacts/53719659/transportation-demand-management-tdm-strategies-guide-for-fort-lauderdale/54618086/view/"
+    },
+    "missing_information": "Verify launch date and implementing organization. Fort Lauderdale is the guide's audience; the cited example is in the Washington region.",
+    "extraction_status": "exploratory_pending_human_review"
+  }
+]
