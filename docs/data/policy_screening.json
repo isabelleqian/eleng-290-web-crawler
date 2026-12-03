@@ -55,7 +55,8 @@
     "url": "https://policycommons.net/artifacts/11705001/waze-data-reporting/12596227/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "18470204",
@@ -118,7 +119,8 @@
     "url": "https://policycommons.net/artifacts/46592237/waze-data-reporting-for-traffic-incident-management/47491008/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13098147",
@@ -147,7 +149,8 @@
     "url": "https://policycommons.net/artifacts/13098147/frequently-asked-questions-about-the-waze-app/13995936/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "49522645",
@@ -449,7 +452,8 @@
     "url": "https://policycommons.net/artifacts/11855587/why-you-should-be-concerned/12749117/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31265575",
@@ -592,7 +596,8 @@
     "url": "https://policycommons.net/artifacts/11716849/emergency-management-peer-exchange-summary-report/12608075/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11716847",
@@ -676,7 +681,8 @@
     "url": "https://policycommons.net/artifacts/11688057/hillsborough-metropolitan-planning-organization-pilot-of-the-data-business-plan-for-state-and-local-departments-of-transportation/12579283/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11716228",
@@ -789,7 +795,8 @@
     "url": "https://policycommons.net/artifacts/11697392/improving-animal-vehicle-collision-data-for-the-strategic-application-of-mitigation/12588618/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11740264",
@@ -817,7 +824,8 @@
     "url": "https://policycommons.net/artifacts/11740264/connected-vehicle-enabled-weather-responsive-traffic-management/12631490/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "42984999",
@@ -2217,7 +2225,8 @@
     "url": "https://policycommons.net/artifacts/11686880/integrated-freewayarterial-active-traffic-management/12578106/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61695599",
@@ -2301,7 +2310,8 @@
     "url": "https://policycommons.net/artifacts/11732161/study-of-operational-and-safety-impacts-of-disabled-and-abandoned-vehicles-on-fdot-roadways/12623387/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "64026147",
@@ -2329,7 +2339,8 @@
     "url": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26430991",
@@ -2435,7 +2446,8 @@
           }
         ]
       }
-    ]
+    ],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61460405",
@@ -2495,7 +2507,8 @@
           }
         ]
       }
-    ]
+    ],
+    "hasExtractedMeasure": true
   },
   {
     "id": "64973646",
@@ -2607,7 +2620,8 @@
     "url": "https://policycommons.net/artifacts/18485525/rwjbarnabas-health-find-your-way-mobile-application/19385991/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26505824",
@@ -2720,7 +2734,8 @@
     "url": "https://policycommons.net/artifacts/11704609/quantify-freeway-safety-service-patrol-and-protect-the-queue-impact-on-transportation-network-reliability/12595835/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "29285134",
@@ -2804,7 +2819,8 @@
     "url": "https://policycommons.net/artifacts/21633011/911-operations-and-technology-webinar/22533200/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "38085078",
@@ -3007,7 +3023,8 @@
     "url": "https://policycommons.net/artifacts/2636240/safety-applications-of-crowdsourced-data/3659206/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61455178",
@@ -3035,7 +3052,8 @@
     "url": "https://policycommons.net/artifacts/61455178/tennessee-uses-crowdsource-data-to-collaborate-and-improve-travel-during-the-i-40-bridge-repair/62353116/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "62758961",
@@ -3217,7 +3235,8 @@
     "url": "https://policycommons.net/artifacts/48365290/massachusetts-department-of-transportation-highway-division-updates/49264042/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "54243730",
@@ -3305,7 +3324,8 @@
     "url": "https://policycommons.net/artifacts/11925552/intelligent-transportation-system-its-data/12819082/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10801564",
@@ -3587,7 +3607,8 @@
     "url": "https://policycommons.net/artifacts/32373532/opportunities-and-potential-bias-in-new-transportation-data/33273321/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10036611",
@@ -3615,7 +3636,8 @@
     "url": "https://policycommons.net/artifacts/10036611/allegheny-county-department-of-public-works/10941656/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "30966248",
@@ -4038,7 +4060,8 @@
     "url": "https://policycommons.net/artifacts/13180995/2c-advisory-committee-agenda-july-13-2016-1030-am/14078781/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "12826221",
@@ -4323,7 +4346,8 @@
     "url": "https://policycommons.net/artifacts/53319508/sample-crowdsourcing-for-operations-applications/54217969/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13283372",
@@ -4351,7 +4375,8 @@
     "url": "https://policycommons.net/artifacts/13283372/hennepin-county-gis-users/14181152/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "60795644",
@@ -4521,7 +4546,8 @@
     "url": "https://policycommons.net/artifacts/51622717/ogl-steering-committee-meeting-minutes/52521361/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61879107",
@@ -4690,7 +4716,8 @@
     "url": "https://policycommons.net/artifacts/60144408/turning-big-data-into-useful-data/61042431/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "48866112",
@@ -4803,7 +4830,8 @@
     "url": "https://policycommons.net/artifacts/11693769/social-media-informed-urban-crisis-detection/12584995/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "54763901",
@@ -7611,7 +7639,8 @@
     "url": "https://policycommons.net/artifacts/26076581/fy24-belgrade-dmo-plan/26976456/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "2461319",
@@ -7982,7 +8011,8 @@
     "url": "https://policycommons.net/artifacts/11696599/mobility-on-demand-mod-sandbox-demonstration/12587825/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "46258313",
@@ -8850,7 +8880,8 @@
     "url": "https://policycommons.net/artifacts/21629564/national-address-database-update/22529753/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31629378",
@@ -9242,7 +9273,8 @@
     "url": "https://policycommons.net/artifacts/52961574/myride-broward-real-time-bus-information-user-guide/53860108/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51986656",
@@ -9746,7 +9778,8 @@
     "url": "https://policycommons.net/artifacts/51486047/jackson-city-council-meeting-agenda/52384700/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "62142759",
@@ -10082,7 +10115,8 @@
     "url": "https://policycommons.net/artifacts/62866168/core-modeling-decision-support-capabilities/63763974/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "60247640",
@@ -11286,7 +11320,8 @@
     "url": "https://policycommons.net/artifacts/11687734/concept-of-operations-for-a-route-builder-based-toll-roadmanaged-lanes-information-system/12578960/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13954687",
@@ -11650,7 +11685,8 @@
     "url": "https://policycommons.net/artifacts/26766024/gtfs-flex/27665899/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31229291",
@@ -12462,7 +12498,8 @@
     "url": "https://policycommons.net/artifacts/11706480/develop-and-pilot-test-smart-phonetablet-app-for-paratransit-demand-response-passenger-pick-up-alerts-to-assist-passengers-with-disabilities-and-reduce-no-shows-and-dwell-times/12597706/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61580918",
@@ -13918,7 +13955,8 @@
     "url": "https://policycommons.net/artifacts/63424119/bikebr-community-bike-and-pedestrian-tool-user-guide/64321876/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "47219698",
@@ -16354,7 +16392,8 @@
     "url": "https://policycommons.net/artifacts/64071475/metro-transit-annual-report-2011/64969179/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51599966",
@@ -16830,7 +16869,8 @@
     "url": "https://policycommons.net/artifacts/13153794/using-google-maps/14051581/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "9934375",
@@ -17950,7 +17990,8 @@
     "url": "https://policycommons.net/artifacts/25347889/opposition-to-zoning-waiver-for-the-river-school-expansion-in-au-park/26247764/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31593420",
@@ -18006,7 +18047,8 @@
     "url": "https://policycommons.net/artifacts/10796079/flores-alejandra/11673834/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10861481",
@@ -18090,7 +18132,8 @@
     "url": "https://policycommons.net/artifacts/31525672/boston-city-council-fy22-budget-questions-for-public-works-and-transportation-departments/32425486/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "4685789",
@@ -18146,7 +18189,8 @@
     "url": "https://policycommons.net/artifacts/46388282/milton-intersection-improvements/47287057/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "59460662",
@@ -18230,7 +18274,8 @@
     "url": "https://policycommons.net/artifacts/63498515/lake-washington-boulevard-renovations-project/64396272/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13167663",
@@ -18258,7 +18303,8 @@
     "url": "https://policycommons.net/artifacts/13167663/smart-mobility/14065450/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31574044",
@@ -18286,7 +18332,8 @@
     "url": "https://policycommons.net/artifacts/31574044/mobility-and-the-connected-city/32473858/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13296350",
@@ -18342,7 +18389,8 @@
     "url": "https://policycommons.net/artifacts/9821425/transportation-commission-2021-68-no/10726358/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "18476514",
@@ -18541,7 +18589,8 @@
     "url": "https://policycommons.net/artifacts/49510617/department-of-conservation-and-recreation-mount-auburn-street-corridor-study/50409342/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "2506226",
@@ -18597,7 +18646,8 @@
     "url": "https://policycommons.net/artifacts/10424156/responses-to-questions-about-the-lincoln-harrison-neighborhood-greenway-enhancement-project-from-richmond-neighborhood-association-21218-meeting/11329201/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31697395",
@@ -18625,7 +18675,8 @@
     "url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "63373106",
@@ -18742,7 +18793,8 @@
     "url": "https://policycommons.net/artifacts/63554149/downtown-residents-businesses/64451906/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "20761370",
@@ -18770,7 +18822,8 @@
     "url": "https://policycommons.net/artifacts/20761370/los-gatos-transportation-parking-commission-meeting-minutes-march-17-2016/21661847/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "20668668",
@@ -18888,7 +18941,8 @@
     "url": "https://policycommons.net/artifacts/10873959/september-28-2017-neighborhood-traffic-mitigation-committee-meeting-10/11751852/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10022877",
@@ -18916,7 +18970,8 @@
     "url": "https://policycommons.net/artifacts/10022877/construction-guide/10927922/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "62239116",
@@ -18944,7 +18999,8 @@
     "url": "https://policycommons.net/artifacts/62239116/transportation-commission-agenda/63136973/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51496112",
@@ -19000,7 +19056,8 @@
     "url": "https://policycommons.net/artifacts/20798924/los-gatos-weekend-traffic-issues-and-solutions/21699387/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "57108398",
@@ -19028,7 +19085,8 @@
     "url": "https://policycommons.net/artifacts/57108398/city-of-alexandria-traffic-and-parking-board-public-hearing/58006636/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "19039408",
@@ -19056,7 +19114,8 @@
     "url": "https://policycommons.net/artifacts/19039408/supplemental-and-revised/19939963/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "14171836",
@@ -19084,7 +19143,8 @@
     "url": "https://policycommons.net/artifacts/14171836/july-28-2023-administration-building-inspections-department-updates-for-july-28-2023-1/15069662/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26616771",
@@ -19202,7 +19262,8 @@
     "url": "https://policycommons.net/artifacts/52416673/working-group-summary-june-4-2018/53315276/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3482835",
@@ -19230,7 +19291,8 @@
     "url": "https://policycommons.net/artifacts/3482835/vision-zero-action-planour-vision-zero-action-plan-outlines-our-goals-and-how-we-plan-to-reach-them/4283436/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10993505",
@@ -19370,7 +19432,8 @@
     "url": "https://policycommons.net/artifacts/13162325/reconnect-west-seattle/14060112/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3522410",
@@ -19398,7 +19461,8 @@
     "url": "https://policycommons.net/artifacts/3522410/alexandria-mobility-plan/4322994/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "50932147",
@@ -19426,7 +19490,8 @@
     "url": "https://policycommons.net/artifacts/50932147/city-of-cape-coral-north-1-west-utilities-extension-project-informational-packet/51830844/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10555157",
@@ -19485,7 +19550,8 @@
     "url": "https://policycommons.net/artifacts/10157203/city-of-newport-beach/11062248/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13049442",
@@ -19541,7 +19607,8 @@
     "url": "https://policycommons.net/artifacts/20837848/los-gatos-transportation-parking-commission-agenda/21738298/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "16991362",
@@ -19625,7 +19692,8 @@
     "url": "https://policycommons.net/artifacts/13022707/orrison-anyon-oad-raffic-afety-roject/13920499/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "6935860",
@@ -19681,7 +19749,8 @@
     "url": "https://policycommons.net/artifacts/9860818/annual-development-report/10765751/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3886777",
@@ -19737,7 +19806,8 @@
     "url": "https://policycommons.net/artifacts/20677665/los-gatos-transportation-parking-commission-meeting-minutes/21578172/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "30491691",
@@ -19885,7 +19955,8 @@
     "url": "https://policycommons.net/artifacts/44383853/greater-madison-region-transportation-system/45282766/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10037296",
@@ -19913,7 +19984,8 @@
     "url": "https://policycommons.net/artifacts/10037296/school-district-board-room/10942341/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11689587",
@@ -20028,7 +20100,8 @@
     "url": "https://policycommons.net/artifacts/9862090/city-of-newport-beach/10767023/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10239510",
@@ -20088,7 +20161,8 @@
     "url": "https://policycommons.net/artifacts/9862166/site-plan-review-committee/10767099/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10079237",
@@ -20116,7 +20190,8 @@
     "url": "https://policycommons.net/artifacts/10079237/area-2/10984282/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10534046",
@@ -20233,7 +20308,8 @@
     "url": "https://policycommons.net/artifacts/30358305/rowena-avenue-waverly-drive-and-angus-street-cut-through-traffic-study/31258142/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13117783",
@@ -20317,7 +20393,8 @@
     "url": "https://policycommons.net/artifacts/32001721/evidence-based-solutions-for-safe-speeds/32901516/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10865269",
@@ -20432,7 +20509,8 @@
     "url": "https://policycommons.net/artifacts/56871139/make-east-lake-marta-yours/57769378/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "59663226",
@@ -20572,7 +20650,8 @@
     "url": "https://policycommons.net/artifacts/10802364/from/11680119/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3471853",
@@ -20661,7 +20740,8 @@
     "url": "https://policycommons.net/artifacts/11135721/in-lieu-of-directors-meeting-addendum/12014687/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10651523",
@@ -20689,7 +20769,8 @@
     "url": "https://policycommons.net/artifacts/10651523/feedback-received-on-woodridge-turn-restrictions/11558926/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26698559",
@@ -20804,7 +20885,8 @@
     "url": "https://policycommons.net/artifacts/52933414/havana-street-corridor-study/53831948/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10871489",
@@ -20866,7 +20948,8 @@
     "url": "https://policycommons.net/artifacts/10115984/traffic-action-plan/11021029/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "53404213",
@@ -20954,7 +21037,8 @@
     "url": "https://policycommons.net/artifacts/10789221/task-4/11666976/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10460798",
@@ -20982,7 +21066,8 @@
     "url": "https://policycommons.net/artifacts/10460798/brad-taylor-group-southwest-garden-home-multnomah-blvd-intersection-safety-project/11365843/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "62611776",
@@ -21010,7 +21095,8 @@
     "url": "https://policycommons.net/artifacts/62611776/a-comprehensive-assessment-of-transportation-within-redwood-city/63509594/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "64095683",
@@ -21038,7 +21124,8 @@
     "url": "https://policycommons.net/artifacts/64095683/fairfax-county-board-of-supervisors-summary-of-actions-july-31-2018/64993387/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "47084238",
@@ -21066,7 +21153,8 @@
     "url": "https://policycommons.net/artifacts/47084238/portland-area-value-pricing-feasibility-analysis/47983001/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "32568076",
@@ -21094,7 +21182,8 @@
     "url": "https://policycommons.net/artifacts/32568076/morningside-lenox-park-association-master-plan/33467845/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "48655268",
@@ -21122,7 +21211,8 @@
     "url": "https://policycommons.net/artifacts/48655268/route-28-at-chickatawbut-road-intersection-improvements/49554016/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10803629",
@@ -21266,7 +21356,8 @@
     "url": "https://policycommons.net/artifacts/10442489/2019-public-involvement-summary-report/11347534/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10807808",
@@ -21406,7 +21497,8 @@
     "url": "https://policycommons.net/artifacts/23010145/atlanta-strategic-transportation-plan/23910066/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "16919561",
@@ -21467,7 +21559,8 @@
     "url": "https://policycommons.net/artifacts/3511867/alameda-county/4312633/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3787871",
@@ -21495,7 +21588,8 @@
     "url": "https://policycommons.net/artifacts/3787871/strategic-agenda-for-pedestrian-and-bicycle-transportation-2016/4593608/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "4713682",
@@ -21551,7 +21645,8 @@
     "url": "https://policycommons.net/artifacts/10149951/rose-lane-project/11054996/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3461640",
@@ -21579,7 +21674,8 @@
     "url": "https://policycommons.net/artifacts/3461640/projects-and-policies/4262175/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10158204",
@@ -21635,7 +21731,8 @@
     "url": "https://policycommons.net/artifacts/4674611/miami-dade-complete-streets-design-guidelines/5499305/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31239616",
@@ -21691,7 +21788,8 @@
     "url": "https://policycommons.net/artifacts/3463864/hayward-downtown-specific-plan/4264468/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "17535937",
@@ -22027,7 +22125,8 @@
     "url": "https://policycommons.net/artifacts/3519009/go-boston-2030/4319607/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "4685169",
@@ -22083,7 +22182,8 @@
     "url": "https://policycommons.net/artifacts/31187426/vision-zero-road-safety-audit/32087244/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13030203",
@@ -22475,7 +22575,8 @@
     "url": "https://policycommons.net/artifacts/10029073/april-4-2017-neighborhood-traffic-mitigation-committee-meeting-8-summary/10934118/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "9895011",
@@ -23287,7 +23388,8 @@
     "url": "https://policycommons.net/artifacts/10444919/may-11-neighborhood-traffic-mitigation-committee-meeting-1/11349964/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "9823634",
@@ -23513,7 +23615,8 @@
           }
         ]
       }
-    ]
+    ],
+    "hasExtractedMeasure": true
   },
   {
     "id": "2463284",
@@ -23636,7 +23739,8 @@
           }
         ]
       }
-    ]
+    ],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11714299",
@@ -23695,7 +23799,8 @@
     "url": "https://policycommons.net/artifacts/56159037/comments-on-national-standards-for-traffic-control-devices/57057297/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "2463283",
@@ -23898,7 +24003,8 @@
           }
         ]
       }
-    ]
+    ],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10621233",
@@ -23965,7 +24071,8 @@
     "url": "https://policycommons.net/artifacts/10078777/woodridge-neighborhood-traffic-committee-kick-off-meeting/10983822/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "37251881",
@@ -23993,7 +24100,8 @@
     "url": "https://policycommons.net/artifacts/37251881/inaugural-technologist-in-communities-scanning-tour/38151141/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10012030",
@@ -24229,7 +24337,8 @@
     "url": "https://policycommons.net/artifacts/30898534/southwest-industrial-corridors-transportation-study/31798353/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11706549",
@@ -24257,7 +24366,8 @@
     "url": "https://policycommons.net/artifacts/11706549/phase-1-enabling-technology-readiness-assessment-arc-its4us-deployment-project/12597775/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "35622439",
@@ -24313,7 +24423,8 @@
     "url": "https://policycommons.net/artifacts/46604708/mdot-intelligent-transportation-systems-strategic-plan-2018/47503479/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "63416655",
@@ -24369,7 +24480,8 @@
     "url": "https://policycommons.net/artifacts/24125734/oklahoma-governors-office-report-2021/25025611/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "24144122",
@@ -24454,7 +24566,8 @@
     "url": "https://policycommons.net/artifacts/21449879/a-consortium-approach-to-transit-data-interoperability/22350125/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "45035165",
@@ -24581,7 +24694,8 @@
     "url": "https://policycommons.net/artifacts/59361408/accessible-transportation-technologies-research-initiative-attri/60259519/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "9977984",
@@ -24611,7 +24725,8 @@
     "url": "https://policycommons.net/artifacts/9977984/woodridge-neighborhood-traffic-community-meeting-summary/10882917/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26505215",
@@ -24835,7 +24950,8 @@
     "url": "https://policycommons.net/artifacts/11722769/smartphone-applications-to-influence-travel-choices/12613995/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11707971",
@@ -24894,7 +25010,8 @@
     "url": "https://policycommons.net/artifacts/62534108/understanding-wayfinding-needs-and-preferences-for-kansas-city/63431947/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "54316337",
@@ -25049,7 +25166,8 @@
     "url": "https://policycommons.net/artifacts/10277814/navigation-apps-are-unreliable-here-and-may-not-lead-you-to-the-desired-parking-area/11182859/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "46862764",
@@ -25107,7 +25225,8 @@
     "url": "https://policycommons.net/artifacts/47395279/rail-and-transit-report/48294036/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "22897547",
@@ -25340,7 +25459,8 @@
     "url": "https://policycommons.net/artifacts/16896181/woodridge-traffic-survey/17781100/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "12264621",
@@ -25516,7 +25636,8 @@
     "url": "https://policycommons.net/artifacts/19632755/taming-traffic-in-fremont/20533285/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "29354764",
@@ -25574,7 +25695,8 @@
     "url": "https://policycommons.net/artifacts/11694690/development-of-accesspath/12585916/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "29529571",
@@ -25745,7 +25867,8 @@
     "url": "https://policycommons.net/artifacts/11722116/evaluating-detours-for-a-major-construction-project-in-the-era-of-real-time-route-guidance/12613342/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51995032",
@@ -26504,7 +26627,8 @@
     "url": "https://policycommons.net/artifacts/50779636/investigating-factors-influencing-driver-behavior-and-compliance-with-slow-down-move-over-laws/51678336/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "59851894",
@@ -26757,7 +26881,8 @@
     "url": "https://policycommons.net/artifacts/53312441/city-of-everett-transportation-advisory-committee-meeting-minutes/54210902/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "63520765",
@@ -27071,7 +27196,8 @@
     "url": "https://policycommons.net/artifacts/11717105/evaluating-crowdsourced-data-from-waze-for-rail-safety-research-results/12608331/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "50749696",
@@ -27302,7 +27428,8 @@
     "url": "https://policycommons.net/artifacts/13270860/draft-minutes/14168640/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61188163",
@@ -27359,7 +27486,8 @@
     "url": "https://policycommons.net/artifacts/2487136/fremont-mobility-action-plan/3509577/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51995686",
@@ -27415,7 +27543,8 @@
     "url": "https://policycommons.net/artifacts/26762123/report-on-safe-patient-access-to-emergency-departments/27661998/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "60047655",
@@ -27471,7 +27600,8 @@
     "url": "https://policycommons.net/artifacts/24388018/oklahoma-department-of-transportation-commission-meeting-minutes-august-2-2021/25287895/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31406417",
@@ -27783,7 +27913,8 @@
     "url": "https://policycommons.net/artifacts/11895956/memorandum-introduction/12789486/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "32641810",
@@ -28257,7 +28388,8 @@
     "url": "https://policycommons.net/artifacts/62328762/pennsylvania-state-geospatial-coordinating-board/63226615/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "55809707",
@@ -28483,7 +28615,8 @@
     "url": "https://policycommons.net/artifacts/26550876/lessons-learned-from-the-transparent-data-sets-website-optimization-project/27450751/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "61173468",
@@ -28539,7 +28672,8 @@
     "url": "https://policycommons.net/artifacts/13277683/detailed-information-about-the-city-of-berkeleys/14175463/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "56396767",
@@ -28768,7 +28902,8 @@
     "url": "https://policycommons.net/artifacts/11714032/vulnerable-road-user-mobility-assistance-platform-vru-map/12605258/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11900312",
@@ -28880,7 +29015,8 @@
     "url": "https://policycommons.net/artifacts/36514387/wildfire-evacuation-plan-for-green-hills-ranch-ii/37413785/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "19024997",
@@ -28908,7 +29044,8 @@
     "url": "https://policycommons.net/artifacts/19024997/appendix-n/19925551/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "20359307",
@@ -28936,7 +29073,8 @@
     "url": "https://policycommons.net/artifacts/20359307/wiley-canyon-wildfire-evacuation-plan/21259830/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "50780610",
@@ -28992,7 +29130,8 @@
     "url": "https://policycommons.net/artifacts/13064731/seamless-seattle/13962521/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "26146863",
@@ -29020,7 +29159,8 @@
     "url": "https://policycommons.net/artifacts/26146863/south-dakota-department-of-transportation-annual-report-2024/27046738/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "19877832",
@@ -29188,7 +29328,8 @@
     "url": "https://policycommons.net/artifacts/11688331/fta-standards-development-program/12579557/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11841975",
@@ -29272,7 +29413,8 @@
     "url": "https://policycommons.net/artifacts/36429354/questhaven-conceptual-wildfire-evacuation-plan/37328768/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13267660",
@@ -29300,7 +29442,8 @@
     "url": "https://policycommons.net/artifacts/13267660/arlington-county-virginia/14165441/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "10810622",
@@ -29798,7 +29941,8 @@
     "url": "https://policycommons.net/artifacts/10138175/woodridge-neighborhood-traffic-committee-meeting-1-summary/11043220/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11686084",
@@ -29854,7 +29998,8 @@
     "url": "https://policycommons.net/artifacts/11714268/national-park-service-digital-transit-data-sharing-pilot-results-and-discussion/12605494/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31594600",
@@ -30111,7 +30256,8 @@
     "url": "https://policycommons.net/artifacts/49506287/massachusetts-freight-advisory-committee-meeting-5-summary/50405012/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "20990334",
@@ -30828,7 +30974,8 @@
     "url": "https://policycommons.net/artifacts/4330276/pedestrian-traffic-fatalities-by-state/5138882/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "35733646",
@@ -30940,7 +31087,8 @@
     "url": "https://policycommons.net/artifacts/4679935/i/5504251/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "35937284",
@@ -31108,7 +31256,8 @@
     "url": "https://policycommons.net/artifacts/58814451/interstate-684-i-684-interstate-84-i-84-transportation-corridor-study-findings-report/59712581/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "13237395",
@@ -31164,7 +31313,8 @@
     "url": "https://policycommons.net/artifacts/27785624/tribal-transportation-program-ttp-bipartisan-infrastructure-law-bil-overview/28685477/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "24960827",
@@ -31675,7 +31825,8 @@
     "url": "https://policycommons.net/artifacts/57194942/district-of-columbia-plan-for-electric-vehicle-infrastructure-deployment/58093162/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11723478",
@@ -31703,7 +31854,8 @@
     "url": "https://policycommons.net/artifacts/11723478/integrated-corridor-management-icm-concept-exploration-for-suffolk-county-department-of-public-works-scdpw-and-new-york-state-department-of-transportation-nysdot-region-10/12614704/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "59737599",
@@ -31844,7 +31996,8 @@
     "url": "https://policycommons.net/artifacts/17075051/document-title/17963560/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "17115261",
@@ -31956,7 +32109,8 @@
     "url": "https://policycommons.net/artifacts/36858461/roadmap-to-automated-mobility-systems/37757798/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11687390",
@@ -31984,7 +32138,8 @@
     "url": "https://policycommons.net/artifacts/11687390/concepts-of-operations-for-autonomous-vehicle-dispatch-operations/12578616/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "52410904",
@@ -32128,7 +32283,8 @@
     "url": "https://policycommons.net/artifacts/11698337/accessible-transportation-technologies-research-initiative-attri-impact-assessment-white-paper/12589563/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "24032678",
@@ -32582,7 +32738,8 @@
     "url": "https://policycommons.net/artifacts/11271878/draft-wildland-fire-evacuation-plan-for-the-valiano-community-san-marcos-fire-department-march-2018/12157063/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11689971",
@@ -32806,7 +32963,8 @@
     "url": "https://policycommons.net/artifacts/11121100/conceptual-wildland-fire-evacuation-plan-for-the-ocean-breeze-community-november-2019/11999909/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "21075093",
@@ -32862,7 +33020,8 @@
     "url": "https://policycommons.net/artifacts/11093833/draft-conceptual-wildland-fire-evacuation-plan-for-the-rancho-guejito-wine-tasting-and-event-venue-county-of-san-diego-plannning-and-development-services-rancho-guejito-17224-san-pasqual-valley-road-april-2020/11972642/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11716361",
@@ -32919,7 +33078,8 @@
     "url": "https://policycommons.net/artifacts/36324935/wildland-fire-evacuation-plan-for-harmony-grove-village-south-community/37224364/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11703369",
@@ -33860,7 +34020,8 @@
     "url": "https://policycommons.net/artifacts/11683352/considerations-of-current-and-emerging-transportation-management-center-data/12574578/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "54036351",
@@ -33952,7 +34113,8 @@
     "url": "https://policycommons.net/artifacts/53719659/transportation-demand-management-tdm-strategies-guide-for-fort-lauderdale/54618086/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "21779142",
@@ -34121,7 +34283,8 @@
     "url": "https://policycommons.net/artifacts/11683978/smart-wayfinding-and-navigation-system-using-high-accuracy-3d-location-technology-final-report/12575204/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11064169",
@@ -34265,7 +34428,8 @@
     "url": "https://policycommons.net/artifacts/11732071/synthesis-of-kentuckyas-traveler-information-systems/12623297/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11737370",
@@ -34349,7 +34513,8 @@
     "url": "https://policycommons.net/artifacts/50949790/how-to-price-congestion/51848469/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "59707410",
@@ -34517,7 +34682,8 @@
     "url": "https://policycommons.net/artifacts/26774315/crowdsourcing-transportation-systems-data/27674190/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "33712782",
@@ -35163,7 +35329,8 @@
     "url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "62349167",
@@ -35499,7 +35666,8 @@
     "url": "https://policycommons.net/artifacts/3517319/scottsdale-smart-city-strategic-roadmap/4317900/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "2204326",
@@ -35724,7 +35892,8 @@
     "url": "https://policycommons.net/artifacts/4724503/virtual-fy-2022-departmental-budget-review-sessions-with-the-budget-advisory-board/5552631/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "11731801",
@@ -35810,7 +35979,8 @@
     "url": "https://policycommons.net/artifacts/4730003/hampshire-street-safety-improvement-project/5558214/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "51453571",
@@ -36153,7 +36323,8 @@
     "url": "https://policycommons.net/artifacts/4312434/ghsa20-20pedestrian20traffic20fatalities20by20state2c20202220preliminary20data2028january-december29/5122824/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "4662508",
@@ -36181,7 +36352,8 @@
     "url": "https://policycommons.net/artifacts/4662508/transportation-trends-and-emerging-technologies-for-the/5487090/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "3478311",
@@ -36351,7 +36523,8 @@
     "url": "https://policycommons.net/artifacts/11720579/real-time-integration-of-arrow-board-messages-into-traveler-information-systems-evaluation/12611805/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "4669306",
@@ -36773,7 +36946,8 @@
     "url": "https://policycommons.net/artifacts/3476004/agenda-city-council-monday-november-28-2022-lorraine-h/4276641/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   },
   {
     "id": "31950680",
@@ -36857,6 +37031,7 @@
     "url": "https://policycommons.net/artifacts/11739579/data-and-modeling-support-of-off-line-and-real-time-decisions-associated-with-integrated-corridor-management/12630805/",
     "original": "",
     "pdf": "",
-    "trials": []
+    "trials": [],
+    "hasExtractedMeasure": true
   }
 ]

@@ -35,7 +35,7 @@ function sourceEvidence(source) {
   const {trial} = source;
   const block = element("section", "", "mt-3 rounded-lg border border-slate-800 bg-slate-950 p-3 text-sm");
   const heading = element("h4", source.title, "font-semibold text-white");
-  const recordPage = source.candidate ? "policy_database.html" : "policy_database_archive.html";
+  const recordPage = "policy_database_archive.html";
   const links = element("p", "", "mt-1 flex flex-wrap gap-x-3 text-xs");
   links.append(link(`Document PC ${source.id}`, `${recordPage}#doc-pc-${source.id}`));
   if (source.pdf) links.append(link("Saved PDF", source.pdf, true));
