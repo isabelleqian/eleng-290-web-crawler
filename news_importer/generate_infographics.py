@@ -138,10 +138,17 @@ COORDINATES_MAP: dict[str, dict[str, float | str]] = {
     "New Haven, Ct": {"lat": 41.3083, "lon": -72.9279, "name": "New Haven, CT"},
     "Fairfield, Ct": {"lat": 41.1412, "lon": -73.2637, "name": "Fairfield, CT"},
     "Augusta, Me": {"lat": 44.3106, "lon": -69.7795, "name": "Augusta, ME"},
+    "Augusta, ME": {"lat": 44.3106, "lon": -69.7795, "name": "Augusta, ME"},
+    "Reno, NV": {"lat": 39.5296, "lon": -119.8138, "name": "Reno, NV"},
+    "Reno, Nv": {"lat": 39.5296, "lon": -119.8138, "name": "Reno, NV"},
+    "Iowa City, IA": {"lat": 41.6611, "lon": -91.5302, "name": "Iowa City, IA"},
+    "Grand Island, NE": {"lat": 40.9264, "lon": -98.3420, "name": "Grand Island, NE"},
     "Naperville": {"lat": 41.7508, "lon": -88.1535, "name": "Naperville, IL"},
     "Evanston": {"lat": 42.0451, "lon": -87.6877, "name": "Evanston, IL"},
     "Davis, CA": {"lat": 38.5449, "lon": -121.7405, "name": "Davis, CA"},
     "Davis, Ca": {"lat": 38.5449, "lon": -121.7405, "name": "Davis, CA"},
+    "Berkeley, CA": {"lat": 37.8715, "lon": -122.2730, "name": "Berkeley, CA"},
+    "Berkeley, Ca": {"lat": 37.8715, "lon": -122.2730, "name": "Berkeley, CA"},
     "Sacramento, CA": {"lat": 38.5816, "lon": -121.4944, "name": "Sacramento, CA"},
     "Baton Rouge, LA": {"lat": 30.4515, "lon": -91.1871, "name": "Baton Rouge, LA"},
     "Knoxville, TN": {"lat": 35.9606, "lon": -83.9207, "name": "Knoxville, TN"},
@@ -150,6 +157,22 @@ COORDINATES_MAP: dict[str, dict[str, float | str]] = {
     "Providence, Ri": {"lat": 41.8240, "lon": -71.4128, "name": "Providence, RI"},
     "Washington Dc": {"lat": 38.9072, "lon": -77.0369, "name": "Washington, DC"},
     "Anchorage, Ak": {"lat": 61.2181, "lon": -149.9003, "name": "Anchorage, AK"},
+    "Medford, MA": {"lat": 42.4184, "lon": -71.1062, "name": "Medford, MA"},
+    "Fremont, CA": {"lat": 37.5485, "lon": -121.9886, "name": "Fremont, CA"},
+    "Johns Creek, GA": {"lat": 34.0289, "lon": -84.1986, "name": "Johns Creek, GA"},
+    "Takoma Park, MD": {"lat": 38.9779, "lon": -77.0075, "name": "Takoma Park, MD"},
+    "San Bruno, CA": {"lat": 37.6305, "lon": -122.4111, "name": "San Bruno, CA"},
+    "Peachtree Corners, GA": {"lat": 33.9698, "lon": -84.2215, "name": "Peachtree Corners, GA"},
+    "Torrance, CA": {"lat": 33.8358, "lon": -118.3406, "name": "Torrance, CA"},
+    "Dubuque, IA": {"lat": 42.5006, "lon": -90.6646, "name": "Dubuque, IA"},
+    "Los Altos Hills, CA": {"lat": 37.3797, "lon": -122.1375, "name": "Los Altos Hills, CA"},
+    "West Lake Hills, TX": {"lat": 30.2921, "lon": -97.8014, "name": "West Lake Hills, TX"},
+    "Douglas County, CO": {"lat": 39.3296, "lon": -104.9297, "name": "Douglas County, CO"},
+    "Corinth, MS": {"lat": 34.9343, "lon": -88.5223, "name": "Corinth, MS"},
+    "Boulder, CO": {"lat": 40.0150, "lon": -105.2705, "name": "Boulder, CO"},
+    "Mount Prospect, IL": {"lat": 42.0664, "lon": -87.9373, "name": "Mount Prospect, IL"},
+    "Sanford, MI": {"lat": 43.6736, "lon": -84.3803, "name": "Sanford, MI"},
+    "Ridgefield, CT": {"lat": 41.2815, "lon": -73.4982, "name": "Ridgefield, CT"},
     # Counties
     "Loudoun County": {"lat": 39.0840, "lon": -77.6412, "name": "Loudoun County, VA"},
     "Fulton County": {"lat": 33.7903, "lon": -84.4677, "name": "Fulton County, GA"},
@@ -163,6 +186,7 @@ COORDINATES_MAP: dict[str, dict[str, float | str]] = {
     "Pennsylvania": {"lat": 41.2033, "lon": -77.1945, "name": "Pennsylvania (State)"},
     "Florida": {"lat": 27.6648, "lon": -81.5158, "name": "Florida (State)"},
     "New Jersey": {"lat": 40.0583, "lon": -74.4057, "name": "New Jersey (State)"},
+    "Wyoming": {"lat": 43.0760, "lon": -107.2903, "name": "Wyoming (State)"},
     "Virginia": {"lat": 37.4316, "lon": -78.6569, "name": "Virginia (State)"},
     "Iowa": {"lat": 41.8780, "lon": -93.0977, "name": "Iowa (State)"},
     "Maine": {"lat": 45.2538, "lon": -69.4455, "name": "Maine (State)"},
@@ -740,23 +764,46 @@ def build_infographic_dataset(input_json_path: Path) -> dict:
 
 
 _OUTSIDE_THEMES: tuple[tuple[str, str, str], ...] = (
-    ("City partnerships with Waze", "Titles about Connected Citizens or a city joining Waze.", r"connected citizens|waze for cities|partnership with waze|joins waze"),
-    ("Waymo and automated vehicles", "Titles about Waymo, robotaxis, or self-driving vehicles.", r"\bwaymo\b|robotaxi|self-driving|driverless|autonomous vehicle"),
-    ("Cameras and automated enforcement", "Titles about cameras, license-plate readers, or photo enforcement.", r"camera|red-light|red light|license plate|\bflock\b|photo enforcement|speed camera"),
-    ("Market-report wires", "Repeated market-research and stock-wire headlines.", r"software industry|briefing\.com|hourly in play|nyse:"),
-    ("Traffic alerts", "Repeated road-alert headlines, including district traffic alerts.", r"traffic alert|traffic advisory"),
-    ("Road-safety campaigns", "Titles about traffic-safety programs or distracted driving.", r"traffic safety|distracted driving|roadway safety"),
-    ("Exit renumbering", "Repeated stories about parkway exit numbers changing.", r"exit number"),
-    ("Police, crime, and crashes", "Titles about police action, crime, or a crash.", r"\bpolice\b|sheriff|\barrest\b|suspect|\bkilled\b|\bfatal\b|\bcrash\b|\baccident\b|shooting"),
-    ("Bills, laws, and hearings", "Titles about a bill, law, legislature, or hearing.", r"\bbill\b|\blaw\b|senate|congress|legislation|hearing"),
-    ("Construction closures and detours", "Titles about a closure, detour, or construction.", r"closure|detour|construction|resurfac|lane reduction"),
-    ("Traffic signals and intersections", "Titles about a signal, traffic light, or intersection.", r"traffic light|traffic signal|intersection"),
-    ("Routine commute reports", "Titles that only describe the day's traffic.", r"morning traffic|rush hour|traffic pattern|usual .*traffic|heavy traffic|moderate .*traffic"),
-    ("Neighborhood speeding and cut-through complaints", "Titles about speeding, diverters, one-way streets, or traffic through a neighborhood.", r"speed|speeder|diverter|one-way|cut-through|cut through|traffic through"),
-    ("Transit, walking, and cycling", "Titles about transit, buses, bicycles, or pedestrians.", r"\btransit\b|\bbus\b|bicycle|bike|cyclist|pedestrian|scooter"),
-    ("Navigation app products", "Titles about Google Maps, Apple Maps, MapQuest, Waze, or GPS as a product.", r"google maps|apple maps|mapquest|\bwaze\b|navigation app|\bgps\b"),
-    ("Company filings and market reports", "Titles about earnings, trademarks, or a market report.", r"earnings|trademark|market report|research and markets|alphabet inc"),
-    ("Mapping data and software", "Titles about GIS, mapping software, or map data.", r"\bgis\b|mapping software|digital map"),
+    (
+        "Emergency responder alerts",
+        "State police, fire departments, and safety agencies pushing real-time responder alerts to navigation apps and first-responder tools.",
+        r"haas alert|safety cloud|move over|move-over|scott's law|quickroute",
+    ),
+    (
+        "Cut-through traffic and street controls",
+        "Local traffic-calming projects, detour spillover, toll diversion, and legal challenges to nonresident street restrictions.",
+        r"leonia|baxter street|protected intersection|sanford|ridgefield|detour|nonresident",
+    ),
+    (
+        "Truck routing and low bridges",
+        "Legislation, local axle limits, and commercial-GPS initiatives addressing truck cut-throughs and bridge strikes.",
+        r"bridge strikes|bridges not bumpers|low bridge|truck bans|truck routes|truck gps|axle restriction",
+    ),
+    (
+        "Traffic data sharing and smart signals",
+        "Cities and agencies exchanging road-closure, connected-vehicle, or AI signal-timing data with platforms.",
+        r"connected citizens|project green light|waycare|partnerships with .*waze",
+    ),
+    (
+        "App regulation and legislation",
+        "Bills, federal oversight proposals, and statutory exemptions addressing navigation apps and driver distraction.",
+        r"ab-2015|ab 2015|grow america|regulate smartphone|regulate maps|dashboard gps|television screens",
+    ),
+    (
+        "Police-location alert debates",
+        "Policy and safety debates over user-reported police and speed-trap alerts in navigation apps.",
+        r"endangering police|speed traps",
+    ),
+    (
+        "Eco-friendly routing",
+        "Platform rollouts and sustainability initiatives around fuel-efficient and eco-friendly routing.",
+        r"eco-friendly routing|fuel-efficient routing",
+    ),
+    (
+        "Other emerging topics",
+        "Standalone navigation coverage outside the main recurring themes.",
+        r"waymo|uplyfting|model context protocol|mcp server|winter olympics|avoid philadelphia",
+    ),
 )
 
 
@@ -788,20 +835,22 @@ def load_outside_codebook(
         source_id = str(article.get("article_id") or "")
         meta = (article_lookup or {}).get(source_id) or {}
         title = str(meta.get("title") or article.get("title") or "")
-        matched = "No shared title pattern"
+        summary = str(meta.get("factual_summary") or meta.get("summary") or "")
+        haystack = f"{title} {summary}".casefold()
+        matched = "Other Emerging Topics"
         for name, _, pattern in compiled:
-            if pattern.search(title.casefold()):
+            if pattern.search(haystack):
                 matched = name
                 break
-        buckets[matched].append(source_id)
+        buckets.setdefault(matched, []).append(source_id)
     notes = {name: note for name, note, _ in _OUTSIDE_THEMES}
-    notes["No shared title pattern"] = "The title does not repeat one of the patterns above."
+    notes["Other Emerging Topics"] = "Articles without a matched measure that fall outside the primary recurring themes."
     ranked = sorted(
-        ((name, ids) for name, ids in buckets.items() if name != "No shared title pattern" and ids),
+        ((name, ids) for name, ids in buckets.items() if name != "Other emerging topics" and ids),
         key=lambda item: (-len(item[1]), item[0]),
     )
-    if buckets["No shared title pattern"]:
-        ranked.append(("No shared title pattern", buckets["No shared title pattern"]))
+    if buckets.get("Other emerging topics"):
+        ranked.append(("Other emerging topics", buckets["Other emerging topics"]))
     return {
         "total": len(articles),
         "unlabeled_count": unlabeled,

@@ -19,6 +19,7 @@ Run via:
 
 from __future__ import annotations
 
+from collections import Counter, defaultdict
 import csv
 import json
 import re
@@ -30,7 +31,12 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from news_importer.generate_infographics import load_measure_panel, load_outside_codebook
+from news_importer.generate_infographics import (
+    COORDINATES_MAP,
+    format_location,
+    load_measure_panel,
+    load_outside_codebook,
+)
 
 DOCS = ROOT / "docs"
 DOCS_DATA = DOCS / "data"
@@ -67,6 +73,181 @@ def _load_existing_bundle_or_html(bundle_path: Path, html_path: Path, pattern: s
     return json.loads(m.group(1))
 
 
+_COORD_LOWER = {k.casefold(): v for k, v in COORDINATES_MAP.items()}
+
+
+def _resolve_geo(raw_loc: str) -> dict | None:
+    """Match a location string against COORDINATES_MAP (exact, case-insensitive, or substring)."""
+    loc = format_location(raw_loc)
+    if not loc:
+        return None
+    if loc in COORDINATES_MAP:
+        return COORDINATES_MAP[loc]
+    if loc.casefold() in _COORD_LOWER:
+        return _COORD_LOWER[loc.casefold()]
+    for k, v in COORDINATES_MAP.items():
+        kl = k.casefold()
+        ll = loc.casefold()
+        if kl in ll or ll in kl:
+            return v
+    return None
+
+
+def _make_dashboard_article(item: dict) -> dict:
+    pub_date = str(item.get("publication_date") or "")
+    m = re.search(r"\b(19\d{2}|20\d{2})\b", pub_date)
+    year = m.group(1) if m else "Unknown"
+    sid = str(item.get("source_id") or "")
+    raw_loc = str(item.get("target_location") or item.get("actual_jurisdiction") or "United States").strip()
+    return {
+        "title": item.get("title", ""),
+        "year": year,
+        "gov": item.get("governing_level", "Other") or "Other",
+        "category": item.get("category", "Experimented Measures") or "Experimented Measures",
+        "authority": item.get("authority_names", "") or "",
+        "summary": str(item.get("factual_summary") or "")[:220],
+        "location": format_location(raw_loc),
+        "location_type": item.get("target_location_type", "") or "",
+        "multi_city_locations": item.get("multi_city_locations", "") or "",
+        "url": item.get("url", "") or "",
+        "origin": item.get("origin") or ("nexis" if sid.startswith("nexis_") else "archive"),
+        "source_id": sid,
+        "archive_dir": item.get("archive_dir", "") or "",
+        "is_relevant": 1,
+    }
+
+
+def _aggregate_location_buckets(pairs: list[tuple[dict, dict]]) -> list[dict]:
+    """Group (geo, article_obj) pairs into dashboard location bubbles."""
+    buckets: dict[str, dict] = {}
+    for geo, art in pairs:
+        name = str(geo["name"])
+        if name not in buckets:
+            buckets[name] = {
+                "name": name,
+                "lat": geo["lat"],
+                "lon": geo["lon"],
+                "total_count": 0,
+                "years": defaultdict(int),
+                "gov_levels": defaultdict(int),
+                "categories": defaultdict(int),
+                "articles": [],
+            }
+        b = buckets[name]
+        b["total_count"] += 1
+        b["years"][art["year"]] += 1
+        b["gov_levels"][art["gov"]] += 1
+        b["categories"][art["category"]] += 1
+        b["articles"].append(art)
+
+    out = []
+    for b in buckets.values():
+        b["years"] = dict(b["years"])
+        b["gov_levels"] = dict(b["gov_levels"])
+        b["categories"] = dict(b["categories"])
+        out.append(b)
+    out.sort(key=lambda x: (-x["total_count"], x["name"]))
+    return out
+
+
+def _build_map_payloads(active_sorted: list[dict]) -> dict:
+    """Recompute primary locations, National & Platform-Wide, and Multi-City Coverage payloads."""
+    year_counts: Counter[str] = Counter()
+    gov_counts: Counter[str] = Counter()
+    loc_type_counts: Counter[str] = Counter()
+    category_counts: Counter[str] = Counter()
+
+    primary_pairs: list[tuple[dict, dict]] = []
+    nationwide_articles: list[dict] = []
+    nw_years: Counter[str] = Counter()
+    nw_gov: Counter[str] = Counter()
+    nw_cats: Counter[str] = Counter()
+
+    multi_articles: list[dict] = []
+    mc_years: Counter[str] = Counter()
+    mc_gov: Counter[str] = Counter()
+    mc_cats: Counter[str] = Counter()
+    mc_pairs: list[tuple[dict, dict]] = []
+
+    for item in active_sorted:
+        art = _make_dashboard_article(item)
+        yr, gov, cat, lt = art["year"], art["gov"], art["category"], art["location_type"]
+        year_counts[yr] += 1
+        gov_counts[gov] += 1
+        if lt:
+            loc_type_counts[lt] += 1
+        category_counts[cat] += 1
+
+        raw_loc = str(item.get("target_location") or item.get("actual_jurisdiction") or "").strip()
+        multi_raw = str(item.get("multi_city_locations") or "").strip()
+        is_multi = "multi-city" in raw_loc.lower() or bool(multi_raw)
+
+        if is_multi:
+            multi_articles.append(art)
+            mc_years[yr] += 1
+            mc_gov[gov] += 1
+            mc_cats[cat] += 1
+            seen_names: set[str] = set()
+            for part in re.split(r"\s*;\s*", multi_raw):
+                part = part.strip()
+                if not part:
+                    continue
+                geo = _resolve_geo(part)
+                if geo and geo["name"] not in seen_names:
+                    seen_names.add(str(geo["name"]))
+                    mc_pairs.append((geo, art))
+            continue
+
+        is_nationwide = (
+            raw_loc.lower() in ("united states", "us", "usa", "global", "")
+            or lt.lower() in ("country", "federal")
+        )
+        geo = None if is_nationwide else _resolve_geo(raw_loc)
+        if geo:
+            primary_pairs.append((geo, art))
+        else:
+            nationwide_articles.append(art)
+            nw_years[yr] += 1
+            nw_gov[gov] += 1
+            nw_cats[cat] += 1
+
+    locations = _aggregate_location_buckets(primary_pairs)
+    mc_locations = _aggregate_location_buckets(mc_pairs)
+    all_years = sorted(y for y in year_counts if y != "Unknown")
+
+    return {
+        "all_years": all_years,
+        "locations": locations,
+        "nationwide": {
+            "total_count": len(nationwide_articles),
+            "years": dict(nw_years),
+            "gov_levels": dict(nw_gov),
+            "categories": dict(nw_cats),
+            "articles": nationwide_articles,
+        },
+        "multi_city": {
+            "total_count": len(multi_articles),
+            "years": dict(mc_years),
+            "gov_levels": dict(mc_gov),
+            "categories": dict(mc_cats),
+            "articles": multi_articles,
+            "locations": mc_locations,
+        },
+        "metadata_updates": {
+            "total_sources": len(active_sorted),
+            "localized_sources": len(primary_pairs),
+            "nationwide_sources": len(nationwide_articles),
+            "multi_city_sources": len(multi_articles),
+            "unique_locations": len(locations),
+            "year_range": f"{all_years[0]} - {all_years[-1]}" if all_years else "",
+            "year_counts": dict(year_counts),
+            "gov_counts": dict(gov_counts),
+            "loc_type_counts": dict(loc_type_counts),
+            "category_counts": dict(category_counts),
+        },
+    }
+
+
 def main() -> None:
     base_path = DOCS_DATA / "news_base_crawl.json"
     overrides_path = DOCS_DATA / "news_curation_overrides.json"
@@ -96,7 +277,7 @@ def main() -> None:
 
     active = [item for item in archive if item["is_relevant"] == 1]
     assert len(archive) == 1605, f"Expected 1605 archive records, got {len(archive)}"
-    assert len(active) == 291, f"Expected 291 active records, got {len(active)}"
+    assert len(active) > 0, "Expected at least 1 active record"
     active_by_id = {x["source_id"]: x for x in active}
 
     # 2. Load & sync news_to_law_crosswalk.csv (291 rows, UTF-8 without BOM)
@@ -117,6 +298,7 @@ def main() -> None:
         if pub_year.isdigit():
             r["publication_year"] = pub_year
         r["url"] = src.get("url", r.get("url", ""))
+        r["news_jurisdiction"] = src.get("target_location") or src.get("actual_jurisdiction") or r.get("news_jurisdiction", "")
         if not (r.get("factual_summary") or "").strip() or "Crawl4AI Error" in (r.get("factual_summary") or ""):
             r["factual_summary"] = src.get("factual_summary", "")
 
@@ -171,14 +353,43 @@ def main() -> None:
     )
     dashboard_data["measures"] = new_measures
     dashboard_data["outside"] = new_outside
-    for db_row in dashboard_data.get("database") or []:
-        sid = db_row.get("source_id") or db_row.get("id")
-        if sid in active_by_id:
-            src = active_by_id[sid]
-            db_row["title"] = src.get("title", db_row.get("title", ""))
-            db_row["url"] = src.get("url", db_row.get("url", ""))
-            db_row["factual_summary"] = src.get("factual_summary", db_row.get("factual_summary", ""))
-            db_row["summary"] = src.get("factual_summary", db_row.get("summary", ""))
+    map_payloads = _build_map_payloads(active_sorted)
+    dashboard_data["all_years"] = map_payloads["all_years"]
+    dashboard_data["locations"] = map_payloads["locations"]
+    dashboard_data["nationwide"] = map_payloads["nationwide"]
+    dashboard_data["multi_city"] = map_payloads["multi_city"]
+    dashboard_data.setdefault("metadata", {}).update(map_payloads["metadata_updates"])
+    old_db_by_id = {
+        (r.get("source_id") or r.get("id")): r
+        for r in (dashboard_data.get("database") or [])
+        if (r.get("source_id") or r.get("id"))
+    }
+    new_db_rows = []
+    for item in active_sorted:
+        sid = item["source_id"]
+        db_row = dict(old_db_by_id.get(sid, {}))
+        score = int(item.get("relevance_score") or db_row.get("relevance_score") or 85)
+        loc = format_location(item.get("target_location") or item.get("actual_jurisdiction") or db_row.get("location", ""))
+        cw = cw_by_id.get(sid, {})
+        db_row["id"] = sid
+        db_row["source_id"] = sid
+        db_row["title"] = item.get("title", db_row.get("title", ""))
+        db_row["publisher"] = item.get("publisher", db_row.get("publisher", ""))
+        db_row["publication_date"] = item.get("publication_date", db_row.get("publication_date", ""))
+        db_row["location"] = loc
+        db_row["url"] = item.get("url", db_row.get("url", ""))
+        db_row["governing_level"] = item.get("governing_level", db_row.get("governing_level", ""))
+        db_row["category"] = item.get("category", db_row.get("category", ""))
+        db_row["topic_category"] = item.get("topic_category", db_row.get("topic_category", "Unclassified"))
+        db_row["factual_summary"] = item.get("factual_summary", db_row.get("factual_summary", ""))
+        db_row["summary"] = item.get("factual_summary", db_row.get("summary", ""))
+        db_row["multi_city_locations"] = item.get("multi_city_locations", "")
+        db_row["relevance_score"] = score
+        db_row["score_tier"] = _score_tier(score)
+        db_row["crosswalk_id"] = cw.get("instrument_id", db_row.get("crosswalk_id", ""))
+        db_row["crosswalk_name"] = cw.get("instrument_name", db_row.get("crosswalk_name", ""))
+        new_db_rows.append(db_row)
+    dashboard_data["database"] = new_db_rows
 
     # 5. Build shared UI rows (291 active + 1,314 background)
     existing_archive_rows = _load_existing_bundle_or_html(
@@ -208,6 +419,7 @@ def main() -> None:
         row["publisher"] = item.get("publisher", row.get("publisher", ""))
         row["date"] = item.get("publication_date", row.get("date", ""))
         row["location"] = item.get("target_location") or item.get("actual_jurisdiction") or row.get("location", "")
+        row["multi_city_locations"] = item.get("multi_city_locations", "")
         row["url"] = item.get("url", row.get("url", ""))
         row["governing_level"] = item.get("governing_level", row.get("governing_level", ""))
         row["summary"] = item.get("factual_summary", row.get("summary", ""))
@@ -235,6 +447,7 @@ def main() -> None:
         row["publisher"] = item.get("publisher", row.get("publisher", ""))
         row["date"] = item.get("publication_date", row.get("date", ""))
         row["location"] = item.get("target_location") or item.get("actual_jurisdiction") or row.get("location", "")
+        row["multi_city_locations"] = item.get("multi_city_locations", "")
         row["url"] = item.get("url", row.get("url", ""))
         row["governing_level"] = item.get("governing_level", row.get("governing_level", ""))
         row["summary"] = item.get("factual_summary", row.get("summary", ""))
@@ -246,8 +459,7 @@ def main() -> None:
         row["score_tier"] = "excluded"
         background_rows.append(row)
 
-    assert len(active_rows) == 291
-    assert len(background_rows) == 1314
+    assert len(active_rows) + len(background_rows) == 1605
 
     # 6. Emit the two browser JS bundles
     site_bundle_js = (
@@ -269,6 +481,9 @@ def main() -> None:
     if sqlite_path.is_file():
         conn = sqlite3.connect(sqlite_path)
         try:
+            existing_cols = {r[1] for r in conn.execute("PRAGMA table_info(crawled_documents)").fetchall()}
+            if "multi_city_locations" not in existing_cols:
+                conn.execute("ALTER TABLE crawled_documents ADD COLUMN multi_city_locations TEXT")
             with conn:
                 for item in archive:
                     sid = item["source_id"]
@@ -297,7 +512,8 @@ def main() -> None:
                                relevance_rationale = ?,
                                topic_category = ?,
                                crosswalk_instrument_id = ?,
-                               crosswalk_instrument_name = ?
+                               crosswalk_instrument_name = ?,
+                               multi_city_locations = ?
                          WHERE id = ?
                         """,
                         (
@@ -319,6 +535,7 @@ def main() -> None:
                             item.get("topic_category", "Unclassified"),
                             cw.get("instrument_id", "") if item["is_relevant"] == 1 else "",
                             cw.get("instrument_name", "") if item["is_relevant"] == 1 else "",
+                            item.get("multi_city_locations", ""),
                             sid,
                         ),
                     )

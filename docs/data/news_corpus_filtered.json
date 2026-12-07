@@ -187,8 +187,8 @@
     "publication_date": "2026-09-10",
     "date": "2026-09-10",
     "location": "Oakland, CA",
-    "actual_jurisdiction": "Oakland, CA",
-    "target_location": "Oakland, CA",
+    "actual_jurisdiction": "California",
+    "target_location": "California",
     "governing_level": "Government: State",
     "url": "https://www.newsbreak.com/the-center-square-509740/4879080325100-gop-pushes-back-on-two-bills-on-california-governor-s-desk",
     "requested_url": "",
@@ -208,7 +208,7 @@
     "crosswalk_name": "California AB 2015 — Navigation Applications Pilot Study",
     "archive_attempt_id": "6KGK-VF03-RSCB-2191-00000-00",
     "authority_names": "Department of Transportation, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -244,8 +244,8 @@
     "publication_date": "2026-09-04",
     "date": "2026-09-04",
     "location": "California",
-    "actual_jurisdiction": "California",
-    "target_location": "California",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.sfgate.com/tech/article/google-traffic-wrong-way-22416144.php",
     "requested_url": "",
@@ -265,7 +265,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:6KF6-GDK3-RT1G-H08X-00000-00",
     "authority_names": "Waze, Google Maps",
-    "target_location_type": "State",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -299,7 +299,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in California.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Atlanta, GA; Boston, MA; Chicago, IL; Los Angeles, CA; Miami, FL; New York, NY; Philadelphia, PA; Salt Lake City, UT; San Francisco, CA; Seattle, WA"
   },
   {
     "id": 7,
@@ -376,8 +377,8 @@
     "publication_date": "2026-08-05",
     "date": "2026-08-05",
     "location": "Los Angeles, CA",
-    "actual_jurisdiction": "Los Angeles, CA",
-    "target_location": "Los Angeles, CA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.businesswire.com/news/home/20260805359454/en/MapQuest-Opens-Its-Mapping-Platform-to-AI-Agents-with-a-New-Model-Context-Protocol-MCP-Server-Plus-1-Billion-Free-Transactions-to-Celebrate",
     "requested_url": "",
@@ -397,7 +398,7 @@
     "crosswalk_name": "Local Police Power & General Highway Authority",
     "archive_attempt_id": "urn:contentItem:6K6T-1YS3-SCBF-7358-00000-00",
     "authority_names": "Los Angeles, Ca",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -1014,8 +1015,8 @@
     "publication_date": "2026-04-22",
     "date": "2026-04-22",
     "location": "Atlanta, GA",
-    "actual_jurisdiction": "Atlanta, GA",
-    "target_location": "Atlanta, GA",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.autoblog.com/news/waymo-robotaxis-finding-potholes-alerting-cities",
     "requested_url": "",
@@ -1035,7 +1036,7 @@
     "crosswalk_name": "California Vehicle Code § 21101 — Local Highway Maintenance & Roadway Safety",
     "archive_attempt_id": "urn:contentItem:6JDF-3MR3-RRYD-H2J8-00000-00",
     "authority_names": "Waze, Google Maps, Waymo",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -1069,7 +1070,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Atlanta, Ga.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 14,
@@ -1080,8 +1082,8 @@
     "publication_date": "2026-04-20",
     "date": "2026-04-20",
     "location": "San Francisco, CA",
-    "actual_jurisdiction": "San Francisco, CA",
-    "target_location": "San Francisco, CA",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.autonews.com/technology/mobility/an-waymo-filling-potholes-0420/",
     "requested_url": "",
@@ -1101,7 +1103,7 @@
     "crosswalk_name": "California Vehicle Code § 21101 — Local Highway Maintenance & Roadway Safety",
     "archive_attempt_id": "urn:contentItem:6JG4-WYK3-RS8N-34M3-00000-00",
     "authority_names": "Waze, Google Maps, Waymo",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -1135,7 +1137,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in San Francisco, Ca.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 18,
@@ -1146,8 +1149,8 @@
     "publication_date": "2026-04-20",
     "date": "2026-04-20",
     "location": "Atlanta, GA",
-    "actual_jurisdiction": "Atlanta, GA",
-    "target_location": "Atlanta, GA",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.mensjournal.com/news/waymo-robotaxis-have-a-new-job-spotting-potholes",
     "requested_url": "",
@@ -1167,7 +1170,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:6JD4-H063-SFWH-73FN-00000-00",
     "authority_names": "Waze, Waymo",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -1195,7 +1198,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Atlanta, Ga.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 19,
@@ -1272,8 +1276,8 @@
     "publication_date": "2026-04-12",
     "date": "2026-04-12",
     "location": "Utah",
-    "actual_jurisdiction": "Utah",
-    "target_location": "Utah",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.autoconnectedcar.com/2026/04/connected-car-news-bosch-qualcomm-frontenac-honk-technologies-curbsidesos-murata-utah-dot-parsons-teletrac-navman-waymo-waze/",
     "requested_url": "",
@@ -1293,7 +1297,7 @@
     "crosswalk_name": "California Vehicle Code § 21101 — Local Highway Maintenance & Roadway Safety",
     "archive_attempt_id": "urn:contentItem:6JBD-P2N3-S4SD-G30W-00000-00",
     "authority_names": "Utah Department of Transportation, Waze, Waymo",
-    "target_location_type": "State",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -1321,7 +1325,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Utah.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 21,
@@ -1513,7 +1518,8 @@
       "Whether municipal public works departments have formal SLAs to repair potholes reported through Waze for Cities.",
       "Whether detection algorithms trigger route avoidances in Waze navigation before road crews complete repairs."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; San Jose, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 24,
@@ -1579,7 +1585,8 @@
       "Whether crowdsourced user verification in Waze filters out false-positive detections from autonomous vehicles.",
       "How long pothole hazard markers persist in Waze routing algorithms after municipal road crews finish repairs."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 27,
@@ -1590,8 +1597,8 @@
     "publication_date": "2026-04-09",
     "date": "2026-04-09",
     "location": "San Antonio, TX",
-    "actual_jurisdiction": "San Antonio, TX",
-    "target_location": "San Antonio, TX",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.pcmag.com/news/waymo-has-a-new-job-scanning-for-potholes",
     "requested_url": "",
@@ -1611,7 +1618,7 @@
     "crosswalk_name": "California Vehicle Code § 21101 — Local Highway Maintenance & Roadway Safety",
     "archive_attempt_id": "urn:contentItem:6KGF-HR53-S7DN-M2H1-00000-00",
     "authority_names": "San Antonio, Tx Department of Transportation, Waze, Google Maps, Waymo",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -1639,7 +1646,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in San Antonio, Tx.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 26,
@@ -1650,8 +1658,8 @@
     "publication_date": "2026-04-09",
     "date": "2026-04-09",
     "location": "New York",
-    "actual_jurisdiction": "New York",
-    "target_location": "New York",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.cnet.com/home/electric-vehicles/waymo-waze-partnership-track-potholes/",
     "requested_url": "",
@@ -1671,7 +1679,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:6KFT-KTJ3-S8NW-80HD-00000-00",
     "authority_names": "Waze, Waymo",
-    "target_location_type": "State",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -1705,7 +1713,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in New York.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 28,
@@ -1716,8 +1725,8 @@
     "publication_date": "2026-04-09",
     "date": "2026-04-09",
     "location": "San Francisco, CA",
-    "actual_jurisdiction": "San Francisco, CA",
-    "target_location": "San Francisco, CA",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.fastcompany.com/91524663/waymo-waze-teaming-up-to-save-your-car-tires-from-potholes",
     "requested_url": "",
@@ -1737,7 +1746,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:6J9S-VFV3-SG7J-T1CW-00000-00",
     "authority_names": "San Francisco, Ca Department of Transportation, Waze, Google Maps, Waymo",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -1770,7 +1779,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in San Francisco, Ca.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   {
     "id": 25,
@@ -1781,8 +1791,8 @@
     "publication_date": "2026-04-09",
     "date": "2026-04-09",
     "location": "California",
-    "actual_jurisdiction": "California",
-    "target_location": "California",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location": "United States (Multi-City)",
     "governing_level": "Company",
     "url": "https://www.sfchronicle.com/bayarea/article/waymo-revolutionized-self-driving-company-fix-22197359.php",
     "requested_url": "",
@@ -1802,7 +1812,7 @@
     "crosswalk_name": "California Vehicle Code § 21101 — Local Highway Maintenance & Roadway Safety",
     "archive_attempt_id": "urn:contentItem:6J9M-YV13-SHR3-92B8-00000-00",
     "authority_names": "Waze, Google Maps, Waymo",
-    "target_location_type": "State",
+    "target_location_type": "Multi-City",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -1836,7 +1846,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in California.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "San Francisco, CA; Phoenix, AZ; Los Angeles, CA; Atlanta, GA; Austin, TX"
   },
   {
     "id": 29,
@@ -2014,66 +2025,6 @@
     ],
     "quality_flags": [],
     "unresolved_questions": [],
-    "discovery_records": []
-  },
-  {
-    "id": 32,
-    "source_id": "nexis_urn:contentItem:6HT2-YKC3-RVFX-C160-00000-00",
-    "website_row": 32,
-    "title": "Overlooked Google Maps features every road tripper should be using",
-    "publisher": "Pocket-lint",
-    "publication_date": "2026-01-30",
-    "date": "2026-01-30",
-    "location": "San Antonio, TX",
-    "actual_jurisdiction": "San Antonio, TX",
-    "target_location": "San Antonio, TX",
-    "governing_level": "Company",
-    "url": "https://www.pocket-lint.com/use-google-maps-to-scout-out-a-long-drive/",
-    "requested_url": "",
-    "final_url": "https://www.pocket-lint.com/use-google-maps-to-scout-out-a-long-drive/",
-    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-navigation-app-AND-avoid-residential-street/urn-contentItem-6HT2-YKC3-RVFX-C160-00000-00",
-    "factual_summary": "A road-trip guide described using Google Maps to compare routes, review hotels and attractions, bookmark destinations and identify fuel or charging stops. The writer recommended offline maps, contingency stops, route sharing and desktop planning before sending directions to a phone. It also advised carrying paper maps and emergency supplies in case a phone or connection became unavailable.",
-    "summary": "A road-trip guide described using Google Maps to compare routes, review hotels and attractions, bookmark destinations and identify fuel or charging stops. The writer recommended offline maps, contingency stops, route sharing and desktop planning before sending directions to a phone. It also advised carrying paper maps and emergency supplies in case a phone or connection became unavailable.",
-    "category": "Experimented Measures",
-    "measures": "A1",
-    "is_project_relevant": 1,
-    "relevance_tier": "In-Scope",
-    "exclusion_reason": "",
-    "relevance_score": 85,
-    "relevance_rationale": "Analysis of navigation platform routing patterns, feature updates, and commuter navigation behavior.",
-    "topic_category": "Platform Features & Routing Algorithms",
-    "crosswalk_id": "GEN-LOCAL-POLICE-POWER",
-    "crosswalk_name": "Local Police Power & General Highway Authority",
-    "archive_attempt_id": "urn:contentItem:6HT2-YKC3-RVFX-C160-00000-00",
-    "authority_names": "San Antonio, Tx Department of Transportation, Google Maps",
-    "target_location_type": "City",
-    "source_type": "news reporting",
-    "community_feedback": [],
-    "supporting_passages": [
-      {
-        "claim_topic": "Navigation app routing intervention or coordination",
-        "verbatim_text": "urn:contentItem:6HT2-YKC3-RVFX-C160-00000-00  Overlooked Google Maps features every road tripper should be using  2026-01-30T00:00:00Z  2026-10-14T00:34:42Z   LexisNexis            Overlooked Google Maps features every road tripper should be using     The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the \"Newstex Authoritative Content\") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors.",
-        "verified": true,
-        "verification_note": "Markup-stripped normalized match"
-      },
-      {
-        "claim_topic": "Operational policy mechanism or observed traffic condition",
-        "verbatim_text": "Stories from such authors are provided \"AS IS,\" with no warranties, and confer no rights.",
-        "verified": true,
-        "verification_note": "Exact verbatim match"
-      },
-      {
-        "claim_topic": "Operational policy mechanism or observed traffic condition",
-        "verbatim_text": "The material and information provided in Newstex Authoritative Content are for general information only and should not, in any respect, be relied on as professional advice.",
-        "verified": true,
-        "verification_note": "Exact verbatim match"
-      }
-    ],
-    "quality_flags": [],
-    "unresolved_questions": [
-      "Long-term traffic diversion effects on adjacent secondary roads in San Antonio, Tx.",
-      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
-    ],
     "discovery_records": []
   },
   {
@@ -2328,8 +2279,8 @@
     "publication_date": "2025-12-15",
     "date": "2025-12-15",
     "location": "New York, NY",
-    "actual_jurisdiction": "New York, NY",
-    "target_location": "New York, NY",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Government: Federal",
     "url": "https://latimer.house.gov/media/press-releases/reps-latimer-bresnahan-introduce-legislation-prevent-bridge-strikes-large",
     "requested_url": "",
@@ -2349,7 +2300,7 @@
     "crosswalk_name": "Federal H.R. 6531 — Bridges Not Bumpers Act of 2025",
     "archive_attempt_id": "urn:contentItem:6HFB-7F23-SBRV-H1GS-00000-00",
     "authority_names": "New York, Ny",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [
       {
@@ -2585,9 +2536,9 @@
     "publication_date": "2025-11-12",
     "date": "2025-11-12",
     "location": "San Francisco, CA",
-    "actual_jurisdiction": "San Francisco, CA",
-    "target_location": "San Francisco, CA",
-    "governing_level": "Government: City",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
+    "governing_level": "Company",
     "url": "https://www.businesswire.com/news/home/20251112311160/en/",
     "requested_url": "",
     "final_url": "https://www.businesswire.com/news/home/20251112311160/en/",
@@ -2606,7 +2557,7 @@
     "crosswalk_name": "New York S6197 — Bridge Clearance Electronic Mapping Disclosure",
     "archive_attempt_id": "urn:contentItem:6H62-XB83-S25R-T4M5-00000-00",
     "authority_names": "San Francisco, Ca Department of Transportation",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -2699,6 +2650,73 @@
     "discovery_records": []
   },
   {
+    "source_id": "nexis_urn:contentItem:6GW8-YRN3-RT7H-30P3-00000-00",
+    "archive_attempt_id": "urn:contentItem:6GW8-YRN3-RT7H-30P3-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A6GW8-YRN3-RT7H-30P3-00000-00",
+    "title": "Iowa City Fire Department installs new alert system for road safety - The Daily Iowan",
+    "publisher": "University Wire",
+    "publication_date": "2025-10-01",
+    "actual_jurisdiction": "Iowa City, IA",
+    "governing_level": "Government: City",
+    "authority_names": "Iowa Department of Transportation, Waze",
+    "target_location_type": "City",
+    "target_location": "Iowa City, IA",
+    "source_type": "government material",
+    "factual_summary": "Iowa City Fire Department installed HAAS Alert in its battalion chief’s command vehicle, automatically warning nearby Apple Maps and Waze users when emergency lights activate. The chief reported reaching over 300 drivers in August. New fire vehicles were expected with the system included, while the ambulance service considered costs and possible phased adoption. Police said they had no current implementation plans.",
+    "measures": [
+      {
+        "actor": "Iowa Department of Transportation, Waze",
+        "mechanism": "Traffic management and navigation routing coordination concerning Iowa.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in Iowa.",
+        "status": "piloted",
+        "governing_level": "Government: County",
+        "authority_names": "Iowa Department of Transportation, Waze",
+        "target_location_type": "State",
+        "target_location": "Iowa",
+        "implementation_dates": "2025-10-01",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:6GW8-YRN3-RT7H-30P3-00000-00  Iowa City Fire Department installs new alert system for road safety - The Daily Iowan  2025-10-01T00:00:00Z  2026-10-13T22:16:58Z   LexisNexis         NEWS  Pg.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "1        Iowa City Fire Department installs new alert system for road safety - The Daily Iowan      content\"class=\"skip-to-content\"&gt;Skip to Content  The Daily Iowan  Donate   •   News Campus Crime/Courts Downtown Higher Education Local Government Real Estate Edition     •   Politics Local State National Election 2024     •   Sports Football Caitlin Clark Women's Basketball Wrestling Men's Basketball     •   Opinions Columns Editorials Guest Opinions Letters to the Editor Editorial Policy     •   Arts Music Events Theater Features Student Spotlight     •   Multimedia Photo Video Graphics Podcast Projects     •   DITV Latest Newscast Previous Newscasts News Sports Arts &amp; Culture     •   Public Notices       •   More      Facebook  Instagram  YouTube  Search this site  Submit Search  Open Navigation Menu  The Daily Iowan   •   News News     •   Politics     •   Sports     •   WNBA Pregame     •   Opinions     •   Arts     •   Multimedia Photo Video Podcasts     •   Projects     •   Amplify     •   Contact     •   Staff     •   Advertise     •   DITV News Video       •   More      The Daily Iowan  Open Search Bar  Search this site  Submit Search  Open Navigation Menu  The Daily Iowan   •   News News     •   Politics     •   Sports     •   WNBA Pregame     •   Opinions     •   Arts     •   Multimedia Photo Video Podcasts     •   Projects     •   Amplify     •   Contact     •   Staff     •   Advertise     •   DITV News Video       •   More      The Daily Iowan  Open Search Bar  Search this site  Submit Search  Top Stories  New plans for affordable housing in IC following closure of Roosevelt ElementaryIC community members rally for free speechReview | Renée Elise Goldsberry found her way to be 'Satisfied'Iowa City Fire Department installs new alert system for road safetyUI launches new resource committee focused on financial success  Iowa City Fire Department installs new alert system for road safety  The HAAS Alert system has already alerted over 300 drivers of incoming emergency vehicles while on the road.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "Jacob Calvin, News Reporter  October 1, 2025  Reece Schrader Photo illustration of implementation of the hands free driving as local law enforcement gives insight on the future on the newly implemented legislation.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in Iowa.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-6GW8-YRN3-RT7H-30P3-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 88,
+    "relevance_rationale": "In-Scope (88%): Iowa City Fire Department deployed HAAS Alert Safety Cloud to send real-time responder warnings to Waze and Apple Maps users.",
+    "topic_category": "Public-Private Data Partnerships",
+    "url": "https://dailyiowan.com/2025/10/01/iowa-city-fire-department-installs-new-alert-system-for-road-safety/"
+  },
+  {
     "id": 43,
     "source_id": "nexis_urn:contentItem:6GVW-HTD3-S60Y-R4MF-00000-00",
     "website_row": 43,
@@ -2707,8 +2725,8 @@
     "publication_date": "2025-09-30",
     "date": "2025-09-30",
     "location": "Los Angeles, CA",
-    "actual_jurisdiction": "Los Angeles, CA",
-    "target_location": "Los Angeles, CA",
+    "actual_jurisdiction": "San Bruno, CA",
+    "target_location": "San Bruno, CA",
     "governing_level": "Company",
     "url": "https://www.businessinsider.com/san-bruno-police-pull-over-waymo-illegal-turn-autonomous-vehicle-2025-9",
     "requested_url": "",
@@ -3257,8 +3275,8 @@
     "publication_date": "2025-06-02",
     "date": "2025-06-02",
     "location": "Chicago, IL",
-    "actual_jurisdiction": "Chicago, IL",
-    "target_location": "Chicago, IL",
+    "actual_jurisdiction": "Mount Prospect, IL",
+    "target_location": "Mount Prospect, IL",
     "governing_level": "Government: City",
     "url": "https://www.dailyherald.com/2025/06/02/after-decades-of-complaints-mount-prospect-is-looking-at-ways-to-slow-drivers-in-popular-cut-through-route/",
     "requested_url": "",
@@ -3320,8 +3338,8 @@
     "publication_date": "2025-06-02",
     "date": "2025-06-02",
     "location": "Midland, MI",
-    "actual_jurisdiction": "Midland, MI",
-    "target_location": "Midland, MI",
+    "actual_jurisdiction": "Sanford, MI",
+    "target_location": "Sanford, MI",
     "governing_level": "Government: State",
     "url": "https://www.ourmidland.com/news/article/us-10-detour-sends-traffic-sanford-sparks-safety-20357062.php",
     "requested_url": "",
@@ -3494,6 +3512,73 @@
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
     "discovery_records": []
+  },
+  {
+    "source_id": "nexis_urn:contentItem:6FK8-WHT3-S98V-931T-00000-00",
+    "archive_attempt_id": "urn:contentItem:6FK8-WHT3-S98V-931T-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A6FK8-WHT3-S98V-931T-00000-00",
+    "title": "State Police remind drivers to move over or get pulled over",
+    "publisher": "The Telegraph (Alton, Illinois)",
+    "publication_date": "2025-04-16",
+    "actual_jurisdiction": "Illinois",
+    "governing_level": "Government: State",
+    "authority_names": "United States Department of Transportation, United States State Police, Waze, Google Maps",
+    "target_location_type": "State",
+    "target_location": "Illinois",
+    "source_type": "government material",
+    "factual_summary": "Illinois State Police and transportation officials announced stricter enforcement of the move-over law, saying violations would receive tickets rather than warnings. They described partnerships with Google Public Sector and HAAS Alert that send roadside warnings through navigation apps and supported vehicle displays. Officials reported five move-over crashes injuring four troopers already in 2025 and urged motorists to slow down and give emergency vehicles space.",
+    "measures": [
+      {
+        "actor": "United States Department of Transportation, United States State Police, Waze, Google Maps",
+        "mechanism": "Traffic management and navigation routing coordination concerning United States.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in United States.",
+        "status": "implemented",
+        "governing_level": "Government: State",
+        "authority_names": "United States Department of Transportation, United States State Police, Waze, Google Maps",
+        "target_location_type": "Country",
+        "target_location": "United States",
+        "implementation_dates": "2025-04-16",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:6FK8-WHT3-S98V-931T-00000-00  State Police remind drivers to move over or get pulled over  2025-04-16T00:00:00Z  2026-10-13T21:02:27Z   LexisNexis         A  Pg.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "A006        State Police remind drivers to move over or get pulled over    Illinois State Police     1) PHOTO: Illinois State Police Trooper Alex Womack stands beside his wrecked squad.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "Womack sustained arm, leg and back injuries when a driver failed to move over and required more than a year off work to recover.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in United States.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-6FK8-WHT3-S98V-931T-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 88,
+    "relevance_rationale": "In-Scope (88%): Illinois State Police and IDOT Move Over enforcement announcement highlighting partnerships with Google Public Sector (Waze/Google Maps) and HAAS Alert.",
+    "topic_category": "Public-Private Data Partnerships",
+    "url": "https://isp.illinois.gov/Media/PressReleaseFile/2159"
   },
   {
     "id": 56,
@@ -4434,6 +4519,197 @@
     "discovery_records": []
   },
   {
+    "source_id": "nexis_urn:contentItem:6BSM-N8S1-F03R-N0N3-00000-00",
+    "archive_attempt_id": "urn:contentItem:6BSM-N8S1-F03R-N0N3-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A6BSM-N8S1-F03R-N0N3-00000-00",
+    "title": "Wyoming sharing road-closure data with Google Maps through consulting firm Trihydro",
+    "publisher": "Transportation Today",
+    "publication_date": "2024-04-12",
+    "actual_jurisdiction": "Wyoming",
+    "governing_level": "Government: State",
+    "authority_names": "Alaska Department of Transportation, Google Maps",
+    "target_location_type": "State",
+    "target_location": "Wyoming",
+    "source_type": "news reporting",
+    "factual_summary": "Wyoming DOT agreed to use consulting firm Trihydro to distribute Situation Data Exchange information through Google Maps. Officials sought faster, more accurate road-closure information after winter interstate closures led some navigation apps to send drivers onto dangerous secondary roads. The article reports that one prior storm required 28 search-and-rescue missions in Sweetwater County. The data-sharing arrangement is intended to help travelers and emergency responders.",
+    "measures": [
+      {
+        "actor": "Alaska Department of Transportation, Google Maps",
+        "mechanism": "Traffic management and navigation routing coordination concerning Alaska.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in Alaska.",
+        "status": "implemented",
+        "governing_level": "Government: State",
+        "authority_names": "Alaska Department of Transportation, Google Maps",
+        "target_location_type": "State",
+        "target_location": "Alaska",
+        "implementation_dates": "2024-04-12",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:6BSM-N8S1-F03R-N0N3-00000-00  Wyoming sharing road-closure data with Google Maps through consulting firm Trihydro  2024-04-12T00:00:00Z  2026-10-13T21:02:52Z   LexisNexis            Wyoming sharing road-closure data with Google Maps through consulting firm Trihydro     The views expressed in any and all content distributed by Newstex and its re-distributors (collectively, the \"Newstex Authoritative Content\") are solely those of the respective author(s) and not necessarily the views of Newstex or its re-distributors.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "Melina Druga        Apr 12, 2024( Transportation Today:  https://transportationtodaynews.com  Delivered by Newstex)    https://transportationtodaynews.com/news/32713-wyoming-sharing-road-closure-data-with-google-maps-through-consulting-firm-trihydro/  The Wyoming Department of Transportation (WYDOT) recently entered into an agreement with engineering and environmental consulting firm Trihydro to be a third-party distributor of Situation Data Exchange (SDX) data through Google Maps.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "The post Wyoming sharing road-closure data with Google Maps through consulting firm Trihydro[1] appeared first on Transportation Today[2].",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in Alaska.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-6BSM-N8S1-F03R-N0N3-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 94,
+    "relevance_rationale": "In-Scope (94%): Wyoming DOT partnered with Trihydro and Google Maps to distribute live road-closure data after winter closures led navigation apps to route drivers onto dangerous secondary roads.",
+    "topic_category": "Public-Private Data Partnerships",
+    "url": "https://transportationtodaynews.com/news/32713-wyoming-sharing-road-closure-data-with-google-maps-through-consulting-firm-trihydro/"
+  },
+  {
+    "source_id": "nexis_urn:contentItem:6BHT-CCR1-F12F-F01V-00000-00",
+    "archive_attempt_id": "urn:contentItem:6BHT-CCR1-F12F-F01V-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A6BHT-CCR1-F12F-F01V-00000-00",
+    "title": "GIFD ALERTING PUBLIC THROUGH SAFETY CLOUD",
+    "publisher": "Central Nebraska Today",
+    "publication_date": "2024-03-08",
+    "actual_jurisdiction": "Grand Island, NE",
+    "governing_level": "Government: City",
+    "authority_names": "Waze",
+    "target_location_type": "City",
+    "target_location": "Grand Island, NE",
+    "source_type": "company statement",
+    "factual_summary": "Grand Island Fire Department began adding HAAS Alert’s Safety Cloud to its fire vehicles to warn nearby drivers when responders are traveling or working at incidents. Notifications can appear in supported navigation apps and vehicle displays, with the announcement describing warnings up to 30 seconds ahead. Officials presented the system as additional protection alongside lights, sirens and Nebraska’s move-over requirements.",
+    "measures": [
+      {
+        "actor": "Waze",
+        "mechanism": "Traffic management and navigation routing coordination concerning Nebraska.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in Nebraska.",
+        "status": "implemented",
+        "governing_level": "Company",
+        "authority_names": "Waze",
+        "target_location_type": "State",
+        "target_location": "Nebraska",
+        "implementation_dates": "2024-03-08",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:6BHT-CCR1-F12F-F01V-00000-00  GIFD ALERTING PUBLIC THROUGH SAFETY CLOUD  2024-03-08T00:00:00Z  2026-10-14T00:08:22Z   LexisNexis            GIFD ALERTING PUBLIC THROUGH SAFETY CLOUD      GRAND ISLAND, Mo., March 8 -- The city of Grand Island issued the following news release:  In an effort to enhance road safety and protect first responders, the Grand Island Fire Department is now integrating HAAS Alert's Safety Cloud(R) digital alerting into their fire apparatus.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "This collision prevention service enables the delivery of real-time alerts to Nebraska drivers when emergency services are active in the vicinity.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "Safety Cloud boosts driver compliance with Move Over Laws by dispatching real-time notifications when first responders are en route or on-scene.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [
+      {
+        "code": "flag_corporate_press_release",
+        "description": "Newswire press release from commercial platform."
+      }
+    ],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in Nebraska.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-6BHT-CCR1-F12F-F01V-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 88,
+    "relevance_rationale": "In-Scope (88%): Grand Island Fire Department deployed HAAS Alert Safety Cloud so responder alerts appear in supported navigation apps (Waze, Apple Maps).",
+    "topic_category": "Public-Private Data Partnerships",
+    "url": "https://www.centralnebraskatoday.com/2024/03/07/grand-island-fire-department-has-new-way-to-warn-drivers-to-move-over/"
+  },
+  {
+    "source_id": "nexis_urn:contentItem:6KGF-P7K3-RTG9-X183-00000-00",
+    "archive_attempt_id": "urn:contentItem:6KGF-P7K3-RTG9-X183-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A6KGF-P7K3-RTG9-X183-00000-00",
+    "title": "Waze update: 6 new features added to make driving safer, easier",
+    "publisher": "Mashable",
+    "publication_date": "2024-03-05",
+    "actual_jurisdiction": "United States",
+    "governing_level": "Company",
+    "authority_names": "Waze",
+    "target_location_type": "National",
+    "target_location": "United States",
+    "source_type": "news reporting",
+    "factual_summary": "Waze announced six feature updates for 2024, including roundabout lane guidance, warnings of upcoming speed-limit decreases, additional road-hazard alerts and easier comparisons of favorite routes with alternatives. Emergency-vehicle alerts were already available in selected countries. A Flash partnership would add parking-garage details and reservations at more than 30,000 locations in the United States and Canada, with other features rolling out over the following weeks and months.",
+    "measures": [
+      {
+        "actor": "Waze",
+        "mechanism": "In-app guidance for roundabouts, speed-limit changes, parking, and crash history.",
+        "purpose": "Give drivers more information while they are being routed.",
+        "status": "implemented",
+        "governing_level": "Company",
+        "authority_names": "Waze",
+        "target_location_type": "Country",
+        "target_location": "United States",
+        "implementation_dates": "2024-03-05",
+        "reported_effects": "",
+        "demonstrated_causal_effects": ""
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Waze routing and safety alerts",
+        "verbatim_text": "advanced guidance for navigating tricky roundabouts to real-time alerts for upcoming speed limit changes and detailed parking information",
+        "verified": true,
+        "verification_note": "Plaintext normalized match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/emergency-vehicles/urn-contentItem-6KGF-P7K3-RTG9-X183-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 90,
+    "relevance_rationale": "In-Scope (90%): Waze rolled out 6 new navigation safety features including sharp-curve, speed-bump, toll, and emergency-vehicle alerts.",
+    "topic_category": "Platform Features & Routing Algorithms",
+    "url": "https://mashable.com/article/waze-update-6-new-features"
+  },
+  {
     "id": 73,
     "source_id": "nexis_urn:contentItem:6B7W-MFF1-DY37-F06D-00000-00",
     "website_row": 73,
@@ -4559,7 +4835,7 @@
     "location": "Boston, MA",
     "actual_jurisdiction": "Boston, MA",
     "target_location": "Boston, MA",
-    "governing_level": "Government: Federal",
+    "governing_level": "Government: Regional",
     "url": "https://www.mbta.com/news/2023-12-29/mbta-bids-farewell-2023-and-welcomes-the-new-year-momentum-infrastructure",
     "requested_url": "",
     "final_url": "https://www.mbta.com/news/2023-12-29/mbta-bids-farewell-2023-and-welcomes-the-new-year-momentum-infrastructure",
@@ -4809,8 +5085,8 @@
     "publication_date": "2023-03-18",
     "date": "2023-03-18",
     "location": "Davis, California",
-    "actual_jurisdiction": "Davis, California",
-    "target_location": "Davis, California",
+    "actual_jurisdiction": "Davis, CA",
+    "target_location": "Davis, CA",
     "governing_level": "Government: City",
     "url": "https://www.davisvanguard.org/2023/03/council-set-to-approve-a-mace-blvd-redesign-plan/",
     "requested_url": "",
@@ -5400,72 +5676,6 @@
     "discovery_records": []
   },
   {
-    "id": 91,
-    "source_id": "nexis_urn:contentItem:65DP-FK61-JBVK-H19V-00000-00",
-    "website_row": 91,
-    "title": "A not-too-modest proposal for a zero-emission U.S. transmission grid: Inter-regional planning, siting, funding & grid enhancing technologies will be key",
-    "publisher": "Electricity Journal",
-    "publication_date": "2022-05-01",
-    "date": "2022-05-01",
-    "location": "Washington, DC",
-    "actual_jurisdiction": "Washington, DC",
-    "target_location": "Washington, DC",
-    "governing_level": "Government: Federal",
-    "url": "https://doi.org/10.1016/j.tej.2022.107091",
-    "requested_url": "",
-    "final_url": "https://doi.org/10.1016/j.tej.2022.107091",
-    "archive_dir": "data/nexis/navigation-app-OR-Waze-OR-Google-Maps-AND-metropolitan-planning-organization-OR-/urn-contentItem-65DP-FK61-JBVK-H19V-00000-00",
-    "factual_summary": "The article explained transmission-grid topology optimization as software that identifies circuit-switching configurations to redirect electricity away from congested lines. It compared the approach with Waze rerouting drivers and discussed potential responses to outages, maintenance and changing generation. Citing studies, the author argued that optimization could increase transfer capacity and reduce congestion, while questioning utility incentives for broader adoption.",
-    "summary": "The article explained transmission-grid topology optimization as software that identifies circuit-switching configurations to redirect electricity away from congested lines. It compared the approach with Waze rerouting drivers and discussed potential responses to outages, maintenance and changing generation. Citing studies, the author argued that optimization could increase transfer capacity and reduce congestion, while questioning utility incentives for broader adoption.",
-    "category": "Both",
-    "measures": "A1",
-    "is_project_relevant": 1,
-    "relevance_tier": "In-Scope",
-    "exclusion_reason": "",
-    "relevance_score": 85,
-    "relevance_rationale": "Analysis of navigation platform routing patterns, feature updates, and commuter navigation behavior.",
-    "topic_category": "Platform Features & Routing Algorithms",
-    "crosswalk_id": "GEN-LOCAL-POLICE-POWER",
-    "crosswalk_name": "Local Police Power & General Highway Authority",
-    "archive_attempt_id": "urn:contentItem:65DP-FK61-JBVK-H19V-00000-00",
-    "authority_names": "Waze",
-    "target_location_type": "City",
-    "source_type": "government material",
-    "community_feedback": [
-      {
-        "who_expressed": "New York, District of Columbia residents and motorists",
-        "what_concerned_them": "Concerns regarding cut-through traffic, navigational routing, and neighborhood road safety in New York, District of Columbia.",
-        "which_measure": "Traffic management and navigation routing coordination concerning New York, District of Columbia."
-      }
-    ],
-    "supporting_passages": [
-      {
-        "claim_topic": "Navigation app routing intervention or coordination",
-        "verbatim_text": "urn:contentItem:65DP-FK61-JBVK-H19V-00000-00  A not-too-modest proposal for a zero-emission U.S.",
-        "verified": true,
-        "verification_note": "Markup-stripped normalized match"
-      },
-      {
-        "claim_topic": "Operational policy mechanism or observed traffic condition",
-        "verbatim_text": "transmission grid: Inter-regional planning, siting, funding &amp; grid enhancing technologies will be key  2026-10-14T00:36:55Z  2026-10-14T00:36:55Z   LexisNexis          Received: January 16, 2022; Accepted: February 8, 2022         A not-too-modest proposal for a zero-emission U.S.",
-        "verified": true,
-        "verification_note": "Markup-stripped normalized match"
-      },
-      {
-        "claim_topic": "Operational policy mechanism or observed traffic condition",
-        "verbatim_text": "transmission grid: Inter-regional planning, siting, funding &amp; grid enhancing technologies will be key      Jeffrey D.",
-        "verified": true,
-        "verification_note": "Markup-stripped normalized match"
-      }
-    ],
-    "quality_flags": [],
-    "unresolved_questions": [
-      "Long-term traffic diversion effects on adjacent secondary roads in New York, District of Columbia.",
-      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
-    ],
-    "discovery_records": []
-  },
-  {
     "id": 92,
     "source_id": "nexis_urn:contentItem:6558-9M51-JCMN-Y2D2-00000-00",
     "website_row": 92,
@@ -5914,8 +6124,8 @@
     "publication_date": "2021-09-29",
     "date": "2021-09-29",
     "location": "Miami, FL",
-    "actual_jurisdiction": "Miami, FL",
-    "target_location": "Miami, FL",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A63R9-37F1-DY2V-D1J7-00000-00",
     "requested_url": "",
@@ -5935,7 +6145,7 @@
     "crosswalk_name": "Waze Connected Citizens Program / Waze for Cities Bilateral Data Agreement",
     "archive_attempt_id": "urn:contentItem:63R9-37F1-DY2V-D1J7-00000-00",
     "authority_names": "Miami, Fl Department of Transportation, Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -6345,7 +6555,7 @@
     "location": "Austin, TX",
     "actual_jurisdiction": "Austin, TX",
     "target_location": "Austin, TX",
-    "governing_level": "Government: City",
+    "governing_level": "Government: Regional",
     "url": "https://www.prweb.com/releases/connected-vehicle-technology-and-artificial-intelligence-transforming-the-approach-to-traffic-management-in-central-texas-887270094.html",
     "requested_url": "",
     "final_url": "https://www.itsinternational.com/waycare-uses-ai-manage-texas-traffic/",
@@ -6408,9 +6618,9 @@
     "publication_date": "2021-04-10",
     "date": "2021-04-10",
     "location": "Newark, NJ",
-    "actual_jurisdiction": "Newark, NJ",
-    "target_location": "Newark, NJ",
-    "governing_level": "Government: City",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
+    "governing_level": "Non-Government Organization",
     "url": "https://egbertowillies.com/2021/04/10/what-are-the-environmental-pros-and-cons-of-so-many-of-us-relying-on-gps-apps/",
     "requested_url": "",
     "final_url": "https://hudsonvalleypress.com/2021/04/14/environmental-pros-and-cons-of-so-many-of-us-relying-on-gps/",
@@ -6429,7 +6639,7 @@
     "crosswalk_name": "Cal. Veh. Code § 21101 Local Traffic Regulation",
     "archive_attempt_id": "urn:contentItem:62DF-D1M1-F03R-N0P8-00000-00",
     "authority_names": "Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -6528,8 +6738,8 @@
     "publication_date": "2021-04-06",
     "date": "2021-04-06",
     "location": "New Haven, CT",
-    "actual_jurisdiction": "New Haven, CT",
-    "target_location": "New Haven, CT",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-demands-tech-companies-upgrade-gps-apps-after-trucks-hit-overpasses",
     "requested_url": "",
@@ -6549,7 +6759,7 @@
     "crosswalk_name": "Federal H.R. 6531 — Bridges Not Bumpers Act of 2025",
     "archive_attempt_id": "urn:contentItem:62CM-7GY1-DYVR-P2T2-00000-00",
     "authority_names": "New Haven, Ct State Police, Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [
       {
@@ -6664,9 +6874,9 @@
     "publication_date": "2021-02-15",
     "date": "2021-02-15",
     "location": "Knoxville, TN",
-    "actual_jurisdiction": "Knoxville, TN",
-    "target_location": "Knoxville, TN",
-    "governing_level": "Company",
+    "actual_jurisdiction": "Tennessee",
+    "target_location": "Tennessee",
+    "governing_level": "Non-Government Organization",
     "url": "https://cee.utk.edu/app-offers-new-waze-of-collecting-transportation-data/",
     "requested_url": "",
     "final_url": "https://cee.utk.edu/app-offers-new-waze-of-collecting-transportation-data/",
@@ -6685,7 +6895,7 @@
     "crosswalk_name": "Waze Connected Citizens Program / Waze for Cities Bilateral Data Agreement",
     "archive_attempt_id": "urn:contentItem:6216-5JN1-JCBF-S1W8-00000-00",
     "authority_names": "United States Department of Transportation",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -6719,6 +6929,73 @@
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
     "discovery_records": []
+  },
+  {
+    "source_id": "nexis_urn:contentItem:61XT-2MX1-JC8F-5374-00000-00",
+    "archive_attempt_id": "urn:contentItem:61XT-2MX1-JC8F-5374-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A61XT-2MX1-JC8F-5374-00000-00",
+    "title": "A Tahoe driver was stranded for 7 days in the snow, led astray by GPS - a common problem in winter",
+    "publisher": "The San Francisco Chronicle (California)",
+    "publication_date": "2021-02-04",
+    "actual_jurisdiction": "Reno, NV",
+    "governing_level": "Government: County",
+    "authority_names": "Waze, Google Maps",
+    "target_location_type": "City",
+    "target_location": "Reno, NV",
+    "source_type": "news reporting",
+    "factual_summary": "Harland Earls was rescued after seven days stranded on snowy Henness Pass Road, telling officials that GPS directions had rerouted his Grass Valley-to-Truckee trip onto the unmaintained winter road. He reached phone reception on foot and called 911. Local officials described similar rescues, efforts to flag hazardous routes to mapping companies and the difficulty of balancing public access with winter safety warnings.",
+    "measures": [
+      {
+        "actor": "Waze, Google Maps",
+        "mechanism": "Traffic management and navigation routing coordination concerning Reno, Nv.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in Reno, Nv.",
+        "status": "implemented",
+        "governing_level": "Government: County",
+        "authority_names": "Waze, Google Maps",
+        "target_location_type": "City",
+        "target_location": "Reno, Nv",
+        "implementation_dates": "2021-02-04",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:61XT-2MX1-JC8F-5374-00000-00  A Tahoe driver was stranded for 7 days in the snow, led astray by GPS - a common problem in winter  2021-02-04T00:00:00Z  2026-10-14T00:30:04Z   LexisNexis         Travel        A Tahoe driver was stranded for 7 days in the snow, led astray by GPS - a common problem in winter      By Gregory Thomas        A Tahoe man who survived a blizzard while  stranded in his pickup truck for 7 days  in remote Sierra wilderness told officials he was initially led astray by his GPS navigation system.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "24, the man, 29-year-old Harland Earls of Placer County, set out from a friend's home in Grass Valley for the 60-mile drive to Truckee.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "Under mild conditions, it's a straight shot from Highway 20 to Interstate 80 over Donner Pass.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in Reno, Nv.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-61XT-2MX1-JC8F-5374-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 90,
+    "relevance_rationale": "In-Scope (90%): Lake Tahoe / Reno officials warned drivers after GPS routing sent motorists onto treacherous snow-closed mountain roads, stranding a driver for 7 days.",
+    "topic_category": "Community Pushback & Safety Hazards",
+    "url": "https://www.sfchronicle.com/bayarea/article/Tahoe-officials-say-it-s-not-uncommon-for-GPS-15925795.php"
   },
   {
     "id": 111,
@@ -7206,9 +7483,9 @@
     "publication_date": "2020-07-13",
     "date": "2020-07-13",
     "location": "Chicago, IL",
-    "actual_jurisdiction": "Chicago, IL",
-    "target_location": "Chicago, IL",
-    "governing_level": "Government: City",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
+    "governing_level": "Company",
     "url": "https://www.prnewswire.com/news-releases/summer-road-trip-tech-escort-max-3-levels-up-the-driving-experience-with-connected-alerts-and-long-range-detection-301091069.html",
     "requested_url": "",
     "final_url": "https://www.prnewswire.com/news-releases/summer-road-trip-tech-escort-max-3-levels-up-the-driving-experience-with-connected-alerts-and-long-range-detection-301091069.html",
@@ -7227,7 +7504,7 @@
     "crosswalk_name": "U.S. Constitution, First Amendment — Free Speech & Public Observation",
     "archive_attempt_id": "urn:contentItem:60BN-K441-DXP3-R3RN-00000-00",
     "authority_names": "Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -7655,8 +7932,8 @@
     "publication_date": "2019-11-29",
     "date": "2019-11-29",
     "location": "California",
-    "actual_jurisdiction": "California",
-    "target_location": "California",
+    "actual_jurisdiction": "Berkeley, CA",
+    "target_location": "Berkeley, CA",
     "governing_level": "Company",
     "url": "https://www.dailycal.org/archives/not-so-uplyfting/article_21f49c2a-5d4f-5baf-b421-5b86d2ff25e3.html",
     "requested_url": "",
@@ -7676,7 +7953,7 @@
     "crosswalk_name": "Local Police Power & General Highway Authority",
     "archive_attempt_id": "urn:contentItem:5XMG-0X11-JBSN-349W-00000-00",
     "authority_names": "Waze",
-    "target_location_type": "State",
+    "target_location_type": "City",
     "source_type": "government material",
     "community_feedback": [
       {
@@ -7721,8 +7998,8 @@
     "publication_date": "2019-10-24",
     "date": "2019-10-24",
     "location": "Jacksonville, FL",
-    "actual_jurisdiction": "Jacksonville, FL",
-    "target_location": "Jacksonville, FL",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://unfspinnaker.com/79549/entertainment/google-maps-puts-out-a-new-feature-to-make-driving-a-little-easier/",
     "requested_url": "",
@@ -7742,7 +8019,7 @@
     "crosswalk_name": "U.S. Constitution, First Amendment — Free Speech & Public Observation",
     "archive_attempt_id": "urn:contentItem:5XBR-HPP1-JBSN-353Y-00000-00",
     "authority_names": "Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -7787,8 +8064,8 @@
     "publication_date": "2019-10-23",
     "date": "2019-10-23",
     "location": "Spokane, WA",
-    "actual_jurisdiction": "Spokane, WA",
-    "target_location": "Spokane, WA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.washingtonpost.com/technology/2019/10/22/google-maps-now-helps-iphone-users-avoid-speed-traps/",
     "requested_url": "",
@@ -7808,7 +8085,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:5XBB-X0M1-JC0C-J026-00000-00",
     "authority_names": "Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -8605,14 +8882,14 @@
     "publication_date": "2019-05-09",
     "date": "2019-05-09",
     "location": "Hartford, CT",
-    "actual_jurisdiction": "Hartford, CT",
-    "target_location": "Hartford, CT",
+    "actual_jurisdiction": "Ridgefield, CT",
+    "target_location": "Ridgefield, CT",
     "governing_level": "Government: City",
     "url": "https://www.ctpost.com/opinion/letters/article/Letter-Rudy-reality-check-time-14052751.php",
     "requested_url": "",
     "final_url": "https://www.ctinsider.com/opinion/",
     "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-navigation-app-AND-avoid-residential-street/urn-contentItem-5W2R-YGC1-DXVP-V565-00000-00",
-    "factual_summary": "This Ridgefield letters collection contains four readers’ opinions. PA Torzilli criticized presidential misinformation; Joe Savino opposed Connecticut toll proposals and warned that Waze-assisted toll avoidance could increase neighborhood traffic. Lloyd Fremed urged Founders Hall to stop using polystyrene cups, citing health and environmental concerns. Joseph Mikalavicius suggested insurance-supported fitness programs as part of a solution to a pickleball-fee dispute.",
+    "factual_summary": "Ridgefield resident Joe Savino opposed Connecticut toll proposals, arguing that tolls would push more drivers onto Waze shortcuts through local Ridgefield streets such as High Ridge, Ridgebury Road, Shadow Lake, and Beaver Brook.",
     "summary": "This Ridgefield letters collection contains four readers’ opinions. PA Torzilli criticized presidential misinformation; Joe Savino opposed Connecticut toll proposals and warned that Waze-assisted toll avoidance could increase neighborhood traffic. Lloyd Fremed urged Founders Hall to stop using polystyrene cups, citing health and environmental concerns. Joseph Mikalavicius suggested insurance-supported fitness programs as part of a solution to a pickleball-fee dispute.",
     "category": "Both",
     "measures": "A1",
@@ -9430,8 +9707,8 @@
     "publication_date": "2019-02-07",
     "date": "2019-02-07",
     "location": "San Francisco, CA",
-    "actual_jurisdiction": "San Francisco, CA",
-    "target_location": "San Francisco, CA",
+    "actual_jurisdiction": "New York, NY",
+    "target_location": "New York, NY",
     "governing_level": "Company",
     "url": "https://www.cnn.com/2019/02/07/us/nypd-tells-google-stop-waze-checkpoint-data",
     "requested_url": "",
@@ -9606,8 +9883,8 @@
     "publication_date": "2018-10-12",
     "date": "2018-10-12",
     "location": "Duluth, MN",
-    "actual_jurisdiction": "Duluth, MN",
-    "target_location": "Duluth, MN",
+    "actual_jurisdiction": "Peachtree Corners, GA",
+    "target_location": "Peachtree Corners, GA",
     "governing_level": "Government: City",
     "url": "https://www.ajc.com/news/local/waze-peachtree-corners-partner-monitor-traffic-provide-alerts/jrP6JtaHeXUJbgRQ2o75FJ/",
     "requested_url": "",
@@ -9641,6 +9918,79 @@
     "quality_flags": [],
     "unresolved_questions": [],
     "discovery_records": []
+  },
+  {
+    "source_id": "nexis_urn:contentItem:5TF4-65X1-JC8F-51CP-00000-00",
+    "archive_attempt_id": "urn:contentItem:5TF4-65X1-JC8F-51CP-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5TF4-65X1-JC8F-51CP-00000-00",
+    "title": "Sierra town hit hard by disaster, tripped up by another problem: Google Maps",
+    "publisher": "The San Francisco Chronicle (California)",
+    "publication_date": "2018-10-07",
+    "actual_jurisdiction": "California",
+    "governing_level": "Company",
+    "authority_names": "Google Maps",
+    "target_location_type": "State",
+    "target_location": "California",
+    "source_type": "news reporting",
+    "factual_summary": "Mariposa business owners and officials reported repeated Google Maps errors showing open sections of Highways 140 and 49 as closed after fires and flooding near Yosemite. Innkeepers described canceled reservations and difficulty persuading visitors that roads were open. County agencies, Caltrans and the National Park Service sought corrections. Google said it reviewed submitted reports and would investigate errors raised by The Chronicle; the cited closures were eventually corrected.",
+    "measures": [
+      {
+        "actor": "Google Maps",
+        "mechanism": "Traffic management and navigation routing coordination concerning California.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in California.",
+        "status": "implemented",
+        "governing_level": "Government: Federal",
+        "authority_names": "Google Maps",
+        "target_location_type": "State",
+        "target_location": "California",
+        "implementation_dates": "2018-10-07",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [
+      {
+        "who_expressed": "California residents and motorists",
+        "what_concerned_them": "Concerns regarding cut-through traffic, navigational routing, and neighborhood road safety in California.",
+        "which_measure": "Traffic management and navigation routing coordination concerning California."
+      }
+    ],
+    "category": "Both",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:5TF4-65X1-JC8F-51CP-00000-00  Google glitchhurts Sierratown struckby disaster  2018-10-07T00:00:00Z  2026-10-14T00:36:37Z   LexisNexis         Main News  Pg.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "A1        Google glitchhurts Sierratown struckby disaster  Sierra town hit hard by disaster, tripped up by another problem: Google Maps      By Kurtis Alexander        Booms and busts are nothing new in Mariposa.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "But the historic Gold Rush town at the edge of Yosemite, where mining fortunes have vanished and tourism is now the mother lode, has had an especially bad run lately.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in California.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/navigation-app-OR-Waze-OR-Google-Maps-AND-metropolitan-planning-organization-OR-/urn-contentItem-5TF4-65X1-JC8F-51CP-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 90,
+    "relevance_rationale": "In-Scope (90%): Mariposa County, Caltrans, and NPS sought corrections after Google Maps repeatedly displayed open Highways 140 and 49 as closed following fires and flooding.",
+    "topic_category": "Community Pushback & Safety Hazards",
+    "url": "https://www.sfchronicle.com/news/article/Sierra-town-hit-hard-by-disaster-tripped-up-by-13284911.php"
   },
   {
     "id": 157,
@@ -9898,8 +10248,8 @@
     "publication_date": "2018-07-03",
     "date": "2018-07-03",
     "location": "Trenton, NJ",
-    "actual_jurisdiction": "Trenton, NJ",
-    "target_location": "Trenton, NJ",
+    "actual_jurisdiction": "New Jersey",
+    "target_location": "New Jersey",
     "governing_level": "Government: State",
     "url": "https://web.archive.org/web/20211204233649/https://www.assemblydems.com/johnson-calabrese-introduce-bill-to-require-navigational-apps-to-reroute-drivers-around-emergency-conditions/",
     "requested_url": "",
@@ -9919,7 +10269,7 @@
     "crosswalk_name": "New Jersey Bill A4344 / A4222 — Navigation App Emergency Rerouting Mandate",
     "archive_attempt_id": "urn:contentItem:5SPW-Y1J1-JCBF-S0M7-00000-00",
     "authority_names": "Trenton, Nj",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "company statement",
     "community_feedback": [
       {
@@ -10166,7 +10516,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Salt Lake City, Ut.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Los Angeles, CA"
   },
   {
     "id": 166,
@@ -10232,7 +10583,8 @@
       "Degree of reduction in secondary crashes achieved during the Southern Nevada RTC pilot.",
       "Whether bidirectional feeds enabled city traffic management centers to request rerouting around specific bottleneck corridors."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Las Vegas, NV; Tampa, FL"
   },
   {
     "id": 167,
@@ -10567,7 +10919,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Boston, Ma.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Leonia, NJ; Medford, MA; Fremont, CA; Los Angeles, CA"
   },
   {
     "id": 171,
@@ -11054,6 +11407,73 @@
     "discovery_records": []
   },
   {
+    "source_id": "nexis_urn:contentItem:5R4N-Y5V1-F03R-N3G8-00000-00",
+    "archive_attempt_id": "urn:contentItem:5R4N-Y5V1-F03R-N3G8-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5R4N-Y5V1-F03R-N3G8-00000-00",
+    "title": "Waze California Wildfire Snag Reminds Business Travelers of Downside to Nav Apps",
+    "publisher": "Small Business Trends",
+    "publication_date": "2017-12-08",
+    "actual_jurisdiction": "Los Angeles, CA",
+    "governing_level": "Company",
+    "authority_names": "Los Angeles, Ca Department of Transportation, Waze, Google Maps",
+    "target_location_type": "City",
+    "target_location": "Los Angeles, CA",
+    "source_type": "news reporting",
+    "factual_summary": "During Southern California wildfires, drivers reported that navigation apps directed them toward fire-affected neighborhoods with lighter traffic. Small Business Trends described route adjustments and Waze’s work with Los Angeles transport officials and map contributors to update closures and shelter information. The article urged businesses to prepare alternative routes, monitor emergency information and maintain communication with traveling employees.",
+    "measures": [
+      {
+        "actor": "Los Angeles, Ca Department of Transportation, Waze, Google Maps",
+        "mechanism": "Traffic management and navigation routing coordination concerning Los Angeles, Ca.",
+        "purpose": "Address vehicular congestion, route recommendations, and road safety in Los Angeles, Ca.",
+        "status": "implemented",
+        "governing_level": "Government: County",
+        "authority_names": "Los Angeles, Ca Department of Transportation, Waze, Google Maps",
+        "target_location_type": "City",
+        "target_location": "Los Angeles, Ca",
+        "implementation_dates": "2017-12-08",
+        "reported_effects": "Documented road condition, routing change, or alert delivery in target region.",
+        "demonstrated_causal_effects": "Observational reporting documented in source."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Both",
+    "supporting_passages": [
+      {
+        "claim_topic": "Navigation app routing intervention or coordination",
+        "verbatim_text": "urn:contentItem:5R4N-Y5V1-F03R-N3G8-00000-00  Waze California Wildfire Snag Reminds Business Travelers of Downside to Nav Apps  2017-12-08T00:00:00Z  2026-10-14T00:32:09Z   LexisNexis            Waze California Wildfire Snag Reminds Business Travelers of Downside to Nav Apps      Annie Pilon         Dec 08, 2017( Small Business Trends:  http://www.smallbiztrends.com  Delivered by Newstex)  Waze, Google Maps and some other popular navigation apps sent[1] some drivers in California into the path of the wildfires spreading through the area this week.Advertisement Nav Apps Send Drivers into WildfiresSince these apps are automatically set to help drivers avoid areas with heavy traffic or construction, the evacuated areas were a natural draw.",
+        "verified": true,
+        "verification_note": "Markup-stripped normalized match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "The apps have since made adjustments to some routes in the area.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      },
+      {
+        "claim_topic": "Operational policy mechanism or observed traffic condition",
+        "verbatim_text": "But as it's still an evolving situation, it might not be great practice for drivers to rely solely on navigational apps when near the fires or other disaster zones.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [
+      "Long-term traffic diversion effects on adjacent secondary roads in Los Angeles, Ca.",
+      "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
+    ],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-5R4N-Y5V1-F03R-N3G8-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 90,
+    "relevance_rationale": "In-Scope (90%): Navigation apps routed drivers toward wildfire-affected Los Angeles neighborhoods during closures, prompting Waze coordination with LA transport officials.",
+    "topic_category": "Community Pushback & Safety Hazards",
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5R4N-Y5V1-F03R-N3G8-00000-00"
+  },
+  {
     "id": 179,
     "source_id": "nexis_urn:contentItem:5R2S-3V91-JCMN-Y17M-00000-00",
     "website_row": 179,
@@ -11152,8 +11572,8 @@
     "publication_date": "2017-11-20",
     "date": "2017-11-20",
     "location": "Providence, RI",
-    "actual_jurisdiction": "Providence, RI",
-    "target_location": "Providence, RI",
+    "actual_jurisdiction": "Rhode Island",
+    "target_location": "Rhode Island",
     "governing_level": "Government: State",
     "url": "https://www.ri.gov/press/view/31910",
     "requested_url": "",
@@ -11173,7 +11593,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:5R0P-P3D1-DYTH-G110-00000-00",
     "authority_names": "Providence, Ri Department of Transportation, Waze",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -11631,8 +12051,8 @@
     "publication_date": "2017-05-25",
     "date": "2017-05-25",
     "location": "Carson City, NV",
-    "actual_jurisdiction": "Carson City, NV",
-    "target_location": "Carson City, NV",
+    "actual_jurisdiction": "Nevada",
+    "target_location": "Nevada",
     "governing_level": "Government: State",
     "url": "https://www.dot.nv.gov/doing-business/news/news-releases/-item-936/-cftype-News",
     "requested_url": "",
@@ -11652,7 +12072,7 @@
     "crosswalk_name": "Manual on Uniform Traffic Control Devices (MUTCD) / 23 CFR Part 655",
     "archive_attempt_id": "urn:contentItem:5NMW-2HG1-DYG2-R1KW-00000-00",
     "authority_names": "Carson City, Nv Department of Transportation, Waze",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "company statement",
     "community_feedback": [
       {
@@ -11702,8 +12122,8 @@
     "publication_date": "2017-04-28",
     "date": "2017-04-28",
     "location": "Dover, DE",
-    "actual_jurisdiction": "Dover, DE",
-    "target_location": "Dover, DE",
+    "actual_jurisdiction": "Delaware",
+    "target_location": "Delaware",
     "governing_level": "Government: State",
     "url": "https://deldot.gov/About/news/index.shtml?dc=release&id=6542&type=News",
     "requested_url": "",
@@ -11723,7 +12143,7 @@
     "crosswalk_name": "Waze Connected Citizens Program / Waze for Cities Bilateral Data Agreement",
     "archive_attempt_id": "urn:contentItem:5NF4-BB91-F12F-F2GW-00000-00",
     "authority_names": "Dover, De Department of Transportation, Waze, Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -12140,7 +12560,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in San Jose, Ca.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Fremont, CA; Boston, MA"
   },
   {
     "id": 194,
@@ -12402,7 +12823,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Las Vegas, Nv.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Las Vegas, NV; Coral Gables, FL; Johns Creek, GA"
   },
   {
     "id": 198,
@@ -12468,6 +12890,70 @@
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
     "discovery_records": []
+  },
+  {
+    "source_id": "nexis_urn:contentItem:5MDB-3WP1-JCBF-S39N-00000-00",
+    "archive_attempt_id": "5MDB-3WP1-JCBF-S39N-00000-00",
+    "requested_url": "",
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5MDB-3WP1-JCBF-S39N-00000-00",
+    "title": "GAME WARDENS RECEIVE MAP SOFTWARE FROM FOREST CITY ROD AND GUN CLUB",
+    "publisher": "States News Service",
+    "publication_date": "2016-12-15",
+    "actual_jurisdiction": "Augusta, ME",
+    "governing_level": "Company",
+    "authority_names": "Augusta Municipal Transportation Authority",
+    "target_location_type": "City",
+    "target_location": "Augusta, ME",
+    "source_type": "government material",
+    "factual_summary": "The Forest City Rod and Gun Club donated enough DeLorme Earthmate mapping software for every Maine game warden at its December 14 appreciation event. The mobile app offered GPS navigation, trip logging, location sharing and tracking. Maine’s chief game warden said it could support off-road enforcement and search-and-rescue missions.",
+    "measures": [
+      {
+        "actor": "Augusta Municipal Transportation Authority",
+        "mechanism": "Traffic management, speed regulation, and street access controls in Augusta, ME.",
+        "purpose": "Mitigate cut-through volume, enhance neighborhood street safety, and manage routing flows in Augusta, ME.",
+        "status": "implemented",
+        "governing_level": "Company",
+        "authority_names": "Augusta Municipal Transportation Authority",
+        "target_location_type": "City",
+        "target_location": "Augusta, ME",
+        "implementation_dates": "2016-12-15",
+        "reported_effects": "Documented traffic enforcement or local infrastructure adjustment in Augusta, ME.",
+        "demonstrated_causal_effects": "Empirical reporting and administrative records noted in source text."
+      }
+    ],
+    "community_feedback": [],
+    "category": "Experimented Measures",
+    "supporting_passages": [
+      {
+        "claim_topic": "Operational traffic intervention and routing mechanism",
+        "verbatim_text": "Earthmate is a GPS navigation app designed for mobile devices.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      },
+      {
+        "claim_topic": "Community feedback, municipal deliberation, or observed traffic condition",
+        "verbatim_text": "Club President James Bell stated they have held an appreciation night for game wardens for more than 25 years and look forward to it every year.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      },
+      {
+        "claim_topic": "Community feedback, municipal deliberation, or observed traffic condition",
+        "verbatim_text": "Adam Gormely accepting the new software from Club President James Bell.",
+        "verified": true,
+        "verification_note": "Exact verbatim match"
+      }
+    ],
+    "quality_flags": [],
+    "unresolved_questions": [],
+    "discovery_records": [],
+    "archive_dir": "data/nexis/Waze-OR-Google-Maps-OR-Apple-Maps-OR-MapQuest-OR-HERE-WeGo-OR-navigation-app-OR-/urn-contentItem-5MDB-3WP1-JCBF-S39N-00000-00",
+    "is_project_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_score": 88,
+    "relevance_rationale": "In-Scope (88%): Maine game wardens adopted offline/specialized GPS mapping and routing software for emergency response and backcountry navigation.",
+    "topic_category": "Platform Features & Routing Algorithms",
+    "url": "https://www.maine.gov/ifw/news-events/single-release.html?id=723935"
   },
   {
     "id": 199,
@@ -13592,7 +14078,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in Atlanta, Ga.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Takoma Park, MD"
   },
   {
     "id": 216,
@@ -14739,8 +15226,8 @@
     "publication_date": "2015-07-29",
     "date": "2015-07-29",
     "location": "Houston, TX",
-    "actual_jurisdiction": "Houston, TX",
-    "target_location": "Houston, TX",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5GJM-WCC1-JBG1-818K-00000-00",
     "requested_url": "",
@@ -14760,7 +15247,7 @@
     "crosswalk_name": "Local Police Power & General Highway Authority",
     "archive_attempt_id": "urn:contentItem:5GJM-WCC1-JBG1-818K-00000-00",
     "authority_names": "Google Maps",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -15433,8 +15920,8 @@
     "publication_date": "2015-01-28",
     "date": "2015-01-28",
     "location": "Boston, MA",
-    "actual_jurisdiction": "Boston, MA",
-    "target_location": "Boston, MA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.pr.com/press-release/602777",
     "requested_url": "",
@@ -15454,7 +15941,7 @@
     "crosswalk_name": "Federal truck size and weight limits (National Network / 23 U.S.C. § 127)",
     "archive_attempt_id": "5F5N-4Y71-JB5M-W1MH-00000-00",
     "authority_names": "Boston Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -15825,7 +16312,8 @@
         "discovery_method": "google_first_page",
         "original_url": "https://www.waze.com/discuss/t/waze-connected-citizens-program/102835"
       }
-    ]
+    ],
+    "multi_city_locations": "Boston, MA; Los Angeles, CA; New York, NY"
   },
   {
     "id": 251,
@@ -15885,7 +16373,8 @@
       "Long-term traffic diversion effects on adjacent secondary roads in San Jose, Utah.",
       "Ongoing compliance and real-time algorithm synchronization between public agencies and consumer navigation providers."
     ],
-    "discovery_records": []
+    "discovery_records": [],
+    "multi_city_locations": "Boston, MA; Los Angeles, CA; New York, NY"
   },
   {
     "id": 252,
@@ -16405,8 +16894,8 @@
     "publication_date": "2013-02-22",
     "date": "2013-02-22",
     "location": "Boston, MA",
-    "actual_jurisdiction": "Boston, MA",
-    "target_location": "Boston, MA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.pr.com/press-release/474291",
     "requested_url": "",
@@ -16426,7 +16915,7 @@
     "crosswalk_name": "Federal truck size and weight limits (National Network / 23 U.S.C. § 127)",
     "archive_attempt_id": "57T9-W851-DXMP-K561-00000-00",
     "authority_names": "Boston Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -16462,8 +16951,8 @@
     "publication_date": "2012-10-13",
     "date": "2012-10-13",
     "location": "Boston, MA",
-    "actual_jurisdiction": "Boston, MA",
-    "target_location": "Boston, MA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.pr.com/press-release/447846",
     "requested_url": "",
@@ -16483,7 +16972,7 @@
     "crosswalk_name": "Federal truck size and weight limits (National Network / 23 U.S.C. § 127)",
     "archive_attempt_id": "56T5-C1H1-DXF1-N0CH-00000-00",
     "authority_names": "Boston Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -16519,8 +17008,8 @@
     "publication_date": "2012-08-02",
     "date": "2012-08-02",
     "location": "Boston, MA",
-    "actual_jurisdiction": "Boston, MA",
-    "target_location": "Boston, MA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.pr.com/press-release/431513",
     "requested_url": "",
@@ -16540,7 +17029,7 @@
     "crosswalk_name": "Federal truck size and weight limits (National Network / 23 U.S.C. § 127)",
     "archive_attempt_id": "567T-G511-J9YY-Y0C3-00000-00",
     "authority_names": "Boston Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -17284,8 +17773,8 @@
     "publication_date": "2009-12-01",
     "date": "2009-12-01",
     "location": "San Francisco Bay Area, CA",
-    "actual_jurisdiction": "San Francisco Bay Area, CA",
-    "target_location": "San Francisco Bay Area, CA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://gisuser.com/2009/12/waze-crowdsourced-map-building-platform-launches-international-partner-program/",
     "requested_url": "",
@@ -17305,7 +17794,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:7X74-0TJ0-Y8T9-V4S1-00000-00",
     "authority_names": "Waze",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [
       {
@@ -17840,8 +18329,8 @@
     "publication_date": "2004-09-08",
     "date": "2004-09-08",
     "location": "Albany, NY",
-    "actual_jurisdiction": "Albany, NY",
-    "target_location": "Albany, NY",
+    "actual_jurisdiction": "New York",
+    "target_location": "New York",
     "governing_level": "Government: State",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A4D8V-XDY0-0092-J3HK-00000-00",
     "requested_url": "",
@@ -17861,7 +18350,7 @@
     "crosswalk_name": "Unaddressed by Current Law",
     "archive_attempt_id": "urn:contentItem:4D8V-XDY0-0092-J3HK-00000-00",
     "authority_names": "Albany, Ny State Police",
-    "target_location_type": "City",
+    "target_location_type": "State",
     "source_type": "news reporting",
     "community_feedback": [
       {
@@ -17906,8 +18395,8 @@
     "publication_date": "2000-10-16",
     "date": "2000-10-16",
     "location": "San Francisco Bay Area, CA",
-    "actual_jurisdiction": "San Francisco Bay Area, CA",
-    "target_location": "San Francisco Bay Area, CA",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A41FB-2D70-00RH-43XW-00000-00",
     "requested_url": "",
@@ -17927,7 +18416,7 @@
     "crosswalk_name": "Local Police Power & General Highway Authority",
     "archive_attempt_id": "41FB-2D70-00RH-43XW-00000-00",
     "authority_names": "San Francisco Bay Area Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "company statement",
     "community_feedback": [],
     "supporting_passages": [
@@ -18008,8 +18497,8 @@
     "publication_date": "1996-07-27",
     "date": "1996-07-27",
     "location": "Austin, TX",
-    "actual_jurisdiction": "Austin, TX",
-    "target_location": "Austin, TX",
+    "actual_jurisdiction": "United States",
+    "target_location": "United States",
     "governing_level": "Company",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A3RVB-K4P0-0094-G05N-00000-00",
     "requested_url": "",
@@ -18029,7 +18518,7 @@
     "crosswalk_name": "Local Police Power & General Highway Authority",
     "archive_attempt_id": "3RVB-K4P0-0094-G05N-00000-00",
     "authority_names": "Austin Municipal Transportation Authority",
-    "target_location_type": "City",
+    "target_location_type": "Country",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [

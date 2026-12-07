@@ -19,7 +19,8 @@
     "publisher": "Waze Discuss",
     "actual_jurisdiction": "United States (Multi-City)",
     "governing_level": "Government: City",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "Boston, MA; Los Angeles, CA; New York, NY"
   },
   "src_02454d2db17a078f05f9": {
     "title": "Silver Lake Cut-Through Traffic Mitigation: Council File No. 11-2130-S4",
@@ -189,11 +190,13 @@
   },
   "nexis_urn:contentItem:6J9T-Y0C3-S3T5-M0JH-00000-00": {
     "actual_jurisdiction": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "San Francisco, CA; San Jose, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6KGN-8633-RV2G-70PX-00000-00": {
     "actual_jurisdiction": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6K23-G0Y3-S99D-X1PV-00000-00": {
     "actual_jurisdiction": "United States",
@@ -211,7 +214,8 @@
     "title": "Waze and Waycare strike data-sharing pact to improve city traffic",
     "actual_jurisdiction": "United States (Multi-City)",
     "measures": "A1",
-    "url": "https://venturebeat.com/business/waze-and-waycare-strike-data-sharing-pact-to-improve-city-traffic"
+    "url": "https://venturebeat.com/business/waze-and-waycare-strike-data-sharing-pact-to-improve-city-traffic",
+    "multi_city_locations": "Las Vegas, NV; Tampa, FL"
   },
   "nexis_urn:contentItem:5CFG-S691-F03R-N0CD-00000-00": {
     "title": "The U.S. government wants to regulate Google Maps and all other car navigation apps",
@@ -265,9 +269,12 @@
   "nexis_urn:contentItem:6216-5JN1-JCBF-S1W8-00000-00": {
     "final_url": "https://cee.utk.edu/app-offers-new-waze-of-collecting-transportation-data/",
     "publisher": "University of Tennessee Department of Civil and Environmental Engineering",
-    "actual_jurisdiction": "Knoxville, TN",
+    "actual_jurisdiction": "Tennessee",
     "measures": "A1",
-    "url": "https://cee.utk.edu/app-offers-new-waze-of-collecting-transportation-data/"
+    "url": "https://cee.utk.edu/app-offers-new-waze-of-collecting-transportation-data/",
+    "target_location": "Tennessee",
+    "target_location_type": "State",
+    "governing_level": "Non-Government Organization"
   },
   "nexis_urn:contentItem:6JB1-HSD3-RRJ6-S2F0-00000-00": {
     "is_project_relevant": 0,
@@ -301,7 +308,11 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6KF6-GDK3-RT1G-H08X-00000-00": {
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "Atlanta, GA; Boston, MA; Chicago, IL; Los Angeles, CA; Miami, FL; New York, NY; Philadelphia, PA; Salt Lake City, UT; San Francisco, CA; Seattle, WA"
   },
   "nexis_urn:contentItem:6CNY-BDW1-F12F-F1B5-00000-00": {
     "title": "The City of Boston is partnering with Google to deal with traffic issues",
@@ -326,7 +337,11 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6J9M-YV13-SHR3-92B8-00000-00": {
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location_type": "Multi-City",
+    "multi_city_locations": "San Francisco, CA; Phoenix, AZ; Los Angeles, CA; Atlanta, GA; Austin, TX"
   },
   "nexis_urn:contentItem:5FBD-JYR1-F03R-N249-00000-00": {
     "title": "City announces data-sharing partnership with WAZE aimed at improving traffic in Boston",
@@ -380,7 +395,18 @@
     "measures": "A1"
   },
   "nexis_urn:contentItem:6FK8-WHT3-S98V-931T-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 88,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Government: State",
+    "target_location": "Illinois",
+    "actual_jurisdiction": "Illinois",
+    "target_location_type": "State",
+    "url": "https://isp.illinois.gov/Media/PressReleaseFile/2159",
+    "relevance_rationale": "In-Scope (88%): Illinois State Police and IDOT Move Over enforcement announcement highlighting partnerships with Google Public Sector (Waze/Google Maps) and HAAS Alert.",
+    "topic_category": "Public-Private Data Partnerships"
   },
   "nexis_urn:contentItem:6FJX-KTP3-RRTY-919S-00000-00": {
     "relevance_score": 15
@@ -411,7 +437,19 @@
     "url": "https://beverlypress.com/2015/04/mayor-garcetti-announces-city-deal-with-waze-app/"
   },
   "nexis_urn:contentItem:6BSM-N8S1-F03R-N0N3-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 94,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_rationale": "In-Scope (94%): Wyoming DOT partnered with Trihydro and Google Maps to distribute live road-closure data after winter closures led navigation apps to route drivers onto dangerous secondary roads.",
+    "topic_category": "Public-Private Data Partnerships",
+    "governing_level": "Government: State",
+    "category": "Experimented Measures",
+    "target_location": "Wyoming",
+    "actual_jurisdiction": "Wyoming",
+    "target_location_type": "State",
+    "url": "https://transportationtodaynews.com/news/32713-wyoming-sharing-road-closure-data-with-google-maps-through-consulting-firm-trihydro/"
   },
   "nexis_urn:contentItem:6GD2-Y0F3-RV1H-T2MS-00000-00": {
     "final_url": "https://kentdispatch.org/new-milford-kent-to-cooperate-to-stop-buses-on-south-kent-road/",
@@ -437,7 +475,11 @@
     "measures": "A1"
   },
   "nexis_urn:contentItem:6KFT-KTJ3-S8NW-80HD-00000-00": {
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6J9V-WWH3-RX6H-53PJ-00000-00": {
     "actual_jurisdiction": "Atlanta, GA",
@@ -460,8 +502,11 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6J9S-VFV3-SG7J-T1CW-00000-00": {
-    "actual_jurisdiction": "San Francisco, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States (Multi-City)",
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6GDT-0443-SHVV-F279-00000-00": {
     "relevance_score": 15
@@ -486,8 +531,11 @@
     "url": "https://www.dailyherald.com/article/20160824/news/160829446/"
   },
   "nexis_urn:contentItem:6JDF-3MR3-RRYD-H2J8-00000-00": {
-    "actual_jurisdiction": "Atlanta, GA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States (Multi-City)",
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6G6G-PMY3-RYFS-01VJ-00000-00": {
     "relevance_score": 15
@@ -603,7 +651,8 @@
     "publisher": "U.S. News & World Report",
     "actual_jurisdiction": "United States (Multi-City)",
     "target_location": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "Los Angeles, CA"
   },
   "nexis_urn:contentItem:6J0F-68M3-RRS7-33TD-00000-00": {
     "relevance_score": 15
@@ -667,9 +716,11 @@
   },
   "nexis_urn:contentItem:5NMW-2HG1-DYG2-R1KW-00000-00": {
     "publisher": "Nevada Department of Transportation / Targeted News Service",
-    "actual_jurisdiction": "Carson City, NV",
+    "actual_jurisdiction": "Nevada",
     "governing_level": "Government: State",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "Nevada",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:5RF0-1NN1-JB20-G507-00000-00": {
     "actual_jurisdiction": "Leonia, NJ",
@@ -689,9 +740,11 @@
   "nexis_urn:contentItem:5R0P-P3D1-DYTH-G110-00000-00": {
     "title": "RIDOT Returning Travel Times to Highway Message Boards Through Waze Partnership",
     "publisher": "Rhode Island Department of Transportation / States News Service",
-    "actual_jurisdiction": "Providence, RI",
+    "actual_jurisdiction": "Rhode Island",
     "governing_level": "Government: State",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "Rhode Island",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:5KR0-JYX1-JDKC-R50Y-00000-00": {
     "final_url": "https://www.castlepinesconnection.com/do-you-waze-douglas-county-does/",
@@ -738,8 +791,11 @@
   },
   "nexis_urn:contentItem:6JG4-WYK3-RS8N-34M3-00000-00": {
     "publication_date": "2026-04-20",
-    "actual_jurisdiction": "San Francisco, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States (Multi-City)",
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6G8W-3GS3-RXR2-22KT-00000-00": {
     "relevance_score": 15
@@ -797,7 +853,18 @@
     "measures": "A1"
   },
   "nexis_urn:contentItem:6GW8-YRN3-RT7H-30P3-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 88,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Government: City",
+    "target_location": "Iowa City, IA",
+    "actual_jurisdiction": "Iowa City, IA",
+    "target_location_type": "City",
+    "url": "https://dailyiowan.com/2025/10/01/iowa-city-fire-department-installs-new-alert-system-for-road-safety/",
+    "relevance_rationale": "In-Scope (88%): Iowa City Fire Department deployed HAAS Alert Safety Cloud to send real-time responder warnings to Waze and Apple Maps users.",
+    "topic_category": "Public-Private Data Partnerships"
   },
   "nexis_urn:contentItem:5K3G-GG71-JDTS-G2V0-00000-00": {
     "final_url": "https://web.archive.org/web/20150920025708/http://www.news.iowadot.gov/newsandinfo/2015/08/iowa-dot-joins-waze-connected-citizens-program-to-give-motorists-in-iowa-access-to-more-real-time-tr-1.html",
@@ -813,7 +880,8 @@
     "publisher": "UPI / Gephardt Daily",
     "actual_jurisdiction": "United States (Multi-City)",
     "target_location": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "Leonia, NJ; Medford, MA; Fremont, CA; Los Angeles, CA"
   },
   "nexis_urn:contentItem:5MFN-DGD1-JDKC-R1RJ-00000-00": {
     "title": "City of Asheville Partners with Waze Travel App to Add Official Traffic Information",
@@ -848,17 +916,22 @@
     "url": "https://www.tampabay.com/news/business/economicdevelopment/Here-s-why-Waze-and-other-Israeli-tech-companies-are-keen-on-Tampa-Bay_169129652/"
   },
   "nexis_urn:contentItem:63R9-37F1-DY2V-D1J7-00000-00": {
-    "actual_jurisdiction": "Miami, FL",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A63R9-37F1-DY2V-D1J7-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A63R9-37F1-DY2V-D1J7-00000-00",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:6JWJ-KTX3-SB6K-51SJ-00000-00": {
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6H62-XB83-S25R-T4M5-00000-00": {
     "title": "Samsara Launches Leading Commercial Navigation Solution to Boost Safety and Compliance for U.S. Trucking Fleets",
-    "actual_jurisdiction": "San Francisco, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country",
+    "governing_level": "Company"
   },
   "nexis_urn:contentItem:6KHB-TG53-RXXG-N1XK-00000-00": {
     "publisher": "Inside UNC Charlotte",
@@ -885,15 +958,19 @@
   "nexis_urn:contentItem:62CM-7GY1-DYVR-P2T2-00000-00": {
     "title": "Blumenthal Demands Tech Companies Upgrade GPS Apps After Trucks Hit Overpasses",
     "publisher": "Office of Senator Richard Blumenthal",
-    "actual_jurisdiction": "New Haven, CT",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:5XBR-HPP1-JBSN-353Y-00000-00": {
     "final_url": "https://blog.google/products-and-platforms/products/maps/new-ways-report-driving-incidents-google-maps/",
     "publisher": "UNF Spinnaker",
-    "actual_jurisdiction": "Jacksonville, FL",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://unfspinnaker.com/79549/entertainment/google-maps-puts-out-a-new-feature-to-make-driving-a-little-easier/"
+    "url": "https://unfspinnaker.com/79549/entertainment/google-maps-puts-out-a-new-feature-to-make-driving-a-little-easier/",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:627X-NK01-F03R-N399-00000-00": {
     "relevance_score": 15
@@ -902,9 +979,12 @@
     "final_url": "https://hudsonvalleypress.com/2021/04/14/environmental-pros-and-cons-of-so-many-of-us-relying-on-gps/",
     "title": "What are the environmental pros and cons of so many of us relying on GPS apps",
     "publisher": "EgbertoWillies.com",
-    "actual_jurisdiction": "Newark, NJ",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://egbertowillies.com/2021/04/10/what-are-the-environmental-pros-and-cons-of-so-many-of-us-relying-on-gps-apps/"
+    "url": "https://egbertowillies.com/2021/04/10/what-are-the-environmental-pros-and-cons-of-so-many-of-us-relying-on-gps-apps/",
+    "target_location": "United States",
+    "target_location_type": "Country",
+    "governing_level": "Non-Government Organization"
   },
   "nexis_urn:contentItem:6BPX-NYG1-JCBF-S169-00000-00": {
     "relevance_score": 15
@@ -935,8 +1015,10 @@
     "url": "https://www.businesswire.com/news/home/20230307005192/en/Applied-Information-and-HAAS-Alert-Announce-Safety-Cloud-Integration"
   },
   "nexis_urn:contentItem:6HFB-7F23-SBRV-H1GS-00000-00": {
-    "actual_jurisdiction": "New York, NY",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:60C9-8YV1-F12F-F243-00000-00": {
     "title": "City Of Pittsburgh Partners With Waze To Gather Traffic Data",
@@ -992,8 +1074,10 @@
   },
   "nexis_urn:contentItem:5XBB-X0M1-JC0C-J026-00000-00": {
     "publisher": "The Washington Post / The Spokesman-Review",
-    "actual_jurisdiction": "Spokane, WA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:5ND9-3N71-DYR7-J011-00000-00": {
     "relevance_score": 15
@@ -1069,8 +1153,10 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:5VCH-D7R1-JBPX-X3FP-00000-00": {
-    "actual_jurisdiction": "San Francisco, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "New York, NY",
+    "measures": "A1",
+    "target_location": "New York, NY",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:6H4V-53P3-S9K0-K3FW-00000-00": {
     "relevance_score": 15
@@ -1105,7 +1191,19 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6BHT-CCR1-F12F-F01V-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 88,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Government: City",
+    "target_location": "Grand Island, NE",
+    "actual_jurisdiction": "Grand Island, NE",
+    "target_location_type": "City",
+    "url": "https://www.centralnebraskatoday.com/2024/03/07/grand-island-fire-department-has-new-way-to-warn-drivers-to-move-over/",
+    "relevance_rationale": "In-Scope (88%): Grand Island Fire Department deployed HAAS Alert Safety Cloud so responder alerts appear in supported navigation apps (Waze, Apple Maps).",
+    "topic_category": "Public-Private Data Partnerships",
+    "publisher": "Central Nebraska Today"
   },
   "nexis_urn:contentItem:6HNY-6PK3-RSCK-W1CS-00000-00": {
     "relevance_score": 15
@@ -1125,7 +1223,8 @@
     "target_location": "United States (Multi-City)",
     "measures": "A1",
     "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5MFM-2J11-JBKS-P3FX-00000-00",
-    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5MFM-2J11-JBKS-P3FX-00000-00"
+    "final_url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5MFM-2J11-JBKS-P3FX-00000-00",
+    "multi_city_locations": "Las Vegas, NV; Coral Gables, FL; Johns Creek, GA"
   },
   "nexis_urn:contentItem:5VG9-HDB1-JBSN-30DK-00000-00": {
     "publisher": "The Elm: Washington College",
@@ -1139,8 +1238,11 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6KGF-HR53-S7DN-M2H1-00000-00": {
-    "actual_jurisdiction": "San Antonio, TX",
-    "measures": "A1"
+    "actual_jurisdiction": "United States (Multi-City)",
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:5M76-TC11-DYTH-G38C-00000-00": {
     "is_project_relevant": 0,
@@ -1151,9 +1253,11 @@
   },
   "nexis_urn:contentItem:4D8V-XDY0-0092-J3HK-00000-00": {
     "title": "Lawmakers map future for directional aids; Bills would exempt car navigation systems from bans, despite concerns of consumer groups",
-    "actual_jurisdiction": "Albany, NY",
+    "actual_jurisdiction": "New York",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A4D8V-XDY0-0092-J3HK-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A4D8V-XDY0-0092-J3HK-00000-00",
+    "target_location": "New York",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:5TCC-3WG1-DXVP-V217-00000-00": {
     "final_url": "https://www.newcanaan.info/archived_news/",
@@ -1186,8 +1290,10 @@
     "measures": "A1"
   },
   "nexis_urn:contentItem:6K6T-1YS3-SCBF-7358-00000-00": {
-    "actual_jurisdiction": "Los Angeles, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:6FXD-0573-RV20-R025-00000-00": {
     "relevance_score": 15
@@ -1202,8 +1308,11 @@
     "url": "https://www.louisvilledispatch.com/2017/06/louisville-metro-office-of-civic-innovation-dreams-big-to-win-national-award/"
   },
   "nexis_urn:contentItem:6JD4-H063-SFWH-73FN-00000-00": {
-    "actual_jurisdiction": "Atlanta, GA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States (Multi-City)",
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6KM7-YFK3-S7MW-Y0JW-00000-00": {
     "relevance_score": 15
@@ -1220,7 +1329,18 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:61XT-2MX1-JC8F-5374-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 90,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Government: County",
+    "target_location": "Reno, NV",
+    "actual_jurisdiction": "Reno, NV",
+    "target_location_type": "City",
+    "url": "https://www.sfchronicle.com/bayarea/article/Tahoe-officials-say-it-s-not-uncommon-for-GPS-15925795.php",
+    "relevance_rationale": "In-Scope (90%): Lake Tahoe / Reno officials warned drivers after GPS routing sent motorists onto treacherous snow-closed mountain roads, stranding a driver for 7 days.",
+    "topic_category": "Community Pushback & Safety Hazards"
   },
   "nexis_urn:contentItem:6KJ6-HF83-S5GR-J4NF-00000-00": {
     "title": "Apple Maps to power navigation experience for Ford UEV Platform",
@@ -1325,9 +1445,11 @@
   "nexis_urn:contentItem:6FYB-VNK3-RWST-F531-00000-00": {
     "final_url": "https://www.ourmidland.com/news/",
     "publisher": "Midland Daily News",
-    "actual_jurisdiction": "Midland, MI",
+    "actual_jurisdiction": "Sanford, MI",
     "measures": "A1",
-    "url": "https://www.ourmidland.com/news/article/us-10-detour-sends-traffic-sanford-sparks-safety-20357062.php"
+    "url": "https://www.ourmidland.com/news/article/us-10-detour-sends-traffic-sanford-sparks-safety-20357062.php",
+    "target_location": "Sanford, MI",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:6JHT-KVR3-RRND-44N7-00000-00": {
     "relevance_score": 15
@@ -1336,14 +1458,17 @@
     "title": "Traffic apps cause headache for cities: Shortcuts on Waze, Google Maps clog streets",
     "actual_jurisdiction": "United States (Multi-City)",
     "target_location": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "Fremont, CA; Boston, MA"
   },
   "nexis_urn:contentItem:5SPW-Y1J1-JCBF-S0M7-00000-00": {
     "final_url": "https://web.archive.org/web/20211204233649/https://www.assemblydems.com/johnson-calabrese-introduce-bill-to-require-navigational-apps-to-reroute-drivers-around-emergency-conditions/",
     "publisher": "New Jersey Assembly Democrats / States News Service",
-    "actual_jurisdiction": "Trenton, NJ",
+    "actual_jurisdiction": "New Jersey",
     "measures": "A1",
-    "url": "https://web.archive.org/web/20211204233649/https://www.assemblydems.com/johnson-calabrese-introduce-bill-to-require-navigational-apps-to-reroute-drivers-around-emergency-conditions/"
+    "url": "https://web.archive.org/web/20211204233649/https://www.assemblydems.com/johnson-calabrese-introduce-bill-to-require-navigational-apps-to-reroute-drivers-around-emergency-conditions/",
+    "target_location": "New Jersey",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:679C-4GD1-JBG1-83JX-00000-00": {
     "title": "Applied Information Integrates School Zone Safety Beacons, Emergency Vehicles and Other Traffic Control Devices into Waze to Improve Roadway Safety",
@@ -1435,7 +1560,8 @@
     "title": "Mass. Bay Transportation Authority Bids Farewell to 2023 and Welcomes the New Year With Momentum: Infrastructure Investments, Workforce Growth, and With Improvements in Commuter Rail Ridership",
     "actual_jurisdiction": "Boston, MA",
     "measures": "A1",
-    "url": "https://www.mbta.com/news/2023-12-29/mbta-bids-farewell-2023-and-welcomes-the-new-year-momentum-infrastructure"
+    "url": "https://www.mbta.com/news/2023-12-29/mbta-bids-farewell-2023-and-welcomes-the-new-year-momentum-infrastructure",
+    "governing_level": "Government: Regional"
   },
   "nexis_urn:contentItem:63SF-M5N1-F03R-N346-00000-00": {
     "relevance_score": 15
@@ -1455,9 +1581,12 @@
   "nexis_urn:contentItem:60BN-K441-DXP3-R3RN-00000-00": {
     "final_url": "https://www.prnewswire.com/news-releases/summer-road-trip-tech-escort-max-3-levels-up-the-driving-experience-with-connected-alerts-and-long-range-detection-301091069.html",
     "publisher": "PR Newswire",
-    "actual_jurisdiction": "Chicago, IL",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://www.prnewswire.com/news-releases/summer-road-trip-tech-escort-max-3-levels-up-the-driving-experience-with-connected-alerts-and-long-range-detection-301091069.html"
+    "url": "https://www.prnewswire.com/news-releases/summer-road-trip-tech-escort-max-3-levels-up-the-driving-experience-with-connected-alerts-and-long-range-detection-301091069.html",
+    "target_location": "United States",
+    "target_location_type": "Country",
+    "governing_level": "Company"
   },
   "nexis_urn:contentItem:5H4V-MKV1-JC65-50J2-00000-00": {
     "relevance_score": 15
@@ -1545,7 +1674,18 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:5R4N-Y5V1-F03R-N3G8-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 90,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_rationale": "In-Scope (90%): Navigation apps routed drivers toward wildfire-affected Los Angeles neighborhoods during closures, prompting Waze coordination with LA transport officials.",
+    "topic_category": "Community Pushback & Safety Hazards",
+    "governing_level": "Company",
+    "category": "Both",
+    "target_location": "Los Angeles, CA",
+    "actual_jurisdiction": "Los Angeles, CA",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:69KY-DD11-JC8F-53BG-00000-00": {
     "relevance_score": 15
@@ -1617,7 +1757,8 @@
     "governing_level": "Government: City",
     "target_location": "United States (Multi-City)",
     "measures": "A1",
-    "url": "https://web.archive.org/web/20160606080522/https://www.washingtonpost.com/local/traffic-weary-homeowners-and-waze-are-at-war-again-guess-whos-winning/2016/06/05/c466df46-299d-11e6-b989-4e5479715b54_story.html"
+    "url": "https://web.archive.org/web/20160606080522/https://www.washingtonpost.com/local/traffic-weary-homeowners-and-waze-are-at-war-again-guess-whos-winning/2016/06/05/c466df46-299d-11e6-b989-4e5479715b54_story.html",
+    "multi_city_locations": "Takoma Park, MD"
   },
   "nexis_urn:contentItem:5S5Y-0NT1-F03R-N50C-00000-00": {
     "final_url": "https://arstechnica.com/tech-policy/2018/04/waze-slammed-for-inadequate-responses-to-traffic-woes-by-another-councilman/",
@@ -1628,8 +1769,10 @@
   "nexis_urn:contentItem:7X74-0TJ0-Y8T9-V4S1-00000-00": {
     "title": "Waze Launches International Partner Program Enabling Local Map-Owners to Convert Static Maps Into Live Maps",
     "publisher": "Business Wire / GISUser",
-    "actual_jurisdiction": "San Francisco Bay Area, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:5VNV-SYP1-DY07-K292-00000-00": {
     "title": "ALK releases new CoPilot Truck navigation",
@@ -1900,9 +2043,12 @@
     "final_url": "https://www.ctinsider.com/opinion/",
     "title": "Letter: Rudy reality-check time",
     "publisher": "The Ridgefield Press / CT Post",
-    "actual_jurisdiction": "Hartford, CT",
+    "actual_jurisdiction": "Ridgefield, CT",
     "measures": "A1",
-    "url": "https://www.ctpost.com/opinion/letters/article/Letter-Rudy-reality-check-time-14052751.php"
+    "url": "https://www.ctpost.com/opinion/letters/article/Letter-Rudy-reality-check-time-14052751.php",
+    "target_location": "Ridgefield, CT",
+    "target_location_type": "City",
+    "factual_summary": "Ridgefield resident Joe Savino opposed Connecticut toll proposals, arguing that tolls would push more drivers onto Waze shortcuts through local Ridgefield streets such as High Ridge, Ridgebury Road, Shadow Lake, and Beaver Brook."
   },
   "nexis_urn:contentItem:6K7T-6SJ3-RSKX-J468-00000-00": {
     "relevance_score": 15
@@ -2104,8 +2250,16 @@
   },
   "nexis_urn:contentItem:6HT2-YKC3-RVFX-C160-00000-00": {
     "publisher": "Pocket-lint",
-    "actual_jurisdiction": "San Antonio, TX",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country",
+    "is_project_relevant": 0,
+    "is_relevant": 0,
+    "relevance_tier": "Excluded: Consumer Tech Tips / Gadget Blog",
+    "relevance_score": 15,
+    "exclusion_reason": "Consumer tech tip, gadget walkthrough, or app review without public policy relevance.",
+    "topic_category": "Unclassified"
   },
   "nexis_urn:contentItem:6558-9M51-JCMN-Y2D2-00000-00": {
     "final_url": "https://www.macrumors.com/2022/04/05/google-maps-apple-watch-update/",
@@ -2301,7 +2455,10 @@
     "title": "Not so uplyfting",
     "publisher": "The Daily Californian",
     "measures": "A1",
-    "url": "https://www.dailycal.org/archives/not-so-uplyfting/article_21f49c2a-5d4f-5baf-b421-5b86d2ff25e3.html"
+    "url": "https://www.dailycal.org/archives/not-so-uplyfting/article_21f49c2a-5d4f-5baf-b421-5b86d2ff25e3.html",
+    "target_location": "Berkeley, CA",
+    "actual_jurisdiction": "Berkeley, CA",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:577P-JW61-JC8S-D12G-00000-00": {
     "relevance_score": 15
@@ -2363,7 +2520,19 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:4S37-7390-TX0H-F0F7-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 15,
+    "is_project_relevant": 0,
+    "is_relevant": 0,
+    "relevance_tier": "Excluded: Off-Topic / Incidental Match",
+    "exclusion_reason": "No substantive mention of routing apps, traffic calming, or municipal navigation governance.",
+    "relevance_rationale": "In-Scope (88%): Early Wall Street Journal report documenting drivers following GPS directions onto dead ends, unsuitable roads, and physical hazards.",
+    "topic_category": "Unclassified",
+    "governing_level": "Company",
+    "category": "Both",
+    "target_location": "United States",
+    "actual_jurisdiction": "United States",
+    "target_location_type": "Country",
+    "url": "https://www.wsj.com/articles/SB120578983252543135"
   },
   "nexis_urn:contentItem:6JB2-MGG3-S2H2-V269-00000-00": {
     "relevance_score": 15
@@ -2409,7 +2578,8 @@
     "publisher": "PRWeb",
     "actual_jurisdiction": "Austin, TX",
     "measures": "A1",
-    "url": "https://www.prweb.com/releases/connected-vehicle-technology-and-artificial-intelligence-transforming-the-approach-to-traffic-management-in-central-texas-887270094.html"
+    "url": "https://www.prweb.com/releases/connected-vehicle-technology-and-artificial-intelligence-transforming-the-approach-to-traffic-management-in-central-texas-887270094.html",
+    "governing_level": "Government: Regional"
   },
   "nexis_urn:contentItem:4JV2-R4P0-TX4Y-7356-00000-00": {
     "title": "I've Got a Shortcut",
@@ -2462,7 +2632,20 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:5TF4-65X1-JC8F-51CP-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 90,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "relevance_rationale": "In-Scope (90%): Mariposa County, Caltrans, and NPS sought corrections after Google Maps repeatedly displayed open Highways 140 and 49 as closed following fires and flooding.",
+    "topic_category": "Community Pushback & Safety Hazards",
+    "governing_level": "Company",
+    "category": "Both",
+    "target_location": "California",
+    "actual_jurisdiction": "California",
+    "target_location_type": "State",
+    "url": "https://www.sfchronicle.com/news/article/Sierra-town-hit-hard-by-disaster-tripped-up-by-13284911.php",
+    "title": "Sierra town hit hard by disaster, tripped up by another problem: Google Maps"
   },
   "nexis_urn:contentItem:6361-H931-JCBF-S49N-00000-00": {
     "relevance_score": 15
@@ -2556,8 +2739,16 @@
   },
   "nexis_urn:contentItem:65DP-FK61-JBVK-H19V-00000-00": {
     "publisher": "Electricity Journal",
-    "actual_jurisdiction": "Washington, DC",
-    "measures": "A1"
+    "actual_jurisdiction": "United States",
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country",
+    "is_project_relevant": 0,
+    "is_relevant": 0,
+    "relevance_tier": "Excluded: Off-Topic Subject",
+    "relevance_score": 15,
+    "exclusion_reason": "Article is about electricity transmission-grid topology optimization and only mentions navigation apps as an analogy.",
+    "topic_category": "Unclassified"
   },
   "nexis_urn:contentItem:667X-PHD1-F03R-N1X6-00000-00": {
     "relevance_score": 15
@@ -2678,10 +2869,12 @@
     "final_url": "https://deldot.gov/About/news/index.shtml?dc=release&id=6542&type=News",
     "title": "Delaware Department of Transportation Provides Real Time Crowd Source Traffic Management",
     "publisher": "Delaware Department of Transportation / US State News",
-    "actual_jurisdiction": "Dover, DE",
+    "actual_jurisdiction": "Delaware",
     "governing_level": "Government: State",
     "measures": "A1",
-    "url": "https://deldot.gov/About/news/index.shtml?dc=release&id=6542&type=News"
+    "url": "https://deldot.gov/About/news/index.shtml?dc=release&id=6542&type=News",
+    "target_location": "Delaware",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:5YNP-Y851-JCTB-F064-00000-00": {
     "relevance_score": 15
@@ -2694,10 +2887,12 @@
   },
   "nexis_urn:contentItem:5GJM-WCC1-JBG1-818K-00000-00": {
     "title": "Trafficware Delivers Most Comprehensive Functionality with Version 2.3 of ATMS.now",
-    "actual_jurisdiction": "Houston, TX",
+    "actual_jurisdiction": "United States",
     "governing_level": "Company",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5GJM-WCC1-JBG1-818K-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A5GJM-WCC1-JBG1-818K-00000-00",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:5KNG-XTC1-JBKS-P0NN-00000-00": {
     "relevance_score": 15
@@ -2710,7 +2905,8 @@
     "actual_jurisdiction": "United States (Multi-City)",
     "governing_level": "Government: City",
     "target_location": "United States (Multi-City)",
-    "measures": "A1"
+    "measures": "A1",
+    "multi_city_locations": "Boston, MA; Los Angeles, CA; New York, NY"
   },
   "nexis_urn:contentItem:5NKC-RXV1-JB20-G4HV-00000-00": {
     "relevance_score": 15
@@ -2783,7 +2979,11 @@
   },
   "nexis_urn:contentItem:6JBD-P2N3-S4SD-G30W-00000-00": {
     "publisher": "AUTO Connected Car News",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States (Multi-City)",
+    "actual_jurisdiction": "United States (Multi-City)",
+    "target_location_type": "Country",
+    "multi_city_locations": "San Francisco, CA; Los Angeles, CA; Phoenix, AZ; Austin, TX; Atlanta, GA"
   },
   "nexis_urn:contentItem:6DJX-X1P1-F072-X3MW-00000-00": {
     "relevance_score": 15
@@ -2938,7 +3138,18 @@
     "measures": "A1"
   },
   "nexis_urn:contentItem:6KGF-P7K3-RTG9-X183-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 90,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Company",
+    "target_location": "United States",
+    "actual_jurisdiction": "United States",
+    "target_location_type": "National",
+    "url": "https://mashable.com/article/waze-update-6-new-features",
+    "relevance_rationale": "In-Scope (90%): Waze rolled out 6 new navigation safety features including sharp-curve, speed-bump, toll, and emergency-vehicle alerts.",
+    "topic_category": "Platform Features & Routing Algorithms"
   },
   "nexis_urn:contentItem:6C4W-9G21-DYFH-V045-00000-00": {
     "relevance_score": 15
@@ -3152,9 +3363,11 @@
     "title": "After decades of complaints, Mount Prospect is looking at ways to slow drivers in popular cut-through route",
     "publisher": "Daily Herald",
     "publication_date": "2025-06-02",
-    "actual_jurisdiction": "Chicago, IL",
+    "actual_jurisdiction": "Mount Prospect, IL",
     "measures": "A1",
-    "url": "https://www.dailyherald.com/2025/06/02/after-decades-of-complaints-mount-prospect-is-looking-at-ways-to-slow-drivers-in-popular-cut-through-route/"
+    "url": "https://www.dailyherald.com/2025/06/02/after-decades-of-complaints-mount-prospect-is-looking-at-ways-to-slow-drivers-in-popular-cut-through-route/",
+    "target_location": "Mount Prospect, IL",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:6GHR-C3D3-RWMJ-44YY-00000-00": {
     "publisher": "Public Technologies",
@@ -3724,17 +3937,21 @@
   },
   "nexis_urn:contentItem:3RVB-K4P0-0094-G05N-00000-00": {
     "title": "Toss out the road atlas and check out the Web",
-    "actual_jurisdiction": "Austin, TX",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A3RVB-K4P0-0094-G05N-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A3RVB-K4P0-0094-G05N-00000-00",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:3TD9-6R80-004Y-H195-00000-00": {
     "relevance_score": 15
   },
   "nexis_urn:contentItem:41FB-2D70-00RH-43XW-00000-00": {
-    "actual_jurisdiction": "San Francisco Bay Area, CA",
+    "actual_jurisdiction": "United States",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A41FB-2D70-00RH-43XW-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A41FB-2D70-00RH-43XW-00000-00",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:4MP5-VJ70-TWDH-N1VM-00000-00": {
     "relevance_score": 15
@@ -3894,7 +4111,18 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:5MDB-3WP1-JCBF-S39N-00000-00": {
-    "relevance_score": 15
+    "relevance_score": 88,
+    "is_project_relevant": 1,
+    "is_relevant": 1,
+    "relevance_tier": "In-Scope",
+    "exclusion_reason": "",
+    "governing_level": "Company",
+    "target_location": "Augusta, ME",
+    "actual_jurisdiction": "Augusta, ME",
+    "target_location_type": "City",
+    "relevance_rationale": "In-Scope (88%): Maine game wardens adopted offline/specialized GPS mapping and routing software for emergency response and backcountry navigation.",
+    "topic_category": "Platform Features & Routing Algorithms",
+    "url": "https://www.maine.gov/ifw/news-events/single-release.html?id=723935"
   },
   "nexis_urn:contentItem:5NTD-D351-JCDF-F0X1-00000-00": {
     "title": "Suburbs Finally Figured Out a Way to Get Rid of Pesky Drivers on Waze Shortcuts",
@@ -3932,10 +4160,12 @@
   "nexis_urn:contentItem:5TG5-HTX1-JC85-V1XK-00000-00": {
     "final_url": "https://www.ajc.com/news/local/waze-peachtree-corners-partner-monitor-traffic-provide-alerts/jrP6JtaHeXUJbgRQ2o75FJ/",
     "title": "Waze, Peachtree Corners partner to monitor traffic, provide alerts",
-    "actual_jurisdiction": "Duluth, MN",
+    "actual_jurisdiction": "Peachtree Corners, GA",
     "governing_level": "Government: City",
     "measures": "A1",
-    "url": "https://www.ajc.com/news/local/waze-peachtree-corners-partner-monitor-traffic-provide-alerts/jrP6JtaHeXUJbgRQ2o75FJ/"
+    "url": "https://www.ajc.com/news/local/waze-peachtree-corners-partner-monitor-traffic-provide-alerts/jrP6JtaHeXUJbgRQ2o75FJ/",
+    "target_location": "Peachtree Corners, GA",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:5TNH-60M1-JC11-11PX-00000-00": {
     "relevance_score": 15
@@ -4420,9 +4650,11 @@
   },
   "nexis_urn:contentItem:6GVW-HTD3-S60Y-R4MF-00000-00": {
     "final_url": "https://www.businessinsider.com/san-bruno-police-pull-over-waymo-illegal-turn-autonomous-vehicle-2025-9",
-    "actual_jurisdiction": "Los Angeles, CA",
+    "actual_jurisdiction": "San Bruno, CA",
     "measures": "A1",
-    "url": "https://www.businessinsider.com/san-bruno-police-pull-over-waymo-illegal-turn-autonomous-vehicle-2025-9"
+    "url": "https://www.businessinsider.com/san-bruno-police-pull-over-waymo-illegal-turn-autonomous-vehicle-2025-9",
+    "target_location": "San Bruno, CA",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:6H0H-JM03-RRT2-P0DW-00000-00": {
     "relevance_score": 15
@@ -5876,9 +6108,10 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:67T7-2411-JCMN-Y3CN-00000-00": {
-    "actual_jurisdiction": "Davis, California",
-    "target_location": "Davis, California",
-    "measures": "A1"
+    "actual_jurisdiction": "Davis, CA",
+    "target_location": "Davis, CA",
+    "measures": "A1",
+    "target_location_type": "City"
   },
   "nexis_urn:contentItem:6HBS-3RP3-S410-42T1-00000-00": {
     "relevance_score": 15
@@ -5890,8 +6123,10 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:6KGK-VF03-RSCB-2191-00000-00": {
-    "actual_jurisdiction": "Oakland, CA",
-    "measures": "A1"
+    "actual_jurisdiction": "California",
+    "measures": "A1",
+    "target_location": "California",
+    "target_location_type": "State"
   },
   "nexis_urn:contentItem:6H75-XVP3-RV8C-T082-00000-00": {
     "relevance_score": 15
@@ -5906,20 +6141,26 @@
     "url": "https://www.fleetowner.com/refrigerated-transporter/refrigerated-vehicles-equipment/article/21226365/alk-offers-pcmiler-navigator-550"
   },
   "nexis_urn:contentItem:567T-G511-J9YY-Y0C3-00000-00": {
-    "actual_jurisdiction": "Boston, MA",
+    "actual_jurisdiction": "United States",
     "governing_level": "Company",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:56T5-C1H1-DXF1-N0CH-00000-00": {
     "title": "SmartTruckRoute Truck Routing App Now with Lifetime Free Updates",
-    "actual_jurisdiction": "Boston, MA",
+    "actual_jurisdiction": "United States",
     "governing_level": "Company",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:57T9-W851-DXMP-K561-00000-00": {
-    "actual_jurisdiction": "Boston, MA",
+    "actual_jurisdiction": "United States",
     "governing_level": "Company",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:58PM-K8W1-F0R9-G4CC-00000-00": {
     "is_project_relevant": 0,
@@ -5935,9 +6176,11 @@
     "relevance_score": 15
   },
   "nexis_urn:contentItem:5F5N-4Y71-JB5M-W1MH-00000-00": {
-    "actual_jurisdiction": "Boston, MA",
+    "actual_jurisdiction": "United States",
     "governing_level": "Company",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location": "United States",
+    "target_location_type": "Country"
   },
   "nexis_urn:contentItem:5BR1-6241-JCB7-3013-00000-00": {
     "relevance_score": 15

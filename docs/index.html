@@ -14,7 +14,7 @@
 <body class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
   <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
     <div>
-      <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · United States news corpus</p>
+      <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · United States Routing App News Corpus</p>
       <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Routing app measures</h1>
       <p class="text-sm text-slate-400 mt-2 max-w-2xl">U.S. news and archive articles on navigation apps, labeled by policy measure.</p>
     </div>
@@ -28,7 +28,7 @@
       </nav>
       <div class="text-right pl-3 border-l border-slate-800 hidden sm:block">
         <div class="text-xs text-slate-500">Saved documents</div>
-        <div id="stat-total-header" class="text-lg font-semibold text-white">291</div>
+        <div id="stat-total-header" class="text-lg font-semibold text-white">298</div>
       </div>
       <label class="cursor-pointer text-xs text-slate-400 underline underline-offset-2 hover:text-white hidden sm:block">
         Load file
@@ -40,7 +40,7 @@
   <section class="max-w-7xl mx-auto mb-6 border border-slate-800 bg-slate-900/60">
     <div class="px-4 py-3 border-b border-slate-800">
       <h2 class="text-sm font-semibold text-white">How this corpus was built</h2>
-      <p class="text-xs text-slate-400 mt-1">142 codebook phrases searched · 291 unique U.S. documents saved (1,225 non-U.S. hits excluded).</p>
+      <p class="text-xs text-slate-400 mt-1">142 codebook phrases searched · 298 in-scope U.S. documents (from 1,605 records screened).</p>
     </div>
     <ol class="grid grid-cols-1 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-slate-800">
       <li class="p-4">
@@ -53,11 +53,11 @@
       </li>
       <li class="p-4">
         <p class="text-xs text-slate-500">3 · Label</p>
-        <p class="text-sm text-slate-200 mt-1">257 documents match at least one measure; 34 remain unlabeled.</p>
+        <p class="text-sm text-slate-200 mt-1">262 documents match at least one measure codebook subcategory; 36 remain unlabeled.</p>
       </li>
       <li class="p-4">
         <p class="text-xs text-slate-500">4 · Code</p>
-        <p class="text-sm text-slate-200 mt-1">All 291 documents (100%) are coded with category, governing level, place, and summary.</p>
+        <p class="text-sm text-slate-200 mt-1">All 298 documents (100%) are coded with category, governing level, place, and summary.</p>
       </li>
     </ol>
   </section>
@@ -79,7 +79,7 @@
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Saved documents</div>
-        <div id="stat-sources" class="text-2xl font-semibold text-white mt-1">291</div>
+        <div id="stat-sources" class="text-2xl font-semibold text-white mt-1">298</div>
         <div id="stat-sources-sub" class="text-[11px] text-slate-400 mt-1">221 on the map · 70 filed to the United States</div>
       </div>
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
@@ -90,7 +90,7 @@
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Publication years</div>
         <div id="stat-years" class="text-2xl font-semibold text-white mt-1">1996 - 2026</div>
-        <div class="text-[11px] text-slate-400 mt-1">Undated items in full view</div>
+        <div class="text-[11px] text-slate-400 mt-1">Earliest to latest publication year</div>
       </div>
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Most common governing level</div>
@@ -109,7 +109,10 @@
           <!-- Header and Legend -->
           <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3 mb-3 border-b border-slate-800 gap-2">
             <div>
-              <h2 class="text-lg font-semibold text-white">Where the articles are filed</h2>
+              <div class="flex flex-wrap items-center gap-2">
+                <h2 class="text-lg font-semibold text-white">Where the articles are filed</h2>
+                <span id="map-mode-badge" class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-800 text-slate-300 border border-slate-700">Primary Locations</span>
+              </div>
               <p class="text-xs text-slate-400">Bubble size reflects article count.</p>
             </div>
             
@@ -122,30 +125,43 @@
             </div>
           </div>
 
-          <!-- NATIONWIDE & FEDERAL POLICY SCOPE HUD DOCK -->
-          <!-- Methodological solution: Instead of false geocoding in Kansas, nationwide coverage has its own dedicated interactive dock -->
-          <div id="nationwide-hud" onmouseenter="setNationwideHighlight(true)" onmouseleave="setNationwideHighlight(false)" class="mb-3 p-3 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-all hover:border-sky-500/50 shadow-inner">
-            <div class="flex items-center gap-3">
-              <div class="w-9 h-9 rounded-lg bg-sky-500/10 text-sky-400 font-bold flex items-center justify-center text-lg border border-sky-500/20">
+          <!-- NATIONWIDE & MULTI-CITY SCOPE HUD DOCK -->
+          <!-- Methodological solution: Separate true national/platform-wide stories from multi-city roundups & pilots -->
+          <div id="nationwide-hud" onmouseenter="setNationwideHighlight(true)" onmouseleave="setNationwideHighlight(false)" class="mb-3 p-3 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col lg:flex-row lg:items-center justify-between gap-3 transition-all hover:border-sky-500/50 shadow-inner">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 shrink-0 rounded-lg bg-sky-500/10 text-sky-400 font-bold flex items-center justify-center text-sm border border-sky-500/20">
                 US
               </div>
-              <div>
-                <div class="flex items-center gap-2">
-                  <span class="text-xs font-semibold text-white">United States list</span>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-xs font-semibold text-white">Nationwide &amp; Multi-City Scope</span>
                   <span id="nationwide-badge-count" class="px-2 py-0.5 rounded-full text-xs font-bold bg-sky-500/20 text-sky-400 border border-sky-500/30">
-                    70 Sources (United States)
+                    60 National
+                  </span>
+                  <span id="multicity-badge-count" class="px-2 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                    10 Multi-City
                   </span>
                 </div>
                 <p id="nationwide-hud-desc" class="text-xs text-slate-400 mt-0.5">
-                  Federal rules, platform-wide features, and articles without a specific city or state.
+                  The primary map shows articles tied to one municipality. Use these toggles to view articles that cover multiple cities or apply nationwide (federal rules, app-wide updates).
                 </p>
               </div>
             </div>
             
-            <div class="flex items-center gap-2">
-              <button onclick="selectNationwideScope()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 hover:bg-sky-500 text-white transition flex items-center gap-1.5 shadow-sm whitespace-nowrap">
-                <span>View U.S. sources</span>
-                <span>→</span>
+            <div class="flex flex-col items-stretch gap-1.5 shrink-0">
+              <button type="button" id="multi-city-toggle-btn" onclick="toggleMultiCityMode()" aria-pressed="false" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-amber-600/20 text-slate-200 border border-amber-500/40 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap">
+                <span class="flex items-center gap-2">
+                  <span id="multi-city-toggle-dot" class="w-2 h-2 rounded-full bg-slate-500 transition-colors"></span>
+                  <span>Multi-City Coverage</span>
+                </span>
+                <span id="multi-city-toggle-label" class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-900 text-slate-400 border border-slate-700">OFF</span>
+              </button>
+              <button type="button" id="nationwide-toggle-btn" onclick="toggleNationwideScope()" aria-pressed="false" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-sky-600/20 text-slate-200 border border-sky-500/40 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap">
+                <span class="flex items-center gap-2">
+                  <span id="nationwide-toggle-dot" class="w-2 h-2 rounded-full bg-slate-500 transition-colors"></span>
+                  <span>National &amp; Platform-Wide</span>
+                </span>
+                <span id="nationwide-toggle-label" class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-900 text-slate-400 border border-slate-700">OFF</span>
               </button>
             </div>
           </div>
@@ -259,7 +275,7 @@
           <div id="year-era-card" class="bg-slate-950/70 border border-slate-800/90 rounded-lg p-3 text-xs text-slate-300">
             <div>
               <span id="era-title" class="font-semibold text-white">All saved documents (1996 - 2026)</span>
-              <p id="era-description" class="text-slate-400 mt-0.5">Showing 291 documents. Choose a year to limit the map to articles published in that year.</p>
+              <p id="era-description" class="text-slate-400 mt-0.5">Showing 298 documents. Choose a year to limit the map to articles published in that year.</p>
             </div>
           </div>
 
@@ -324,7 +340,7 @@
       <div class="max-w-3xl">
         <h2 class="text-xl font-serif font-semibold text-white">What was done</h2>
         <p class="text-sm text-slate-400 mt-2 max-w-3xl">
-          All 291 documents (100%) are qualitatively coded by content and labeled with matching codebook measures.
+          All 298 documents (100%) are qualitatively coded by content and labeled with matching codebook measures.
         </p>
       </div>
       <ol class="mt-6 space-y-3 text-sm text-slate-300">
@@ -332,7 +348,7 @@
         <li class="border border-slate-800 p-4"><span class="text-slate-500">2.</span> Keep U.S. hits, exclude non-U.S. results, and skip duplicates.</li>
         <li class="border border-slate-800 p-4"><span class="text-slate-500">3.</span> Merge identical headlines into one row per story.</li>
         <li class="border border-slate-800 p-4"><span class="text-slate-500">4.</span> Label documents by matching codebook phrases; non-matches stay unlabeled.</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">5.</span> Code all 291 documents with category, governing level, place, and summary.</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500">5.</span> Code all 298 documents with category, governing level, place, and summary.</li>
       </ol>
     </div>
 
@@ -492,7 +508,7 @@
     <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-6 shadow-sm">
       <h2 class="text-xl font-serif font-semibold text-white">Which search terms show up in the saved text</h2>
       <p class="text-sm text-slate-400 mt-1">
-        Counts are title and summary matches across 291 documents. A term with zero hits was in the search list and did not appear in the saved text.
+        Counts are title and summary matches across 298 documents. A term with zero hits was in the search list and did not appear in the saved text.
       </p>
 
       <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -659,7 +675,7 @@
         <div class="flex flex-wrap items-center gap-3">
           <h2 class="text-xl font-bold text-white">News Database</h2>
           <div class="inline-flex rounded-lg border border-slate-800 bg-slate-950 p-0.5 text-xs font-medium" id="database-corpus-pills">
-            <button type="button" data-corpus="filtered" class="corpus-pill px-2.5 py-1 rounded bg-blue-600 text-white shadow-sm">Filtered Project Corpus (291)</button>
+            <button type="button" data-corpus="filtered" class="corpus-pill px-2.5 py-1 rounded bg-blue-600 text-white shadow-sm">Filtered Project Corpus (298)</button>
             <button type="button" data-corpus="all" class="corpus-pill px-2.5 py-1 rounded text-slate-400 hover:text-white">Complete Raw Archive (1,605)</button>
           </div>
         </div>
@@ -682,7 +698,7 @@
       <div class="pt-2 border-t border-slate-800/80">
         <div class="flex flex-wrap items-center gap-1.5 text-xs" id="database-topic-pills">
           <span class="text-[11px] uppercase tracking-wider font-bold text-slate-400 mr-1.5">Topic:</span>
-          <button type="button" data-topic="" class="db-topic-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All Topics (291)</button>
+          <button type="button" data-topic="" class="db-topic-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All Topics (298)</button>
           <button type="button" data-topic="Public-Private Data Partnerships" class="db-topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Data Partnerships (104)</button>
           <button type="button" data-topic="Municipal Traffic Mitigation & Street Controls" class="db-topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Municipal Mitigation (36)</button>
           <button type="button" data-topic="Legislation & City Council Actions" class="db-topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Legislation & Actions (23)</button>
@@ -715,6 +731,7 @@
           <button type="button" data-gov="City" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">City</button>
           <button type="button" data-gov="State" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">State</button>
           <button type="button" data-gov="County" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">County</button>
+          <button type="button" data-gov="Regional" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Regional</button>
           <button type="button" data-gov="Company" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Company</button>
         </div>
 
@@ -757,6 +774,101 @@
     let playInterval = null;
     let selectedLocation = null;
     let isNationwideSelected = false;
+    let isMultiCityMode = false;
+
+    function getActiveMapLocations() {
+      if (isMultiCityMode && DATA.multi_city && Array.isArray(DATA.multi_city.locations)) {
+        return DATA.multi_city.locations;
+      }
+      return (DATA && DATA.locations) ? DATA.locations : [];
+    }
+
+    function syncScopeToggleButtons() {
+      const mcBtn = document.getElementById('multi-city-toggle-btn');
+      const mcLbl = document.getElementById('multi-city-toggle-label');
+      const mcDot = document.getElementById('multi-city-toggle-dot');
+      const nwBtn = document.getElementById('nationwide-toggle-btn');
+      const nwLbl = document.getElementById('nationwide-toggle-label');
+      const nwDot = document.getElementById('nationwide-toggle-dot');
+      const modeBadge = document.getElementById('map-mode-badge');
+
+      if (mcBtn && mcLbl) {
+        mcBtn.setAttribute('aria-pressed', String(isMultiCityMode));
+        if (isMultiCityMode) {
+          mcBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 border border-amber-400 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap';
+          mcLbl.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-950/20 text-slate-950 border border-slate-950/20';
+          mcLbl.textContent = 'ON';
+          if (mcDot) mcDot.className = 'w-2 h-2 rounded-full bg-slate-950 transition-colors';
+        } else {
+          mcBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-amber-600/20 text-slate-200 border border-amber-500/40 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap';
+          mcLbl.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-900 text-slate-400 border border-slate-700';
+          mcLbl.textContent = 'OFF';
+          if (mcDot) mcDot.className = 'w-2 h-2 rounded-full bg-slate-500 transition-colors';
+        }
+      }
+
+      if (nwBtn && nwLbl) {
+        nwBtn.setAttribute('aria-pressed', String(isNationwideSelected));
+        if (isNationwideSelected) {
+          nwBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 border border-sky-400 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap';
+          nwLbl.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-950/20 text-slate-950 border border-slate-950/20';
+          nwLbl.textContent = 'ON';
+          if (nwDot) nwDot.className = 'w-2 h-2 rounded-full bg-slate-950 transition-colors';
+        } else {
+          nwBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-sky-600/20 text-slate-200 border border-sky-500/40 transition flex items-center justify-between gap-2 shadow-sm whitespace-nowrap';
+          nwLbl.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-900 text-slate-400 border border-slate-700';
+          nwLbl.textContent = 'OFF';
+          if (nwDot) nwDot.className = 'w-2 h-2 rounded-full bg-slate-500 transition-colors';
+        }
+      }
+
+      if (modeBadge) {
+        if (isMultiCityMode) {
+          modeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40';
+          modeBadge.textContent = 'Multi-City Coverage';
+        } else if (isNationwideSelected) {
+          modeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/40';
+          modeBadge.textContent = 'National & Platform-Wide';
+        } else {
+          modeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-800 text-slate-300 border border-slate-700';
+          modeBadge.textContent = 'Primary Locations';
+        }
+      }
+    }
+
+    function toggleMultiCityMode() {
+      isMultiCityMode = !isMultiCityMode;
+      isNationwideSelected = false;
+      setNationwideHighlight(false);
+      selectedLocation = null;
+      syncScopeToggleButtons();
+
+      updateNationwideHud();
+      renderMap();
+      renderLeaderboard();
+
+      if (isMultiCityMode && DATA.multi_city) {
+        const mc = DATA.multi_city;
+        const year = getActiveYear();
+        let articles = mc.articles || [];
+        if (year !== 'ALL') {
+          articles = isCumulativeMode ? articles.filter(a => a.year <= year) : articles.filter(a => a.year === year);
+        }
+        document.getElementById('loc-badge-count').textContent = `${articles.length} Multi-City`;
+        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-amber-300 bg-amber-500/10 px-2.5 py-0.5 rounded-full border border-amber-500/30';
+        const detailDiv = document.getElementById('location-detail-content');
+        detailDiv.innerHTML = `
+          <div class="bg-amber-950/30 border border-amber-700/50 rounded-lg p-3 text-xs mb-3">
+            <div class="font-bold text-amber-300">Multi-City Coverage Mode</div>
+            <p class="text-slate-300 mt-1">Map pins and leaderboard now show cities mentioned inside multi-city pilots and roundups (without double-counting primary city totals).</p>
+          </div>
+        `;
+        articles.forEach(art => appendArticleCard(detailDiv, art));
+      } else {
+        document.getElementById('loc-badge-count').textContent = 'Select a Pin';
+        document.getElementById('location-detail-content').innerHTML = '<div class="text-slate-500 text-center py-6">Click any pin or bar to inspect articles.</div>';
+      }
+    }
     let zoomBehavior = null;
     let currentZoomK = 1.0;
     let usAtlasData = null;
@@ -838,8 +950,14 @@
       "Colorado Springs, CO": { fips: ["08041"], county: "El Paso County, CO" },
       "Detroit, MI": { fips: ["26163"], county: "Wayne County, MI" },
       "Midland, MI": { fips: ["26111"], county: "Midland County, MI" },
+      "Sanford, MI": { fips: ["26111"], county: "Midland County, MI" },
+      "Mount Prospect, IL": { fips: ["17031"], county: "Cook County, IL" },
+      "San Bruno, CA": { fips: ["06081"], county: "San Mateo County, CA" },
+      "Berkeley, CA": { fips: ["06001"], county: "Alameda County, CA" },
+      "Peachtree Corners, GA": { fips: ["13135"], county: "Gwinnett County, GA" },
+      "Ridgefield, CT": { fips: ["09001"], county: "Fairfield County, CT" },
       "Saint Paul, MN": { fips: ["27123"], county: "Ramsey County, MN" },
-      "Saint Louis, MO": { fips: ["29510", "29189"], county: "St. Louis City & County, MO" },
+      "Saint Louis, MO": { fips: ["29510", "29889"], county: "St. Louis City & County, MO" },
       "Kansas City, MO": { fips: ["29095", "29047"], county: "Jackson & Clay Counties, MO" },
       "Raleigh, NC": { fips: ["37183"], county: "Wake County, NC" },
       "Cary, NC": { fips: ["37183"], county: "Wake County, NC" },
@@ -881,7 +999,7 @@
       "Montgomery, AL": { fips: ["01101"], county: "Montgomery County, AL" },
       "Augusta, ME": { fips: ["23011"], county: "Kennebec County, ME" },
       "Anchorage, AK": { fips: ["02020"], county: "Anchorage Municipality, AK" },
-      "Ferguson, MO": { fips: ["29189"], county: "St. Louis County, MO" },
+      "Ferguson, MO": { fips: ["29889"], county: "St. Louis County, MO" },
       "Sandy Springs, GA": { fips: ["13121"], county: "Fulton County, GA" },
       "Mount Prospect, IL": { fips: ["17031"], county: "Cook County, IL" },
       "Chesapeake, VA": { fips: ["51550"], county: "Chesapeake City, VA" },
@@ -987,7 +1105,7 @@
 
       // Check municipal/county policy coverage specifically mapped to this county
       if (matchedCities.length > 0) {
-        DATA.locations.forEach(loc => {
+        getActiveMapLocations().forEach(loc => {
           if (matchedCities.includes(loc.name)) {
             let cnt = 0;
             if (activeYear === 'ALL') {
@@ -1282,7 +1400,8 @@
       if (DATA && DATA.metadata) {
         document.getElementById('stat-total-header').textContent = `${DATA.metadata.total_sources} Sources`;
         document.getElementById('stat-sources').textContent = `${DATA.metadata.total_sources} Sources`;
-        document.getElementById('stat-sources-sub').textContent = `${DATA.metadata.localized_sources} on the map · ${DATA.metadata.nationwide_sources} filed to the United States`;
+        const mcSub = DATA.metadata.multi_city_sources ? ` · ${DATA.metadata.multi_city_sources} multi-city` : '';
+        document.getElementById('stat-sources-sub').textContent = `${DATA.metadata.localized_sources} on the map · ${DATA.metadata.nationwide_sources} national${mcSub}`;
         document.getElementById('stat-locations').textContent = `${DATA.metadata.unique_locations} Locations`;
         document.getElementById('stat-years').textContent = DATA.metadata.year_range;
 
@@ -1370,6 +1489,9 @@
 
       const yearCounts = DATA.all_years.map(yr => {
         let cnt = (DATA.nationwide && DATA.nationwide.years && DATA.nationwide.years[yr]) || 0;
+        if (DATA.multi_city && DATA.multi_city.years && DATA.multi_city.years[yr]) {
+          cnt += DATA.multi_city.years[yr];
+        }
         (DATA.locations || []).forEach(loc => {
           if (loc.years && loc.years[yr]) cnt += loc.years[yr];
         });
@@ -1469,28 +1591,49 @@
     function updateNationwideHud() {
       const year = getActiveYear();
       const badge = document.getElementById('nationwide-badge-count');
+      const mcBadge = document.getElementById('multicity-badge-count');
       const desc = document.getElementById('nationwide-hud-desc');
       const nw = DATA.nationwide;
+      const mc = DATA.multi_city;
 
       if (!nw) return;
 
-      let count = 0;
+      const countFor = (obj) => {
+        if (!obj) return 0;
+        if (year === 'ALL') return obj.total_count || 0;
+        if (isCumulativeMode) {
+          return Object.keys(obj.years || {}).reduce((acc, yr) => (yr <= year ? acc + obj.years[yr] : acc), 0);
+        }
+        return (obj.years && obj.years[year]) || 0;
+      };
+
+      const nwCount = countFor(nw);
+      const mcCount = countFor(mc);
+
       if (year === 'ALL') {
-        count = nw.total_count;
-        badge.textContent = `${count} Sources (United States)`;
-        desc.textContent = "Articles scoped to the United States, or to a place this map cannot pin. That includes federal rules, platform-wide features, and crawled stories with no city or state.";
+        badge.textContent = `${nwCount} National`;
+        if (mcBadge) mcBadge.textContent = `${mcCount} Multi-City`;
+        desc.textContent = isMultiCityMode
+          ? "Showing cities named in multi-city articles on the map."
+          : isNationwideSelected
+            ? "Showing U.S.-wide articles with no single city or state (federal rules, app-wide updates)."
+            : "The primary map shows articles tied to one municipality. Use these toggles to view articles that cover multiple cities or apply nationwide (federal rules, app-wide updates).";
       } else if (isCumulativeMode) {
-        Object.keys(nw.years).forEach(yr => {
-          if (yr <= year) count += nw.years[yr];
-        });
-        badge.textContent = `${count} Sources Thru ${year}`;
-        desc.textContent = `United States and unpinned articles dated through ${year}. Undated articles stay in the full-corpus view.`;
+        badge.textContent = `${nwCount} National Thru ${year}`;
+        if (mcBadge) mcBadge.textContent = `${mcCount} Multi-City Thru ${year}`;
+        desc.textContent = isMultiCityMode
+          ? `Showing cities named in multi-city articles through ${year}.`
+          : isNationwideSelected
+            ? `Showing U.S.-wide articles through ${year}.`
+            : `Showing single-location articles through ${year}. Toggle Multi-City or National to view articles outside individual cities and states.`;
       } else {
-        count = nw.years[year] || 0;
-        badge.textContent = `${count} Sources in ${year}`;
-        desc.textContent = count > 0
-          ? `United States and unpinned articles dated ${year}.`
-          : `No United States or unpinned articles dated ${year}.`;
+        badge.textContent = `${nwCount} National in ${year}`;
+        if (mcBadge) mcBadge.textContent = `${mcCount} Multi-City in ${year}`;
+        desc.textContent = isMultiCityMode
+          ? `Showing cities named in multi-city articles dated ${year}.`
+          : isNationwideSelected
+            ? `Showing U.S.-wide articles dated ${year}.`
+            : `Showing single-location articles dated ${year}. Toggle Multi-City (${mcCount}) or National (${nwCount}) to view articles outside individual cities and states.`;
       }
     }
 
@@ -1615,10 +1758,22 @@
       parent.appendChild(card);
     }
 
-    function selectNationwideScope() {
-      isNationwideSelected = true;
-      setNationwideHighlight(true);
+    function toggleNationwideScope() {
+      isNationwideSelected = !isNationwideSelected;
+      isMultiCityMode = false;
+      setNationwideHighlight(isNationwideSelected);
       selectedLocation = null;
+      syncScopeToggleButtons();
+      updateNationwideHud();
+      renderMap();
+      renderLeaderboard();
+
+      if (!isNationwideSelected) {
+        document.getElementById('loc-badge-count').textContent = 'Select a Pin';
+        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-slate-400 bg-slate-800 px-2.5 py-0.5 rounded-full border border-slate-700';
+        document.getElementById('location-detail-content').innerHTML = '<div class="text-slate-500 text-center py-6">Click any pin or bar to inspect articles.</div>';
+        return;
+      }
 
       const year = getActiveYear();
       const nw = DATA.nationwide;
@@ -1632,17 +1787,17 @@
         articles = nw.articles.filter(a => a.year === year);
       }
 
-      document.getElementById('loc-badge-count').textContent = `${articles.length} Sources`;
+      document.getElementById('loc-badge-count').textContent = `${articles.length} National`;
       document.getElementById('loc-badge-count').className = 'text-xs font-bold text-sky-400 bg-sky-500/10 px-2.5 py-0.5 rounded-full border border-sky-500/20';
 
       const detailDiv = document.getElementById('location-detail-content');
       detailDiv.innerHTML = `
         <div class="bg-sky-950/40 border border-sky-800/60 rounded-lg p-3 text-xs mb-3">
           <div class="font-bold text-sky-300 flex items-center gap-1.5">
-            <span>United States</span>
+            <span>National &amp; Platform-Wide</span>
           </div>
           <p class="text-slate-300 mt-1">
-            These articles are scoped to the United States, or to a place this map cannot pin. Coded federal rules and platform-wide features are in this list with crawled stories that have no city or state.
+            U.S.-wide articles with no single city or state (federal rules, app-wide updates).
           </p>
         </div>
       `;
@@ -1833,8 +1988,13 @@
       } else {
         // Present county jurisdiction overview card
         selectedLocation = null;
-        isNationwideSelected = false;
-        setNationwideHighlight(false);
+        if (isNationwideSelected) {
+          isNationwideSelected = false;
+          setNationwideHighlight(false);
+          syncScopeToggleButtons();
+          updateNationwideHud();
+          renderMap();
+        }
 
         document.getElementById('loc-badge-count').textContent = `County Jurisdiction`;
         document.getElementById('loc-badge-count').className = 'text-xs font-bold text-slate-400 bg-slate-800 px-2.5 py-0.5 rounded-full border border-slate-700';
@@ -1865,7 +2025,58 @@
       const activeYear = getActiveYear();
       const coordUsageMap = {};
 
-      DATA.locations.forEach(loc => {
+      if (isNationwideSelected && DATA.nationwide) {
+        const nw = DATA.nationwide;
+        let count = 0;
+        if (activeYear === 'ALL') {
+          count = nw.total_count || (nw.articles ? nw.articles.length : 0);
+        } else if (isCumulativeMode) {
+          count = Object.keys(nw.years || {}).reduce((acc, yr) => (yr <= activeYear ? acc + nw.years[yr] : acc), 0);
+        } else {
+          count = (nw.years && nw.years[activeYear]) || 0;
+        }
+        const center = projectCoords(39.8, -98.5);
+        if (center && count > 0) {
+          const baseRadius = Math.min(48, Math.max(24, Math.sqrt(count) * 5.2));
+          const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+          g.setAttribute('class', 'cursor-pointer');
+          g.onclick = () => toggleNationwideScope();
+
+          const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          circle.setAttribute('cx', center.x);
+          circle.setAttribute('cy', center.y);
+          circle.setAttribute('r', baseRadius / Math.pow(currentZoomK, 0.42));
+          circle.setAttribute('data-base-r', baseRadius);
+          circle.setAttribute('fill', '#38bdf8');
+          circle.setAttribute('fill-opacity', '0.78');
+          circle.setAttribute('stroke', '#0284c7');
+          circle.setAttribute('stroke-width', Math.max(1.2, 2.5 / currentZoomK));
+          circle.setAttribute('class', 'city-bubble');
+          circle.onmouseenter = (e) => {
+            showTooltip(e, `<strong class="text-white">United States (National &amp; Platform-Wide)</strong>`,
+              `<span class="text-sky-300 font-semibold">${count} articles</span>`);
+          };
+          circle.onmouseleave = hideTooltip;
+          g.appendChild(circle);
+          bubbleLayer.appendChild(g);
+
+          const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+          text.setAttribute('x', center.x);
+          text.setAttribute('y', center.y + 1);
+          text.setAttribute('text-anchor', 'middle');
+          text.setAttribute('dominant-baseline', 'central');
+          text.setAttribute('fill', '#082f49');
+          text.setAttribute('data-base-fs', 15);
+          text.setAttribute('font-size', `${Math.max(8, 15 / Math.pow(currentZoomK, 0.35))}px`);
+          text.setAttribute('font-weight', 'bold');
+          text.setAttribute('class', 'bubble-count-text pointer-events-none select-none');
+          text.textContent = count;
+          bubbleLabelsLayer.appendChild(text);
+        }
+        return;
+      }
+
+      getActiveMapLocations().forEach(loc => {
         let count = 0;
         if (activeYear === 'ALL') {
           count = loc.total_count;
@@ -1975,7 +2186,7 @@
 
       // Collect counts for active view
       const rankedLocs = [];
-      DATA.locations.forEach(loc => {
+      getActiveMapLocations().forEach(loc => {
         let count = 0;
         if (activeYear === 'ALL') {
           count = loc.total_count;
@@ -2022,8 +2233,13 @@
 
     function selectLocation(loc, shouldZoom = true) {
       selectedLocation = loc;
-      isNationwideSelected = false;
-      setNationwideHighlight(false);
+      if (isNationwideSelected) {
+        isNationwideSelected = false;
+        setNationwideHighlight(false);
+        syncScopeToggleButtons();
+        updateNationwideHud();
+        renderMap();
+      }
 
       if (shouldZoom !== false) {
         const coords = projectCoords(loc.lat, loc.lon);
@@ -2256,6 +2472,8 @@
       if (g.includes('State')) return 'bg-amber-950/80 text-amber-300 border border-amber-800/50';
       if (g.includes('Federal')) return 'bg-indigo-950/80 text-indigo-300 border border-indigo-800/50';
       if (g.includes('County')) return 'bg-rose-950/80 text-rose-300 border border-rose-800/50';
+      if (g.includes('Regional')) return 'bg-cyan-950/80 text-cyan-300 border border-cyan-800/50';
+      if (g.includes('Non-Government')) return 'bg-purple-950/80 text-purple-300 border border-purple-800/50';
       return 'bg-slate-800 text-slate-300 border border-slate-700';
     }
 
@@ -2686,7 +2904,7 @@
       const byId = new Map((DATA.database || []).map(row => [row.source_id, row]));
       if (summary) {
         summary.textContent = panel.unlabeled_count + ' of ' + panel.total
-          + ' saved documents contain none of the codebook measure names or example phrases. Each of those documents is counted once, under the first title pattern it matches.';
+          + ' in-scope articles did not contain any measure name, quoted term, or example phrase from the codebook, either because they cover emerging topics or use different wording. Each is grouped once below by theme.';
       }
       function showTheme(theme) {
         detail.replaceChildren();

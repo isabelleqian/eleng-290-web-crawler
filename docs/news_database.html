@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>News database (Filtered Project Corpus · 291 docs)</title>
+  <title>News database (Filtered Project Corpus · 298 docs)</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
 
   <link rel="stylesheet" href="editorial.css?v=20261118-4">
@@ -13,7 +13,7 @@
     <div>
       <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · Active Research Corpus</p>
       <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">News database</h1>
-      <p class="editorial-subtitle">Filtered Project Corpus · 291 Documents</p>
+      <p class="editorial-subtitle">Filtered Project Corpus · 298 Documents</p>
       <p class="text-sm text-slate-400 mt-2 max-w-3xl">Curated news, government actions, and research articles directly matching the routing app research scope. Excludes off-topic search hits (distracted driving phone bans, police blotters, corporate earnings, routine paving).</p>
     </div>
     <div class="flex flex-wrap items-center gap-3">
@@ -45,7 +45,7 @@
       <div class="flex flex-wrap items-center gap-1.5 text-xs" id="topic-pills">
         
         <span class="text-[11px] uppercase tracking-wider font-bold text-slate-400 mr-1.5">News Topic:</span>
-        <button type="button" data-topic="" class="topic-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All Topics (291)</button>
+        <button type="button" data-topic="" class="topic-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All Topics (298)</button>
         <button type="button" data-topic="Public-Private Data Partnerships" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Data Partnerships (104)</button>
         <button type="button" data-topic="Municipal Traffic Mitigation & Street Controls" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Municipal Mitigation (36)</button>
         <button type="button" data-topic="Legislation & City Council Actions" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Legislation & Actions (23)</button>
@@ -84,6 +84,7 @@
         <button type="button" data-gov="Federal" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Federal</button>
         <button type="button" data-gov="Non-Government Organization" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">NGO</button>
         <button type="button" data-gov="County" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">County</button>
+        <button type="button" data-gov="Regional" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Regional</button>
         <button type="button" data-gov="Company" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Company</button>
       </div>
 
@@ -175,6 +176,8 @@
       if (g.includes('State')) return 'bg-amber-950/80 text-amber-300 border border-amber-800/50';
       if (g.includes('Federal')) return 'bg-indigo-950/80 text-indigo-300 border border-indigo-800/50';
       if (g.includes('County')) return 'bg-rose-950/80 text-rose-300 border border-rose-800/50';
+      if (g.includes('Regional')) return 'bg-cyan-950/80 text-cyan-300 border border-cyan-800/50';
+      if (g.includes('Non-Government')) return 'bg-purple-950/80 text-purple-300 border border-purple-800/50';
       return 'bg-slate-800 text-slate-300 border border-slate-700';
     }
 

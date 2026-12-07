@@ -17,7 +17,7 @@
       <p class="text-sm text-slate-400 mt-2 max-w-3xl">Every saved archive page and raw Nexis document retrieved during crawling. Items marked with an exclusion tag have been filtered out of the active project database.</p>
     </div>
     <div class="flex flex-wrap items-center gap-3">
-      <a href="news_database.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-300 hover:text-white">&larr; Back to Filtered Project Database (291 docs)</a>
+      <a href="news_database.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-300 hover:text-white">&larr; Back to Filtered Project Database (298 docs)</a>
       <nav aria-label="Site navigation" class="site-navigation">
         <a href="index.html" class="site-navigation-link">Overview Map</a>
         <a href="news_database.html" class="site-navigation-link">News Database</a>
@@ -36,7 +36,7 @@
       </div>
       <div class="flex items-center gap-2">
         <button type="button" id="reset-filters" class="px-2.5 py-1 rounded-lg text-xs font-medium text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition">Reset All Filters</button>
-        <a href="news_database.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-300 hover:text-white">&larr; Back to Filtered Project Database (291 docs)</a>
+        <a href="news_database.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-300 hover:text-white">&larr; Back to Filtered Project Database (298 docs)</a>
       </div>
     </div>
 
@@ -46,7 +46,7 @@
         
         <span class="text-[11px] uppercase tracking-wider font-bold text-slate-400 mr-1.5">Archive Scope:</span>
         <button type="button" data-topic="" class="topic-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All Archive Sources (1,605)</button>
-        <button type="button" data-topic="__in_scope__" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">In-Scope Core Corpus (291)</button>
+        <button type="button" data-topic="__in_scope__" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">In-Scope Core Corpus (298)</button>
         <button type="button" data-topic="__excluded__" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Archived Background (1,314)</button>
         <span class="text-[11px] uppercase tracking-wider font-bold text-slate-400 ml-2 mr-1.5">Topics (all archive):</span>
         <button type="button" data-topic="Public-Private Data Partnerships" class="topic-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">Data Partnerships (104)</button>
@@ -87,6 +87,7 @@
         <button type="button" data-gov="Federal" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Federal</button>
         <button type="button" data-gov="Non-Government Organization" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">NGO</button>
         <button type="button" data-gov="County" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">County</button>
+        <button type="button" data-gov="Regional" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Regional</button>
         <button type="button" data-gov="Company" class="gov-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white">Company</button>
       </div>
 
@@ -153,6 +154,8 @@
       if (g.includes('State')) return 'bg-amber-950/80 text-amber-300 border border-amber-800/50';
       if (g.includes('Federal')) return 'bg-indigo-950/80 text-indigo-300 border border-indigo-800/50';
       if (g.includes('County')) return 'bg-rose-950/80 text-rose-300 border border-rose-800/50';
+      if (g.includes('Regional')) return 'bg-cyan-950/80 text-cyan-300 border border-cyan-800/50';
+      if (g.includes('Non-Government')) return 'bg-purple-950/80 text-purple-300 border border-purple-800/50';
       return 'bg-slate-800 text-slate-300 border border-slate-700';
     }
 
