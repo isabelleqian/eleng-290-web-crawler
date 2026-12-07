@@ -9081,7 +9081,7 @@
     "crosswalk_name": "Manual on Uniform Traffic Control Devices (MUTCD) / Physical Traffic Calming Guidelines",
     "archive_attempt_id": "src_472865dc84294b0bd125",
     "authority_names": "Federal & Commercial Transportation Entities",
-    "target_location_type": "Country",
+    "target_location_type": "City",
     "source_type": "news reporting",
     "community_feedback": [],
     "supporting_passages": [
@@ -16748,7 +16748,7 @@
     "crosswalk_name": "Waze Connected Citizens Program / Waze for Cities Bilateral Data Agreement",
     "archive_attempt_id": "58CJ-5261-JC11-1344-00000-00",
     "authority_names": "Google Maps",
-    "target_location_type": "Country",
+    "target_location_type": "County",
     "source_type": "government material",
     "community_feedback": [],
     "supporting_passages": [

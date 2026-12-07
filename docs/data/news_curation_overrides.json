@@ -3327,7 +3327,8 @@
     "publisher": "LAist",
     "actual_jurisdiction": "Los Angeles, CA",
     "factual_summary": "The Los Angeles City Council approved a pilot program to partner with navigation apps like Waze, aiming to reduce cut-through commuter traffic on residential streets. Under the initiative championed by Councilmembers Paul Krekorian and David Ryu, the city seeks data-sharing agreements that encourage routing algorithms to keep vehicles on major arterial corridors and avoid directing heavy traffic through quiet neighborhood streets and fire-prone hillside zones.",
-    "measures": "A1"
+    "measures": "A1",
+    "target_location_type": "City"
   },
   "src_16a447d0df443bd5e4ef": {
     "relevance_score": 15
@@ -4062,7 +4063,8 @@
     "governing_level": "Government: County",
     "target_location": "Henderson County, NC",
     "measures": "A1",
-    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A58CJ-5261-JC11-1344-00000-00"
+    "url": "https://www.nexisuni.com/document/?pddocfullpath=%2Fshared%2Fdocument%2Fnews%2Furn%3AcontentItem%3A58CJ-5261-JC11-1344-00000-00",
+    "target_location_type": "County"
   },
   "nexis_urn:contentItem:586T-0PW1-DYTH-G2X0-00000-00": {
     "relevance_score": 15
