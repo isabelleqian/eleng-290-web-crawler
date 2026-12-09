@@ -379,17 +379,17 @@
     
     <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-6 shadow-sm">
       <div class="max-w-3xl">
-        <h2 class="text-xl font-serif font-semibold text-white">What was done</h2>
+        <h2 class="text-xl font-serif font-semibold text-white">Triangulated Three-Corpus Methodology</h2>
         <p class="text-sm text-slate-400 mt-2 max-w-3xl">
-          All 298 documents (100%) are qualitatively coded by content and labeled with matching codebook measures.
+          The research pipeline triangulates journalistic reporting (<strong>298 News articles</strong>), agency planning &amp; council documents (<strong>260 dual-audited Policy measure instances</strong>), and codified federal/state statutes &amp; regulations (<strong>3,832 legal provisions</strong> across 52 jurisdictions).
         </p>
       </div>
       <ol class="mt-6 space-y-3 text-sm text-slate-300">
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">1.</span> Fetch archive URLs and query Nexis using U.S. overview and codebook phrase groups.</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">2.</span> Keep U.S. hits, exclude non-U.S. results, and skip duplicates.</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">3.</span> Merge identical headlines into one row per story.</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">4.</span> Label documents by matching codebook phrases; non-matches stay unlabeled.</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500">5.</span> Code all 298 documents with category, governing level, place, and summary.</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">1 · News Retrieval &amp; Dedup (1,605 &rarr; 298):</span> Query LexisNexis / Nexis Uni and web archives with U.S. overview &amp; codebook phrases, deduplicate syndicated wire headlines, apply non-destructive relevance filtering, and code all 298 U.S. stories by governing actor, place, and mechanism (<a class="underline" href="news_database.html">News Database</a>).</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">2 · Policy Commons Screening &amp; Blind Dual-Extraction Audit (1,290 &rarr; 317 &rarr; 260):</span> Screen 1,290 Policy Commons and DOT/municipal documents to 317 routing-app candidates, run an independent blind dual-extraction audit (Codex vs. Antigravity: <strong>95.2% category</strong> / <strong>92.0% subclass</strong> convergence on matched documents), eliminate 22 off-scope false positives, and standardize all 260 active measure instances across 98 geocoded U.S. places + 18 national + 2 multi-city (<a class="underline" href="policy_measure_review.html">Policy Measure DB</a>).</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">3 · Unified Six-Category Codebook (A1–F7):</span> Classify empirical interventions and legal provisions across 6 mechanism families and 35 subclasses—(A) Access &amp; circulation, (B) Physical calming, (C) Traffic operations, (D) Pricing, (E) Routing-platform interventions, and (F) Data, coordination &amp; planning—alongside lifecycle status (<em>proposed</em>, <em>piloted</em>, <em>implemented</em>, <em>unknown</em>).</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">4 · Nationwide U.S. Law Database (3,832 Provisions, 52 Jurisdictions):</span> Screen federal statutes, eCFR regulations, all 50 states, and D.C. into the Three-Tier legal architecture: <strong>Tier 1</strong> direct routing-app mandates (5), <strong>Tier 2</strong> indirect roadway &amp; traffic controls (3,265), and <strong>Tier 3</strong> connected legal frameworks (562) (<a class="underline" href="law_database.html">U.S. Law Database</a>).</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">5 · Geo-Fenced Empirical &harr; Law Crosswalk (298 News + 260 Policy = 558):</span> Enforce strict state/federal jurisdictional fencing to connect every News incident and Policy measure instance to operative statutes/ordinances, appellate precedent, or one of 6 recurring statutory void &amp; preemption themes (<a class="underline" href="crosswalk.html">Unified Crosswalk</a> · <a class="underline" href="policy_crosswalk.html">Policy &harr; Law</a>).</li>
       </ol>
     </div>
 
@@ -421,22 +421,34 @@
               <td class="py-3 px-4 font-mono text-slate-400">news_importer/crawl.py</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-medium text-white">Wire Normalization & Dedup</td>
+              <td class="py-3 px-4 font-medium text-white">Wire Normalization &amp; Dedup</td>
               <td class="py-3 px-4 font-mono text-amber-400">Regex Wire Normalizer (`normalize_title_for_dedup`)</td>
-              <td class="py-3 px-4">Strips wire syndicate tags and punctuation, collapsing over 50 regional duplicates.</td>
+              <td class="py-3 px-4">Strips wire syndicate tags and punctuation, collapsing regional wire duplicates.</td>
               <td class="py-3 px-4 font-mono text-slate-400">news_importer/crawl_nexis_us.py</td>
-            </tr>
-            <tr>
-              <td class="py-3 px-4 font-medium text-white">Data Storage & Lineage</td>
-              <td class="py-3 px-4 font-mono text-purple-400">SQLite 3 (`data/news.sqlite`)</td>
-              <td class="py-3 px-4">Holds the URL importer tables and the crawled_documents table used by this page.</td>
-              <td class="py-3 px-4 font-mono text-slate-400">news_importer/db.py</td>
             </tr>
             <tr>
               <td class="py-3 px-4 font-medium text-white">Evidence Verification</td>
               <td class="py-3 px-4 font-mono text-indigo-400">Verbatim Passage Validator (`verify_passage`)</td>
-              <td class="py-3 px-4">Checks that a coded quotation appears in the saved text.</td>
+              <td class="py-3 px-4">Checks that coded quotations appear verbatim in saved source texts.</td>
               <td class="py-3 px-4 font-mono text-slate-400">news_importer/analysis.py</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-white">Policy Dual-Extraction Audit &amp; Geocoding</td>
+              <td class="py-3 px-4 font-mono text-amber-400">Codex &times; Antigravity Blind Audit + Shared Geocoder</td>
+              <td class="py-3 px-4">Reconciles 317 Policy Commons candidates into 260 standardized, 100%-geocoded measure instances.</td>
+              <td class="py-3 px-4 font-mono text-slate-400">scripts/build_policy_site_bundle.py</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-white">U.S. Law DB &amp; Three-Tier Validator</td>
+              <td class="py-3 px-4 font-mono text-emerald-400">52-Jurisdiction Legal Collection (`checkCollection`)</td>
+              <td class="py-3 px-4">Validates 3,832 federal, 50-state, and D.C. statutes/regulations across Tiers 1–3 and A1–F7.</td>
+              <td class="py-3 px-4 font-mono text-slate-400">docs/current_law.js · docs/data/current_law_database.json</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-white">Geo-Fenced Policy &amp; News &harr; Law Crosswalk</td>
+              <td class="py-3 px-4 font-mono text-purple-400">Fail-Closed State/Federal Jurisdiction Matcher</td>
+              <td class="py-3 px-4">Maps 260 Policy measures &amp; 298 News incidents to 248 codified Law DB provisions and 6 Gap Themes.</td>
+              <td class="py-3 px-4 font-mono text-slate-400">scripts/build_policy_law_crosswalk.py · docs/crosswalk_app.js</td>
             </tr>
           </tbody>
         </table>

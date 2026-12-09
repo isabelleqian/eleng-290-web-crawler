@@ -1,32 +1,42 @@
-# ELENG 290: Routing Apps — Research Database Methodology Log
-**Course**: ELENG 290: Special Topics in Electrical Engineering — Algorithmic Navigation & Municipal Governance  
-**Project**: Routing Apps, Cut-Through Commuter Traffic, and Municipal Platform Governance  
-**Date**: November 12, 2026  
+# ELENG 290: Routing Apps — Triangulated Research Database Methodology Log
+**Course**: ELENG 290: Engineering Responsible Systems — Algorithmic Navigation & Public Governance  
+**Project**: Regulating Routing Apps: Empirical Interventions and Three-Tier Legal Architecture in the United States  
+**Updated**: December 9, 2026  
 **Audience**: Project Supervisors, Faculty Advisors, and Research Collaborators  
-**Lead Contributor**: Research Pair-Programming Agent (Antigravity) & Student Researcher  
 
 ---
 
-## Executive Summary
+## Executive Summary (Current Release — December 2026)
 
-This methodology log details the genesis, architecture, qualitative coding standards, iterative refinements, and scoring algorithms governing the **ELENG 290 Routing Apps Corpus**. 
+This methodology log documents the data harvesting, non-destructive screening, blind dual-extraction verification, geocoding standardization, and geo-fenced legal crosswalk workflows governing the **Routing App Governance Research Platform** (`docs/index.html`):
 
-The corpus investigates how dynamic algorithmic navigation applications (e.g., Waze, Google Maps, Apple Maps) redirect regional commuter traffic onto local residential streets, and how municipal, state, and federal entities have responded through physical traffic calming, statutory mandates, legal challenges, and public-private data partnerships.
-
-To date, the database comprises:
-1. **Total Crawled Inventory**: **1,605 raw documents** harvested across web crawl archives and LexisNexis/Nexis Uni news databases.
-2. **Active Filtered Research Corpus**: **189 pristine, highly relevant documents** (relevance scores **85%–99%**, mean **93.0%**) powering all research analyses, econometric models, and the interactive infographics dashboard.
-3. **Audited Archive Corpus**: **1,416 excluded documents** (scores **0%–20%**) preserved non-destructively in `news_database_archive.html` with explicit exclusion classifications to ensure complete research reproducibility and zero data loss.
+1. **U.S. News & Web Archive Corpus**: **1,605 raw harvested documents** $\rightarrow$ **298 active U.S. stories** (`docs/news_database.html`, spanning `86` mapped U.S. places + `79` national + `19` multi-city, `1996–2026`), with all excluded items preserved non-destructively in `docs/news_database_archive.html`.
+2. **Policy Commons & Agency Measure Corpus**: **1,290 screened policy documents** $\rightarrow$ **317 routing-app candidates** $\rightarrow$ **260 active dual-audited Policy measure instances** across `201` primary documents (`docs/policy_measure_review.html`). Cross-checked via an independent blind dual-extraction audit (`Codex × Antigravity`, achieving **95.2% category `A–F`** and **92.0% subclass `A1–F7`** convergence on matched documents), with 100% standardized coordinate resolution across `98` mapped U.S. jurisdictions + `18` national + `2` multi-city (`research/policy-verification-2026-12-08/DUAL_EXTRACTION_AUDIT_REPORT.md`).
+3. **U.S. Law Database**: **3,832 codified legal records** across **52 jurisdictions** (Federal statutes & eCFR rules, all 50 states, and D.C.) organized into **Tier 1: Direct Mandates (`5`)**, **Tier 2: Indirect Traffic Controls (`3,265`)**, and **Tier 3: Connected Legal Frameworks (`562`)** (`docs/law_database.html`).
+4. **Geo-Fenced Empirical $\leftrightarrow$ Law Crosswalks**: **558 total records** (`298` News incidents + `260` Policy measure instances) mapped strictly within state/federal jurisdictional boundaries to `248` distinct codified Law DB provisions or classified across 6 statutory void & preemption themes (`docs/crosswalk.html`, `docs/policy_crosswalk.html`).
 
 ```mermaid
 flowchart TD
-    A["Raw Harvest<br/>1,605 Documents<br/>(LexisNexis & Web Crawl)"] --> B{"Multi-Stage Filter Engine<br/>filter_rules.py"}
-    B -->|Negative Filters: Blotters, Metaphors, Foreign, Routine DOT| C["Archived Corpus<br/>1,416 Documents<br/>(Scores: 0%–20%)<br/>news_database_archive.html"]
-    B -->|Affirmative Tracks + Policy Overrides| D["Active Filtered Corpus<br/>189 Documents<br/>(Cutoff: ≥ 85%, Mean: 93.0%)<br/>news_database.html & index.html"]
-    D --> E["Interactive Infographics<br/>(Map, Timeline, Calming Measures)"]
-    D --> F["Research Data Deliverables<br/>(SQLite, JSON, CSV Exports)"]
-    D --> G["Law ↔ News Crosswalk<br/>(131 Statutes & Ordinances)"]
+    subgraph News["1. News Corpus (Nexis Uni + Web Archive)"]
+        N1["Raw Harvest: 1,605 Docs"] --> N2["Filtered Active: 298 U.S. Articles<br/>(86 Mapped Places + 79 National + 19 Multi-City)"]
+        N1 --> N3["Non-Destructive Archive: 1,307 Excluded"]
+    end
+    subgraph Policy["2. Policy Commons Corpus (Blind Dual Audit)"]
+        P1["Screened: 1,290 Policy Docs"] --> P2["Routing-App Candidates: 317 Docs"]
+        P2 --> P3["Codex x Antigravity Blind Audit<br/>(95.2% Category / 92.0% Subclass Agreement)"]
+        P3 --> P4["Active Measures: 260 Geocoded Instances<br/>(98 Mapped Places + 18 National + 2 Multi-City)"]
+    end
+    subgraph Law["3. U.S. Law Database (52 Jurisdictions)"]
+        L1["3,832 Codified Provisions<br/>Tier 1: 5 | Tier 2: 3,265 | Tier 3: 562"]
+    end
+    N2 --> CW["Geo-Fenced Empirical <-> Law Crosswalk (558)<br/>84 Directly Tied | 238 Associated | 236 Legal Gaps"]
+    P4 --> CW
+    L1 --> CW
+    N2 --> MAP["Unified Overview Map, Timeline & Codebook (A1-F7)"]
+    P4 --> MAP
 ```
+
+*(Note: The chronological phases below preserve the historical development log from the initial 189-article News filter milestone through subsequent expansions.)*
 
 ---
 

@@ -1,6 +1,35 @@
-# AI News Scraper: URL importer and archive
+# Routing App Governance & Legal Framework: Three-Corpus Research Platform
 
-## Readable text for reviewing existing archives
+**Live Research Dashboard**: https://isabelleqian.github.io/eleng-290-web-crawler/
+
+## Current Triangulated Corpus Overview (December 2026)
+
+This repository hosts the empirical data pipelines, dual-extraction verification artifacts, codified legal collection, geo-fenced legal crosswalks, and interactive research dashboard investigating how communities, public agencies, and legislatures govern third-party vehicular routing applications (e.g., Waze, Google Maps, Apple Maps):
+
+1. **U.S. News & Web Archive Corpus (`1,605` screened $\rightarrow$ `298` active U.S. stories)**
+   - Pages: `docs/news_database.html` (active) · `docs/news_database_archive.html` (full 1,605 archive)
+   - Coverage: `86` mapped U.S. cities/counties/states + `79` nationwide + `19` multi-city (`1996–2026`), coded across governing actor levels and the 6-category / 35-subclass intervention codebook (`A1–F7`).
+2. **Policy Commons & Agency Measure Corpus (`1,290` screened $\rightarrow$ `317` candidates $\rightarrow$ `260` active measure instances)**
+   - Pages: `docs/policy_measure_review.html` (260 measure instances) · `docs/policy_database.html` (source documents) · `docs/policy_database_archive.html` (full 1,290 screening archive)
+   - Verification: Independent blind dual-extraction audit (`Codex × Antigravity`, `research/policy-verification-2026-12-08/DUAL_EXTRACTION_AUDIT_REPORT.md`) across all `317` candidate documents (**95.2% parent-category** and **92.0% subclass** agreement on matched documents), `22` off-scope false positives flagged, and 100% standardized geocoding (`98` mapped U.S. jurisdictions + `18` national + `2` multi-city; `0` missing coordinates).
+3. **Nationwide U.S. Law Database (`3,832` codified provisions across `52` jurisdictions)**
+   - Page: `docs/law_database.html` (`docs/data/current_law_database.json`)
+   - Structure: Federal statutes, federal regulations, all 50 states, and D.C. classified into **Tier 1** Direct App Mandates (`5`), **Tier 2** Indirect Traffic Controls (`3,265`), and **Tier 3** Connected Legal Frameworks (`562`).
+4. **Geo-Fenced Empirical $\leftrightarrow$ Law Crosswalks (`298` News + `260` Policy = `558` records)**
+   - Pages: `docs/crosswalk.html` (`All / News / Policy` switcher) · `docs/policy_crosswalk.html` (`docs/data/policy_to_law_crosswalk.csv`, `docs/data/news_to_law_crosswalk.csv`)
+   - Key Finding: Both independent corpora exhibit >40% unaddressed legal gaps (`News`: `38` Directly Tied, `130` Associated, `130` Gaps [`43.6%`]; `Policy`: `46` Directly Tied, `108` Associated, `106` Gaps [`40.8%`], linked strictly within state/federal jurisdiction boundaries to `248` distinct codified provisions), with >82% of gaps concentrated in voluntary municipal–platform data pacts and unenforceable routing requests (`Theme 2`).
+
+### Rebuilding the Policy & Crosswalk Site Bundles
+
+```bash
+python -m scripts.build_policy_site_bundle
+python -m scripts.build_policy_law_crosswalk
+python -m unittest tests.test_policy_preview tests.test_site_navigation tests.test_measures tests.test_policy_geocoding_and_audit -v
+```
+
+---
+
+## News Scraper CLI: Readable text for reviewing existing archives
 
 Run `python -m news_importer.readable_archive data/archive` to create
 `readable_article.txt` beside each usable non-Nexis crawl attempt. This reads only
