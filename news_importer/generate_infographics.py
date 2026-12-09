@@ -1658,7 +1658,7 @@ def generate_html_infographics(data_payload: dict) -> str:
             <span>Policy Database (1,290)</span> &nearr;
           </a>
           <a href="law_database.html" target="_blank" class="px-3 py-1 rounded-lg border border-emerald-600 bg-emerald-950/60 text-xs text-emerald-300 hover:text-white transition inline-flex items-center gap-1">
-            <span>U.S. Law Database (131)</span> &nearr;
+            <span>U.S. Law Database (3,832)</span> &nearr;
           </a>
         </div>
       </div>

@@ -11,7 +11,7 @@ LINKS = [
     ("news_database.html", "News Database"),
     ("policy_database.html", "Policy Database"),
     ("law_database.html", "U.S. Law Database"),
-    ("crosswalk.html", "News ↔ Law Crosswalk"),
+    ("crosswalk.html", "Measure ↔ Law Crosswalk"),
 ]
 ARCHIVE = "news_database_archive.html"
 

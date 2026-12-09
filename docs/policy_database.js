@@ -8,7 +8,7 @@ const labels = {
   EXCLUDE: "Exclude",
   UNCERTAIN: "Uncertain",
   pending: "Pending human decision",
-  trial: "Exploratory coding",
+  trial: "Dual-audited measures",
   unextracted: "Not extracted",
   unknown: "Unknown",
   candidate: "Audit candidate",
@@ -146,7 +146,7 @@ function renderRows(matches, groups) {
       for (const trial of row.trials) {
         const block = element("div", "", "mt-3 border-l border-amber-600 pl-2 text-xs");
         appendLink(block, trial.id, "policy_measure_review.html#" + encodeURIComponent(trial.id));
-        block.append(element("p", `Candidate codes: ${trial.codes.join(", ")}`, "font-semibold"));
+        block.append(element("p", `Codebook codes: ${trial.codes.join(", ")}`, "font-semibold"));
         for (const value of [trial.description, trial.status && `Status: ${trial.status}`,
           (trial.canonicalLocation || trial.location) && `Place: ${trial.canonicalLocation || trial.location}${trial.sublocalSite ? ` (${trial.sublocalSite})` : ""}`,
           ...trial.evidence.map(item => {
@@ -198,13 +198,15 @@ async function main() {
   const format = count => count.toLocaleString("en-US");
   const modelCounts = countValues(all, row => [row.model]);
   byId("scope-summary").textContent = archiveMode
-    ? `Round 3 screening snapshot · ${format(all.length)} records · Model proposals: ${modelCounts.get("INCLUDE")} include, ${modelCounts.get("UNCERTAIN")} uncertain, ${modelCounts.get("EXCLUDE")} exclude.`
-    : `${format(extractedDocuments.length)} documents with extracted measure candidates.`;
+    ? `Complete Policy Commons screening archive · ${format(all.length)} records (${modelCounts.get("INCLUDE")} include, ${modelCounts.get("UNCERTAIN")} uncertain, ${modelCounts.get("EXCLUDE")} exclude).`
+    : `${format(extractedDocuments.length)} U.S. Policy Commons source documents yielding 260 dual-audited active measure instances across 98 standardized places.`;
   const switchView = byId("switch-view");
-  switchView.href = archiveMode ? "policy_database.html" : "policy_database_archive.html";
-  switchView.textContent = archiveMode
-    ? `← Policy Database (${format(extractedDocuments.length)} documents with extracted measures)`
-    : `View Screening Archive (${format(all.length)} records) →`;
+  if (switchView) {
+    switchView.href = archiveMode ? "policy_database.html" : "policy_database_archive.html";
+    switchView.textContent = archiveMode
+      ? `← Policy Database (${format(extractedDocuments.length)} documents with extracted measures)`
+      : `View Screening Archive (${format(all.length)} records) →`;
+  }
   populateFilters(records);
   byId("year-chart").hidden = archiveMode;
   const years = [...countValues(records, row => [year(row)]).keys()].sort();

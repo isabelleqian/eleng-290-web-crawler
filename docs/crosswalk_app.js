@@ -555,7 +555,7 @@
     const lblAll = document.getElementById("cw-lbl-all");
     const lblNews = document.getElementById("cw-lbl-news");
     const lblPol = document.getElementById("cw-lbl-policy");
-    if (lblAll) lblAll.textContent = `All (${ALL_ROWS.length})`;
+    if (lblAll) lblAll.textContent = `All Measures & News (${ALL_ROWS.length})`;
     if (lblNews) lblNews.textContent = `News ↔ Law (${NEWS_ROWS.length})`;
     if (lblPol) lblPol.textContent = `Policy ↔ Law (${POLICY_ROWS.length})`;
 
@@ -587,9 +587,9 @@
       if (kpiTotalTitle) kpiTotalTitle.textContent = "Verified News Incidents";
       if (csvBar) csvBar.innerHTML = `<a class="text-blue-300 underline font-medium" href="data/news_to_law_crosswalk.csv">Download News ↔ Law CSV (298)</a> · <a class="text-blue-300 underline" href="news_database.html">News Database</a>`;
     } else {
-      if (pageTitleEl) pageTitleEl.textContent = "Unified News & Policy ↔ Law Crosswalk";
+      if (pageTitleEl) pageTitleEl.textContent = "Measure ↔ Law Crosswalk";
       if (pageDescEl) {
-        pageDescEl.innerHTML = `Combined legal crosswalk across <strong>${POLICY_ROWS.length} dual-audited Policy measure instances (◆)</strong> and <strong>${NEWS_ROWS.length} verified News incidents (●)</strong> (${total} total records): <strong>${tied} Directly Tied</strong>, <strong>${assoc} Potentially Associated</strong>, and <strong>${gaps} Unaddressed Legal Gaps</strong> under the Three-Tier legal architecture.`;
+        pageDescEl.innerHTML = `Geo-fenced legal crosswalk across <strong>${POLICY_ROWS.length} dual-audited Policy measure instances (◆)</strong> and <strong>${NEWS_ROWS.length} verified News records (●)</strong> (${total} total records): <strong>${tied} Directly Tied</strong>, <strong>${assoc} Potentially Associated</strong>, and <strong>${gaps} Unaddressed Legal Gaps</strong> under the Three-Tier legal architecture.`;
       }
       if (kpiTotalTitle) kpiTotalTitle.textContent = "Combined Records";
       if (csvBar) csvBar.innerHTML = `<a class="text-blue-300 underline font-medium" href="data/policy_to_law_crosswalk.csv">Policy ↔ Law CSV (260)</a> · <a class="text-blue-300 underline font-medium" href="data/news_to_law_crosswalk.csv">News ↔ Law CSV (298)</a>`;

@@ -17,19 +17,23 @@
       <p id="review-summary" class="editorial-subtitle">Dual-Audited Policy Measures (Codex × Antigravity)</p>
       <p class="text-sm text-slate-400 mt-2 max-w-3xl">Standardized intervention instances extracted from U.S. Policy Commons documents, cross-checked via independent blind dual extraction (Codex vs. Antigravity) and geocoded using the shared News Database place taxonomy.</p>
     </div>
-    <div class="flex flex-wrap items-center gap-3">
-      <a href="policy_database.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-900 text-xs text-slate-300 hover:text-white hover:border-slate-500">&larr; Policy Document Database</a>
-      <a href="policy_crosswalk.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-amber-700 bg-amber-950/60 text-xs text-amber-200 hover:bg-amber-900/70 transition font-semibold">Policy ↔ Law Crosswalk (260) &rarr;</a>
-      <button type="button" id="export-overrides-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-200 hover:bg-blue-900/70 transition">Export Human Overrides JSON</button>
+    <div>
       <nav aria-label="Site navigation" class="site-navigation">
         <a href="index.html" class="site-navigation-link">Overview Map</a>
         <a href="news_database.html" class="site-navigation-link">News Database</a>
         <a href="policy_database.html" class="site-navigation-link" aria-current="page">Policy Database</a>
         <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
-        <a href="crosswalk.html" class="site-navigation-link">News ↔ Law Crosswalk</a>
+        <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
       </nav>
     </div>
   </header>
+
+  <nav class="research-tabs max-w-7xl mx-auto" aria-label="Policy database views">
+    <a href="policy_database.html">1. Policy Source Documents (220)</a>
+    <a href="policy_measure_review.html" aria-current="page">2. Policy Measure Instances (260)</a>
+    <a href="policy_database_archive.html">3. Screening Archive (1,290)</a>
+    <a href="policy_crosswalk.html">4. Policy ↔ Law Crosswalk (260)</a>
+  </nav>
 
   <div class="max-w-7xl mx-auto mb-4 bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-3">
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -39,7 +43,7 @@
       </div>
       <div class="flex flex-wrap items-center gap-2">
         <button type="button" id="reset-filters" class="px-2.5 py-1 rounded-lg text-xs font-medium text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition">Reset All Filters</button>
-        <a href="policy_database_archive.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-900 text-xs text-slate-300 hover:text-white hover:border-slate-500">Screening Archive (1,290 docs) &rarr;</a>
+        <button type="button" id="export-overrides-btn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border border-blue-700 bg-blue-950/60 text-xs text-blue-200 hover:bg-blue-900/70 transition">Export Human Overrides JSON</button>
       </div>
     </div>
 

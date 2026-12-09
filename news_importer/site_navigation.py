@@ -9,7 +9,7 @@ NAV_LINKS = (
     ("news_database.html", "News Database"),
     ("policy_database.html", "Policy Database"),
     ("law_database.html", "U.S. Law Database"),
-    ("crosswalk.html", "News ↔ Law Crosswalk"),
+    ("crosswalk.html", "Measure ↔ Law Crosswalk"),
 )
 ARCHIVE_PAGE = "news_database_archive.html"
 
