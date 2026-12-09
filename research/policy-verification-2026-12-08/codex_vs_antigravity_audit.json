@@ -1,0 +1,1506 @@
+{
+  "totals": {
+    "candidate_documents": 317,
+    "codex_primary_measure_docs": 174,
+    "codex_companion_measure_docs": 41,
+    "codex_reviewed_no_measure_docs": 34,
+    "codex_not_extracted_docs": 68,
+    "codex_total_instances": 205,
+    "codex_total_source_trials": 206,
+    "ag_docs_with_measures": 276,
+    "ag_total_measures": 364
+  },
+  "inclusion_agreement_on_250_codex_reviewed": {
+    "n_docs": 249,
+    "both_yes": 188,
+    "both_no": 8,
+    "codex_yes_ag_no": 27,
+    "codex_no_ag_yes": 26,
+    "raw_agreement_pct": 78.71,
+    "cohens_kappa": 0.1084
+  },
+  "codebook_agreement_on_matched_docs": {
+    "n_docs": 187,
+    "parent_category_overlap": 178,
+    "parent_category_overlap_pct": 95.19,
+    "subcategory_overlap": 172,
+    "subcategory_overlap_pct": 91.98,
+    "exact_subcategory_set_match": 42,
+    "exact_subcategory_set_match_pct": 22.46
+  },
+  "codex_yes_ag_no_details": [
+    {
+      "document_id": "18485525",
+      "cohort": "codex_primary_measure",
+      "title": "RWJBARNABAS Health Find Your Way Mobile Application Privacy Notice",
+      "publisher": "RWJBH: RWJBarnabas Health",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_37",
+          "codes": [
+            "F6"
+          ],
+          "status": "workflow specified in operational privacy notice",
+          "desc": "RWJBarnabas Health's Find Your Way app offers to pass origin and destination street addresses to the user's Google Maps, Apple Maps or Waze app for driving directions after consent."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The hospital mobile app privacy notice merely discloses standard user-consented deep-linking of origin and destination street addresses from a patient wayfinding app to Google Maps, Apple Maps, or Waze on the user's device, without any traffic-management intervention, routing-criteria change, or public-private traffic data feed."
+    },
+    {
+      "document_id": "11696599",
+      "cohort": "codex_primary_measure",
+      "title": "Evaluation of Vermont's OpenTripPlanner (Go! Vermont) for Mobility on Demand",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_45",
+          "codes": [
+            "E3"
+          ],
+          "status": "deployed and evaluated",
+          "desc": "VTrans deployed the Go! Vermont OpenTripPlanner with flexible transit options surfaced in origin-to-destination itineraries."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Evaluates VTrans's public transit trip planner (Go! Vermont / OpenTripPlanner) for flexible transit and mentions Google Maps solely as an evaluation benchmark comparator rather than documenting an intervention addressing third-party routing apps."
+    },
+    {
+      "document_id": "52961574",
+      "cohort": "codex_primary_measure",
+      "title": "MyRide Broward Real Time Bus Information User Guide",
+      "publisher": "Broward County, Florida",
+      "codex_measures": [
+        {
+          "id": "PC_TRIAL_50_03",
+          "codes": [
+            "F6"
+          ],
+          "status": "Operational workflow",
+          "desc": "Provide a Plan a Trip link opening Google for origin-to-destination trip planning."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Viewer p. 5 shows Broward County Transit's MyRide user guide merely directs riders to a 'Plan a Trip' link that opens Google in a browser for origin-destination entry, without documenting any agency-platform data feed, formal Google partnership, or routing-impact intervention."
+    },
+    {
+      "document_id": "11687734",
+      "cohort": "codex_primary_measure",
+      "title": "Concept of Operations: Route-Builder Based Toll Road/Managed Lanes Information System",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_99",
+          "codes": [
+            "E3"
+          ],
+          "status": "proposed",
+          "desc": "TxDOT research proposed a public toll route builder spanning multiple toll agencies."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "TxDOT project deliverable proposes a public multi-agency toll-rate route-builder information website and mentions Google Maps and Bing Maps solely as user-interface analogies without addressing third-party navigation platforms, data exchanges with them, or routing-app externalities."
+    },
+    {
+      "document_id": "11706480",
+      "cohort": "codex_primary_measure",
+      "title": "Smartphone App for Paratransit Pick-up Alerts: Assisting Passengers with Disabilities",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_40",
+          "codes": [
+            "E3"
+          ],
+          "status": "field-tested prototype",
+          "desc": "Rutgers field-tested a paratransit driver interface with Google Maps route guidance as part of a passenger pickup notification prototype."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "This Rutgers CAIT research prototype field-tested in Essex County, NJ merely consumes standard commercial Google Maps and Google Traffic APIs for internal paratransit driver turn-by-turn directions and passenger pickup-alert ETA estimates, without regulating routing platforms, addressing routing-app externalities, or supplying public agency feeds to third-party navigation apps."
+    },
+    {
+      "document_id": "25347889",
+      "cohort": "codex_primary_measure",
+      "title": "Opposition to Zoning Waiver for The River School Expansion in AU Park",
+      "publisher": "City of Washington, District of Columbia",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_100",
+          "codes": [
+            "F4"
+          ],
+          "status": "public objection",
+          "desc": "A resident opposed the River School expansion zoning waiver, citing predicted GPS and Waze diversion onto residential streets."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Individual resident zoning objection opposing a private school's expansion waiver and citing predicted GPS/Waze diversion onto narrow residential streets as a rationale, without any proposed or adopted agency or platform routing intervention."
+    },
+    {
+      "document_id": "31593420",
+      "cohort": "codex_companion_measure",
+      "title": "Boston City Council FY22 Budget Questions for Public Works and Transportation Departments",
+      "publisher": "City of Boston, Massachusetts",
+      "codex_measures": [],
+      "codex_companion_ids": [
+        "PC_CAND_20261201_101"
+      ],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Lists City Council budget hearing questions asking broadly whether some intervention could stop large trucks from taking Commonwealth Avenue (likely due to Waze) and noting a planned East Fens walk where Waze cut-through traffic 'could use traffic calming' without proposing any specific treatment."
+    },
+    {
+      "document_id": "10796079",
+      "cohort": "codex_primary_measure",
+      "title": "Public Comments on Pasadena Local Mobility Analysis Update",
+      "publisher": "City of Pasadena, California",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_44",
+          "codes": [
+            "F4"
+          ],
+          "status": "staff proposal with public support; adoption unverified",
+          "desc": "Pasadena Heritage supported the Local Mobility Analysis update, citing app-directed cut-through. The city staff proposal would add neighborhood intrusion and cut-through analysis to development review."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The public-comment packet contains an October 28, 2021 Pasadena Heritage letter attributing residential cut-through traffic partly to Waze and Google Maps and generally endorsing staff recommendations for the Local Mobility Analysis Update, without specifying any concrete app-linked intervention or remedy."
+    },
+    {
+      "document_id": "10861481",
+      "cohort": "codex_companion_measure",
+      "title": "Flores, Alejandra",
+      "publisher": "City of Pasadena, California",
+      "codex_measures": [],
+      "codex_companion_ids": [
+        "PC_CAND_20261201_44"
+      ],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Public-comment packet sent to Pasadena staff regarding the Local Mobility Analysis (LMA) update (sharing an October 28, 2021 Pasadena Heritage letter with PC10796079) that cites residential cut-through traffic from new development and Waze/Google Maps while expressing general support for LMA adoption, without documenting a concrete routing-app intervention mechanism."
+    },
+    {
+      "document_id": "20761370",
+      "cohort": "codex_primary_measure",
+      "title": "Los Gatos Transportation & Parking Commission Meeting Minutes, March 17, 2016",
+      "publisher": "Town of Los Gatos, California",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_43",
+          "codes": [
+            "F1"
+          ],
+          "status": "data access reported",
+          "desc": "Los Gatos staff reported that VIMOC provided Waze access to data from the Montebello parking pilot after earlier municipal discussions with Waze about parking technology."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Records only a one-line status remark that the Public Works Director was 'still in discussion with WAZE' under parking efficiency technologies without specifying a concrete intervention or data-sharing arrangement, while the separate Highway 17 summer cut-through item does not link its proposed street measures to Waze."
+    },
+    {
+      "document_id": "10651523",
+      "cohort": "codex_primary_measure",
+      "title": "Woodridge Turn Restriction Feedback Summary",
+      "publisher": "City of Bellevue, Washington",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_66",
+          "codes": [
+            "E1"
+          ],
+          "status": "public suggestion or question",
+          "desc": "A Woodridge resident asked whether Waze could stop directing drivers through the neighborhood for freeway access in connection with the local turn-restriction project."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Public feedback log on Bellevue's Woodridge turn restrictions contains only a truncated resident email inquiry in Row 20 ('can we ask Waze to remove freeway') without response text, city outreach commitment, or documented app-related rationale for the turn restrictions in this file."
+    },
+    {
+      "document_id": "10442489",
+      "cohort": "codex_primary_measure",
+      "title": "2019 Public Involvement Summary Report",
+      "publisher": "City of Portland, Oregon",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_96",
+          "codes": [
+            "B5"
+          ],
+          "status": "public proposal",
+          "desc": "A respondent proposed locating paired bus and bicycle lanes a block or two away from primary car streets instead of sharing those streets, citing possible residential diversion through Waze and similar apps."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Contains only an unendorsed open-ended public survey comment predicting Waze cut-through diversion from arterial bus lanes and suggesting paired bus and bike lanes one to two blocks off primary car streets, with no City of Portland proposal, review commitment, or policy adoption."
+    },
+    {
+      "document_id": "10149951",
+      "cohort": "codex_primary_measure",
+      "title": "Rose Lane Project: Winter 2020/2021 Public Involvement Summary - Appendix B",
+      "publisher": "City of Portland, Oregon",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_114",
+          "codes": [
+            "F5"
+          ],
+          "status": "public proposal",
+          "desc": "A Portland consultation respondent proposed that TriMet consider express MAX and bus routes skipping some stops as an alternative to the Sandy Boulevard proposal, citing anticipated app-assisted diversion onto side streets."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Open-ended public survey comments in Appendix B only forecast potential Waze-assisted side-street traffic spillover from proposed Sandy Boulevard bus-priority lanes (with one commenter suggesting express skip-stop transit service as an alternative to lane reallocation) without any agency proposal or concrete routing-app intervention."
+    },
+    {
+      "document_id": "56159037",
+      "cohort": "codex_primary_measure",
+      "title": "Comments on National Standards for Traffic Control Devices: Manual on Uniform Traffic Control Devices for Streets and Highways; Revision",
+      "publisher": "Georgetown Climate Center",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_05",
+          "codes": [
+            "F6"
+          ],
+          "status": "proposed in rulemaking comment",
+          "desc": "Georgetown Climate Center asked FHWA to permit highway signs identifying EV charging facilities, citing distraction from using routing apps while driving."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The Georgetown Climate Center rulemaking comment asks FHWA to authorize physical highway Specific Service signs for EV charging stations to avoid distracted phone use and rural cellular dead zones, without proposing any modification to routing apps, routing data flows, or app-induced traffic externalities."
+    },
+    {
+      "document_id": "37251881",
+      "cohort": "codex_primary_measure",
+      "title": "Inaugural Technologist in Communities Scanning Tour: Automated and Electrified On-Demand Mobility",
+      "publisher": "NLR: National Laboratory of the Rockies",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_77",
+          "codes": [
+            "E3"
+          ],
+          "status": "operational demonstration reported",
+          "desc": "DART integrated its GoLink microtransit service into GoPass so travelers can connect fixed-route and on-demand legs in a multimodal trip."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The scanning tour report mentions Google Maps and Apple Maps solely as a baseline comparison ('Unlike popular routing apps such as Google Maps or Apple Maps...') when describing Dallas Area Rapid Transit's first-party GoPass transit and GoLink microtransit booking app, with no third-party routing-app intervention or data exchange."
+    },
+    {
+      "document_id": "59361408",
+      "cohort": "codex_primary_measure",
+      "title": "Accessible Transportation Technologies Research Initiative (ATTRI): Innovation Scan",
+      "publisher": "NARIC: National Rehabilitation Information Center",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_85",
+          "codes": [
+            "E3"
+          ],
+          "status": "deployed as reported",
+          "desc": "A deployed University of Pittsburgh area trip planner combined shuttle and pedestrian routes and offered accessibility-based route filtering."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Technology scan describing general accessibility features of mainstream apps (Google Maps, Apple Maps), generic background remarks that Waze shares data with unnamed municipalities, and an academic University of Pittsburgh accessible pedestrian/shuttle trip-planner website (Karimi & Zimmerman, 2013), without any concrete policy or platform intervention addressing third-party routing apps."
+    },
+    {
+      "document_id": "11722769",
+      "cohort": "codex_primary_measure",
+      "title": "Smartphone Applications to Influence Travel Choices: Practices and Policies",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_78",
+          "codes": [
+            "F1"
+          ],
+          "status": "schedule release reported",
+          "desc": "Chattanooga's transit authority partnered with Code for America to make digital transit schedules available for third-party development."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Inspection of the FHWA primer confirms the Waze data-exchange case concerns Rio de Janeiro, Brazil (outside U.S. scope), the Chattanooga CARTA/Code for America example (PDF p. 71) only documents publishing digital public transit schedules on GitHub without a documented routing-app intervention, and Chapter 6 data-exchange principles are generic best-practice guidance rather than a concrete agency measure."
+    },
+    {
+      "document_id": "62534108",
+      "cohort": "codex_primary_measure",
+      "title": "Understanding Wayfinding Needs and Preferences for Kansas City",
+      "publisher": "City of Kansas City, Missouri",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_97",
+          "codes": [
+            "F6"
+          ],
+          "status": "proposed physical wayfinding",
+          "desc": "FindKC proposed orientation maps and directional signage in priority districts as a complement and fallback to app navigation."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The FindKC survey analysis proposes physical pedestrian and streetcar wayfinding signage (posted orientation maps and directional fingerposts) as a non-digital complement/backup to smartphone apps and suggests matching sign district labels to common app names, without proposing any intervention targeting routing platforms, data flows, or app-induced traffic externalities."
+    },
+    {
+      "document_id": "53312441",
+      "cohort": "codex_primary_measure",
+      "title": "City of Everett Transportation Advisory Committee Meeting Minutes - November 21, 2024",
+      "publisher": "City of Everett, Washington",
+      "codex_measures": [
+        {
+          "id": "PC_TRIAL_50_45",
+          "codes": [
+            "B1"
+          ],
+          "status": "Implemented closure; app detour reported",
+          "desc": "Close Edgewater Bridge, with the committee subsequently reporting that navigation apps directed drivers to the detour."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Minutes passively observe that navigation apps were now directing drivers to the Edgewater Bridge detour instead of through the October 30 bridge closure, without documenting any agency submission, platform coordination, or app-targeted intervention."
+    },
+    {
+      "document_id": "11714032",
+      "cohort": "codex_primary_measure",
+      "title": "VRU-MAP: A Mobility Assistance Platform for Vulnerable Road Users",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_TRIAL_50_04",
+          "codes": [
+            "E3"
+          ],
+          "status": "Tested prototype",
+          "desc": "Test an accessible pedestrian routing prototype with turn-by-turn instructions and route restrictions on foot."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Documents a USDOT-funded Virginia Tech Transportation Institute academic R&D project building and foot-testing a standalone prototype pedestrian accessibility app (VRU-MAP) using OpenStreetMap, citing commercial navigation apps only as background motivation and involving no public deployment or intervention addressing third-party routing platforms or their traffic externalities."
+    },
+    {
+      "document_id": "27714137",
+      "cohort": "codex_companion_measure",
+      "title": "South Dakota Tribal Transportation Safety Summit Report 2024",
+      "publisher": "State of South Dakota",
+      "codex_measures": [],
+      "codex_companion_ids": [
+        "PC_CAND_20261201_93"
+      ],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Dossier excerpt from the summit report only flags winter closure bypass via GPS navigation apps as a problem ('The Problem: GPS Navigation Apps'), while the SD511 county/tribal closure-entry initiative appears in a companion SDDOT annual report without verified navigation-app linkage in this summit artifact."
+    },
+    {
+      "document_id": "11698337",
+      "cohort": "codex_primary_measure",
+      "title": "ATTRI Impact Assessment: Technologies for Accessible Transportation",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_14",
+          "codes": [
+            "E3"
+          ],
+          "status": "field implementation",
+          "desc": "Merakey staff configured standardized routes and trained participants to use WayFinder in an accessibility field implementation."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The USDOT ATTRI white paper mentions BlindSquare pairing with Google Maps only in a background industry scan and describes an assistive disability wayfinding prototype (SMART Wayfinding Specification / Merakey fixed-route transit audio routes) that does not address third-party roadway routing apps or routing-app traffic externalities under codes A1-F7."
+    },
+    {
+      "document_id": "53719659",
+      "cohort": "codex_primary_measure",
+      "title": "Transportation Demand Management (TDM) Strategies Guide for Fort Lauderdale",
+      "publisher": "City of Fort Lauderdale, Florida",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_16",
+          "codes": [
+            "E3"
+          ],
+          "status": "operational as reported",
+          "desc": "The Arlington County case study describes CarFreeAtoZ as a multimodal trip planner for the Washington region."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The mention of 'navigation apps' on viewer p. 34 is merely a generic TDM strategy glossary definition without a Fort Lauderdale proposal or deployment, while the Arlington County CarFreeAtoZ case study on viewer p. 23 describes a public-agency multimodal TDM trip-planner web tool with no verified third-party routing-app intervention, routing-externality mitigation, or public-private navigation data feed."
+    },
+    {
+      "document_id": "11683978",
+      "cohort": "codex_primary_measure",
+      "title": "Smart Wayfinding and Navigation System Final Report",
+      "publisher": "DOT: United States Department of Transportation",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_15",
+          "codes": [
+            "E3"
+          ],
+          "status": "prototype demonstration; scope pending",
+          "desc": "The SWaN prototype demonstrated alternative routes between Union Station and the Metro platform, including a route avoiding stairs."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Documents a USDOT-sponsored ATTRI R&D prototype (TRX Systems NEON SWaN) for indoor 3D pedestrian positioning and assistive station wayfinding benchmarked inside Washington Union Station, rather than a policy or operational intervention addressing road-network routing apps or routing-induced traffic externalities."
+    },
+    {
+      "document_id": "62349861",
+      "cohort": "codex_companion_measure",
+      "title": "A New Way to Go: The Transportation Apps and Vehicle-Sharing Tools that Are Giving More Americans the Freedom to Drive …",
+      "publisher": "TPIN: The Public Interest Network",
+      "codex_measures": [],
+      "codex_companion_ids": [
+        "PC_CAND_20261201_02"
+      ],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "General 2013 policy report surveying carsharing, bikesharing, ridesharing, and public transit trip-planning apps broadly (noting that transit agencies supply transit data for trip-planning apps) without documenting a specific concrete intervention addressing road routing/navigation apps; shares pagination with national edition PC 61495438."
+    },
+    {
+      "document_id": "4730003",
+      "cohort": "codex_primary_measure",
+      "title": "Hampshire Street Safety Improvement Project: Design Options Feedback Survey Results",
+      "publisher": "City of Cambridge, Massachusetts",
+      "codex_measures": [
+        {
+          "id": "PC_CAND_20261201_10",
+          "codes": [
+            "E4"
+          ],
+          "status": "suggested in public consultation",
+          "desc": "A public commenter proposed updating navigation information to reflect proposed Broadway turn changes."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "Only an unattributed open-ended survey respondent comment suggests updating navigation apps alongside a proposed Broadway left-turn prohibition for a bicycle safety redesign, with no City commitment, app-cut-through project rationale, or evidence of adoption."
+    },
+    {
+      "document_id": "3476004",
+      "cohort": "codex_primary_measure",
+      "title": "Evanston City Council Meeting Agenda - November 28, 2022",
+      "publisher": "City of Evanston, Illinois",
+      "codex_measures": [
+        {
+          "id": "PC_TRIAL_50_50",
+          "codes": [
+            "E4"
+          ],
+          "status": "Bidder proposal",
+          "desc": "Propose assessing placement of Evanston municipal garages on Waze."
+        }
+      ],
+      "codex_companion_ids": [],
+      "ag_disposition": "no_concrete_measure",
+      "ag_rationale": "The RFP 22-57 proposal by parking vendor SP+ Municipal Services proposes commercial digital marketing and assessing promotional pin, listing, and offer placement for three city-owned parking garages on Waze (alongside Google AdWords, Apple Maps listings, and Facebook) solely to generate incremental parking revenue rather than to manage routing-app traffic externalities or exchange mobility data."
+    }
+  ],
+  "codex_no_ag_yes_details": [
+    {
+      "document_id": "64264796",
+      "title": "West End Neighborhood Special Notice: IRONMAN Santa Rosa 70.3",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/64264796/west-end-neighborhood-special-notice/65162483/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B04_20",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "In a special neighborhood notice for the July 28, 2018 IRONMAN Santa Rosa 70.3 triathlon road closures (8:00 a.m. to approximately 1:30 p.m.), the City of Santa Rosa directed West End residents to use Waze alongside city closure resources for race-day traffic navigation assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "10801564",
+      "title": "Alewife Sewer Separation Project: 2017 Community Events",
+      "publisher": "City of Cambridge, Massachusetts",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch20.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Project or event notice, detour instructions and Waze referral",
+          "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/alewifesewerseparation/2017projectwideupdates/170302_cam004springeventspostcard.pdf"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B04_02",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Cambridge, MA",
+          "conf": "medium",
+          "desc": "In an official 2017 Alewife Sewer Separation Project community outreach postcard, the City of Cambridge explicitly directed residents and motorists to use the Waze mobile app or website to navigate around simultaneous street construction impacts."
+        }
+      ]
+    },
+    {
+      "document_id": "61213081",
+      "title": "IRONMAN Santa Rosa 70.3 Event Special Notification",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/61213081/ironman-santa-rosa-703-event-special-notification/62111050/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B01_14",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "City of Santa Rosa special event traffic notification for West 9th Street Apartment Complex residents providing designated entry/exit routing instructions during July 27, 2019 IRONMAN 70.3 street closures and explicitly encouraging residents to use the Waze app for real-time traffic updates."
+        }
+      ]
+    },
+    {
+      "document_id": "64718343",
+      "title": "West 9th Street Neighborhood Special Notification: IRONMAN Santa Rosa 70.3",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch20.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Project or event notice, detour instructions and Waze referral",
+          "source_url": "https://policycommons.net/artifacts/64718343/west-9th-street-neighborhood-special-notification/65615994/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B06_19",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "For the July 28, 2018 IRONMAN Santa Rosa 70.3 race closures affecting the West 9th Street neighborhood (restricting circulation to eastbound exit toward Dutton Avenue and southbound access toward West 3rd Street), the City of Santa Rosa issued a targeted neighborhood notification recommending that residents use Waze for race-day traffic and routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "64270029",
+      "title": "West 9th Street Apartment Complex Neighborhood Special Notice: IRONMAN Santa Rosa 70.3",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/64270029/west-9th-street-apartment-complex-neighborhood-special-notice/65167716/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B05_47",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "City of Santa Rosa issued a July 28, 2018 IRONMAN Santa Rosa 70.3 special traffic notice for West 9th Street Apartment Complex residents providing detour/access instructions and recommending the Waze app for race-day traffic navigation assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "57863843",
+      "title": "IRONMAN Santa Rosa 70.3 Event on Saturday, July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/57863843/ironman-santa-rosa-703-event-on-saturday-july-27-2019/58762035/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B03_17",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "low",
+          "desc": "For the July 27, 2019 IRONMAN Santa Rosa 70.3 event (which included temporary course closures, West End no-through-traffic signage, and parking restrictions), the City of Santa Rosa issued a neighborhood notice advising residents to adjust Saturday travel plans and use the Waze app for real-time traffic routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "62011352",
+      "title": "West End Neighborhood – Special Notification IRONMAN Santa Rosa Event on Saturday May 11, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/62011352/west-end-neighborhood/62909247/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B12_15",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "In an official neighborhood traffic notice for the May 11, 2019 IRONMAN Santa Rosa triathlon street closures (11:30 a.m. to ~6:00 p.m.) and parking restrictions in the West End Neighborhood, the City of Santa Rosa directed residents and motorists to use the Waze navigation app for event-day traffic assistance and detour guidance."
+        }
+      ]
+    },
+    {
+      "document_id": "64147029",
+      "title": "West College North Neighborhood Special Notification: IRONMAN Santa Rosa 70.3",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/64147029/west-college-north-neighborhood-special-notification/65044721/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B03_21",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "low",
+          "desc": "For the July 28, 2018 IRONMAN Santa Rosa 70.3 street closures (8:00 a.m. to approximately 1:30 p.m.), the City of Santa Rosa issued a bilingual special notification to the West College North neighborhood providing access instructions and recommending Waze for real-time race-day routing."
+        }
+      ]
+    },
+    {
+      "document_id": "59358245",
+      "title": "Countryside Drive Neighborhood – Special Notification IRONMAN Santa Rosa Event on Saturday May 11, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "May 11, 2019 Countryside Drive notice, neighborhood access and Waze recommendation",
+          "source_url": "https://policycommons.net/artifacts/59358245/countryside-drive-neighborhood/60256355/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B06_16",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "For the May 11, 2019 IRONMAN Santa Rosa race closure of Fulton Road north of West 3rd Street (with Countryside Drive neighborhood access routed via Hall Road), the City of Santa Rosa issued a targeted neighborhood traffic notification advising residents to use Waze for real-time race-day traffic updates and routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "61961201",
+      "title": "West 9th Street Ruth Place Neighborhood – Special Notification: IRONMAN Santa Rosa 70.3 Event on Saturday July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice pp. 1–2",
+          "source_url": "https://policycommons.net/artifacts/61961201/west-9th-street-ruth-place-neighborhood-special-notification/62859098/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B11_17",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "For the July 27, 2019 IRONMAN Santa Rosa 70.3 event, the City of Santa Rosa issued a bilingual special notification for the West 9th Street / Ruth Place neighborhood detailing westbound West 9th Street restrictions (entry from south Stony Point Road and eastbound exit via West 8th Street toward Simpson or Dutton) and advising residents to use Waze for real-time traffic and routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "59992379",
+      "title": "West 9th Street Neighborhood – Special Notification IRONMAN Santa Rosa 70.3 Event on Saturday July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/59992379/west-9th-street-neighborhood/60890431/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B09_20",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "low",
+          "desc": "In an official special-event traffic notification for the West 9th Street neighborhood detailing July 27, 2019 IRONMAN Santa Rosa 70.3 access restrictions and detour routes (via Dutton Avenue, West 3rd Street, Stony Point Road, and West 8th Street), the City of Santa Rosa encouraged residents to use the Waze app for real-time race-day traffic information and routing."
+        }
+      ]
+    },
+    {
+      "document_id": "54909828",
+      "title": "Special Notification: IRONMAN Santa Rosa 70.3 Event on Saturday, July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/54909828/special-notification/55808150/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B11_15",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "For the July 27, 2019 IRONMAN Santa Rosa 70.3 race closures at Fulton Road and police-managed detours at Hall Road and Countryside Circle, the City of Santa Rosa issued a bilingual neighborhood notice advising Countryside Drive residents on entry/exit procedures and recommending the Waze app for real-time traffic and routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "60795644",
+      "title": "Copperfield Neighborhood – Special Notification IRONMAN Santa Rosa Event on Saturday May 11, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/60795644/copperfield-neighborhood/61693621/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B15_21",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "During temporary Copperfield neighborhood access restrictions for the May 11, 2019 IRONMAN Santa Rosa event (entry limited to Fulton Road from W. 3rd Street via Chatham Road and departures directed east along W. College Avenue), the City of Santa Rosa issued a targeted neighborhood notification advising residents to use the Waze app for real-time race-day traffic updates and detour routing."
+        }
+      ]
+    },
+    {
+      "document_id": "61880030",
+      "title": "IRONMAN Santa Rosa 70.3 Event on Saturday, July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice pp. 1–2",
+          "source_url": "https://policycommons.net/artifacts/61880030/ironman-santa-rosa-703-event-on-saturday-july-27-2019/62777932/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B10_18",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "In an official bilingual traffic notification for the Sequoia Gardens Mobile Home Park area regarding July 27, 2019 IRONMAN 70.3 street closures and police-managed access at Fulton Road and West College Avenue, the City of Santa Rosa directed residents to use the Waze navigation app for real-time race-day traffic updates and routing."
+        }
+      ]
+    },
+    {
+      "document_id": "61879107",
+      "title": "A Street Neighborhood – Special Notification IRONMAN Santa Rosa 70.3 Event on Saturday, July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/61879107/a-street-neighborhood/62777009/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B09_21",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "low",
+          "desc": "In an official special-event traffic notification for the A Street neighborhood detailing July 27, 2019 IRONMAN Santa Rosa 70.3 restrictions on crossing West 9th Street, limited Morgan Street access, and west-side A Street parking prohibitions, the City of Santa Rosa recommended the Waze app to residents for race-day traffic and routing assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "61212866",
+      "title": "A Street Neighborhood – Special Notification IRONMAN Santa Rosa Event on Saturday May 11, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/61212866/a-street-neighborhood/62110835/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B16_23",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "During Saturday, May 11, 2019 IRONMAN Santa Rosa street closures (11:30 a.m. to ~6:00 p.m., including W. 9th Street crossing restrictions and west-side A Street parking prohibitions), the City of Santa Rosa issued a targeted A Street Neighborhood traffic notification directing residents and motorists to download and use the Waze app for real-time detour and traffic assistance."
+        }
+      ]
+    },
+    {
+      "document_id": "60636346",
+      "title": "Special Notification: IRONMAN Santa Rosa 70.3 Event on Saturday July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice pp. 1–2",
+          "source_url": "https://policycommons.net/artifacts/60636346/special-notification/61534323/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B14_21",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "The City of Santa Rosa issued targeted neighborhood special notifications (covering Countryside Circle/Hall Road on p. 1 and Fulton View Way/Placer Drive on p. 2) for the July 27, 2019 IRONMAN Santa Rosa 70.3 event, instructing affected residents on conditional neighborhood access and advising drivers to use the Waze app for real-time traffic updates and detour routing."
+        }
+      ]
+    },
+    {
+      "document_id": "10102074",
+      "title": "Massachusetts Avenue Roadway Milling & Paving Notice",
+      "publisher": "City of Cambridge, Massachusetts",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch20.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Project or event notice, detour instructions and Waze referral",
+          "source_url": "https://www.cambridgema.gov/-/media/files/publicworksdepartment/engineering/cityprojects/chapter90contract16/massaveroadwaymillingpavingoperations82615.pdf"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B11_01",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Cambridge, MA",
+          "conf": "medium",
+          "desc": "Cambridge Department of Public Works issued an operational construction notice for overnight milling and paving on Massachusetts Avenue (with lane restrictions and side-street detours) that explicitly directs drivers and residents to use the Waze app to navigate around the work zone."
+        }
+      ]
+    },
+    {
+      "document_id": "10208456",
+      "title": "IRONMAN 70.3 St. George: Road Closures and Traffic Impacts",
+      "publisher": "City of St. George, Utah",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice pp. 1–2",
+          "source_url": "https://policycommons.net/artifacts/10208456/by-studying-our-road-closure-list-and-alternate/11113501/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B03_03",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "St. George, UT",
+          "conf": "low",
+          "desc": "An operational traffic-impact and road-closure notice for the May 4, 2019 IRONMAN 70.3 St. George triathlon advises local residents and motorists to plan ahead and use the Waze app alongside designated detour routes for point-to-point routing around course closures."
+        }
+      ]
+    },
+    {
+      "document_id": "61740798",
+      "title": "IRONMAN Santa Rosa 70.3 Event Notification",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/61740798/ironman-santa-rosa-703-event-notification/62638711/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B08_23",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "high",
+          "desc": "To manage neighborhood traffic impacts during the July 27, 2019 IRONMAN Santa Rosa 70.3 triathlon road closure of Placer Drive at Fulton Road, the City of Santa Rosa issued an official bilingual resident notification explicitly instructing Echo Lake/Placer Drive residents to download and use the Waze GPS navigation app for race-day detour routing."
+        }
+      ]
+    },
+    {
+      "document_id": "63373106",
+      "title": "Downtown Residents & Businesses – Special Notification: IRONMAN Santa Rosa Event on Saturday July 27, 2019",
+      "publisher": "City of Santa Rosa, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch09.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Reviewed notice, race-day routing and access instructions",
+          "source_url": "https://policycommons.net/artifacts/63373106/downtown-residents-businesses-special-notification/64270863/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B10_19",
+          "codes": [
+            "F6"
+          ],
+          "status": "implemented",
+          "loc": "Santa Rosa, CA",
+          "conf": "medium",
+          "desc": "In an official special notification to downtown residents and businesses detailing street closure windows for the July 27, 2019 IRONMAN Santa Rosa 70.3 triathlon, the City of Santa Rosa instructed travelers to download and use the Waze GPS navigation app for race-day traffic assistance and routing."
+        }
+      ]
+    },
+    {
+      "document_id": "24258704",
+      "title": "2021 Oregon TSAP Stakeholder Survey Summary",
+      "publisher": "State of Oregon",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch23.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Survey report PDF pp. 34 and 42",
+          "source_url": "https://policycommons.net/artifacts/24258704/2021-oregon-tsap-stakeholder-survey-summary/25158581/view/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B15_14",
+          "codes": [
+            "A5",
+            "E2",
+            "E6"
+          ],
+          "status": "proposed",
+          "loc": "Oregon",
+          "conf": "high",
+          "desc": "In the 2021 Oregon Transportation Safety Action Plan (TSAP) stakeholder survey, a respondent proposed that the Oregon Department of Transportation (ODOT) regulate GPS navigation platforms (Google Maps, Waze, and Apple Maps) and enforce truck restrictions to stop apps from directing heavy commercial trucks onto local county 'No Thru Truck' streets."
+        }
+      ]
+    },
+    {
+      "document_id": "24032678",
+      "title": "High Crash Site Review Summary: Connecticut Avenue NW Intersections",
+      "publisher": "City of Washington, District of Columbia",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch24.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "DDOT crash evaluation, PDF p. 11, field observations",
+          "source_url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/DDOT%202017%20High%20Crash%20Eval%20Connecticut-R-S-20-21-Florida%20NW.pdf"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B11_08",
+          "codes": [
+            "A1",
+            "A3",
+            "F3"
+          ],
+          "status": "proposed",
+          "loc": "Washington, DC",
+          "conf": "medium",
+          "desc": "In a DDOT high-crash intersection safety evaluation, staff, consultants, and community reviewers documented that Waze and Google Maps route northbound Connecticut Avenue NW drivers to make U-turns at Bancroft Place NW to bypass the left-turn prohibition at Florida Avenue NW—blocking the intersection and endangering pedestrians—and floated restricting that movement to force access farther north via California Street NW and Phelps Place NW."
+        }
+      ]
+    },
+    {
+      "document_id": "16886881",
+      "title": "Berkeley Transportation and Infrastructure Commission Meeting Agenda and Minutes",
+      "publisher": "City of Berkeley, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch25.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Indexed commission packet, navigation-app search hit",
+          "source_url": "https://policycommons.net/artifacts/16886881/councilmember-duties-and-procedures/17771800/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B15_11",
+          "codes": [
+            "E1",
+            "E4",
+            "F2"
+          ],
+          "status": "proposed",
+          "loc": "Berkeley, CA",
+          "conf": "high",
+          "desc": "In reviewing the San Pablo Avenue Multimodal Corridor Program, the Berkeley Transportation and Infrastructure Commission passed a formal motion recommending that the Alameda County Transportation Commission investigate future efforts to ensure Google Maps, Apple Maps, Waze, and other direction apps do not route drivers onto bicycle boulevards and designated bike routes, following a commissioner inquiry on sending new street designs to navigation apps."
+        }
+      ]
+    },
+    {
+      "document_id": "10024725",
+      "title": "Old Auburn Road Complete Street Plan",
+      "publisher": "City of Citrus Heights, California",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch24.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Old Auburn Road plan, p. 8, diversion and StreetLight data",
+          "source_url": "https://www.citrusheights.net/DocumentCenter/View/14152/Old-Auburn-Road-Complete-Street-Plan"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B03_01",
+          "codes": [
+            "F3"
+          ],
+          "status": "implemented",
+          "loc": "Citrus Heights, CA",
+          "conf": "high",
+          "desc": "The City of Citrus Heights and its consultant team analyzed March, April, September, and October 2018 StreetLight mobile-GPS origin-destination data along Old Auburn Road to quantify non-local cut-through commuter trips associated with navigation apps such as Waze and Google Maps diverting traffic parallel to I-80."
+        },
+        {
+          "id": "AG_B03_02",
+          "codes": [
+            "B3",
+            "B4",
+            "B5",
+            "F3",
+            "F4"
+          ],
+          "status": "proposed",
+          "loc": "Citrus Heights, CA",
+          "conf": "high",
+          "desc": "The Old Auburn Road Complete Street Plan proposes a 5-to-3-lane road diet between Antelope Road and Fair Oaks Boulevard, Class IV separated bikeways, narrowed lanes, curb extensions, and median refuge islands—explicitly noting that the east-end lane reduction can eliminate excess capacity attracting regional commuters via navigation applications—paired with neighborhood street spillover traffic monitoring."
+        }
+      ]
+    },
+    {
+      "document_id": "11064169",
+      "title": "Woodridge Neighborhood Traffic Committee Meeting #2 Summary",
+      "publisher": "City of Bellevue, Washington",
+      "codex_cov_refs": [
+        {
+          "file": "policy_measure_candidates_2026-12-01_batch25.json",
+          "status": "reviewed_no_candidate_provisional",
+          "measure_instance_id": null,
+          "locator": "Indexed Meeting 2 packet, matched appraisal of local-access signs; city summary and tool exercise available",
+          "source_url": "https://policycommons.net/artifacts/11064169/woodridge-neighborhood-traffic-committee-meeting-2/11942978/"
+        }
+      ],
+      "ag_measures": [
+        {
+          "id": "AG_B16_02",
+          "codes": [
+            "A2",
+            "F4"
+          ],
+          "status": "proposed",
+          "loc": "Bellevue, WA",
+          "conf": "medium",
+          "desc": "The City of Bellevue's Woodridge Neighborhood Traffic Committee evaluated candidate neighborhood commuter cut-through traffic measures—specifically including 'Local Access Only' signs—using impact on third-party navigation-app routing as an explicit evaluation criterion (noting that Local Access Only signage does not influence navigation-app routing)."
+        }
+      ]
+    }
+  ],
+  "parent_category_disagreements": [
+    {
+      "document_id": "63424119",
+      "title": "BikeBR Community Bike and Pedestrian Tool User Guide",
+      "codex_codes": [
+        "E3"
+      ],
+      "ag_codes": [
+        "F5",
+        "F6"
+      ],
+      "codex_desc": [
+        "BikeBR v3 offered bicycle trip planning with origins, destinations, optional waypoints, and turn-by-turn directions."
+      ],
+      "ag_desc": [
+        "The Baton Rouge / East Baton Rouge Parish City-Parish Planning Commission developed and operated BikeBR (v3), an interactive public web application built on the"
+      ]
+    },
+    {
+      "document_id": "3511867",
+      "title": "Alameda County - Fairview Specific Plan (2021)",
+      "codex_codes": [
+        "B2",
+        "B3"
+      ],
+      "ag_codes": [
+        "F4"
+      ],
+      "codex_desc": [
+        "Consider a chicane on Fairview Avenue between Hayward and Maud Avenue.",
+        "Consider a raised crossing at the San Felipe Community Park entrance on D Street."
+      ],
+      "ag_desc": [
+        "Alameda County's adopted Fairview Specific Plan explicitly recognizes resident reports that online navigation apps such as Waze direct cut-through traffic onto "
+      ]
+    },
+    {
+      "document_id": "24125734",
+      "title": "Oklahoma Governor's Office Report 2021",
+      "codex_codes": [
+        "F4"
+      ],
+      "ag_codes": [
+        "E3",
+        "E4"
+      ],
+      "codex_desc": [
+        "Oklahoma Turnpike Authority approved adding highway numbers to several turnpikes. The governor's report connects consistent numbering to continuous routes in ma"
+      ],
+      "ag_desc": [
+        "In August 2021, the Oklahoma Turnpike Authority approved adding numbered highway designations to several Oklahoma turnpikes so consistent numbering enables mapp"
+      ]
+    },
+    {
+      "document_id": "24144122",
+      "title": "Oklahoma Governor's Office Report 2021",
+      "codex_codes": [
+        "F4"
+      ],
+      "ag_codes": [
+        "E3",
+        "E4"
+      ],
+      "codex_desc": [],
+      "ag_desc": [
+        "In August 2021, the Oklahoma Turnpike Authority approved adding numbered highway designations to several Oklahoma turnpikes so that consistent route numbering h"
+      ]
+    },
+    {
+      "document_id": "9977984",
+      "title": "Woodridge Neighborhood Traffic Meeting Summary (March 2017)",
+      "codex_codes": [
+        "C4"
+      ],
+      "ag_codes": [
+        "F3"
+      ],
+      "codex_desc": [
+        "Suggest speed enforcement in the same comment identifying Waze-directed cut-through."
+      ],
+      "ag_desc": [
+        "Responding to afternoon commuter cut-through traffic in Woodridge attributed in part to Google Maps and Waze bypassing nearby arterial and freeway congestion, t"
+      ]
+    },
+    {
+      "document_id": "4679935",
+      "title": "Meridian Parks and Recreation Master Plan: Executive Summary",
+      "codex_codes": [
+        "E3"
+      ],
+      "ag_codes": [
+        "F2",
+        "F6"
+      ],
+      "codex_desc": [
+        "Meridian proposed adding a park and pathway wayfinding app and identified AllTrails as a potential partner."
+      ],
+      "ag_desc": [
+        "In its 2015 Parks and Recreation Master Plan (Objective 1.5 and short-term Action 1.4.b), the City of Meridian proposed increasing the use of navigation apps fo"
+      ]
+    },
+    {
+      "document_id": "57268594",
+      "title": "A New Way to Go: The Transportation Apps and Vehicle-Sharing Tools that Are Giving More Americans the Freedom to Drive …",
+      "codex_codes": [
+        "E3"
+      ],
+      "ag_codes": [
+        "F1",
+        "F5"
+      ],
+      "codex_desc": [
+        "TriMet made an open-source multimodal trip planner available, as reported in the 2013 PIRG report."
+      ],
+      "ag_desc": [
+        "TriMet (the Portland, Oregon regional transit agency) supplies open public transit schedule and real-time vehicle arrival/location data feeds to third-party dev"
+      ]
+    },
+    {
+      "document_id": "3478311",
+      "title": "City of Fort Lauderdale Transportation and Mobility Department FY2023 Request",
+      "codex_codes": [
+        "B2"
+      ],
+      "ag_codes": [
+        "F3",
+        "F4"
+      ],
+      "codex_desc": [],
+      "ag_desc": [
+        "The City of Fort Lauderdale Transportation and Mobility Department analyzed neighborhood cut-through traffic—citing a recent study estimating approximately 30% "
+      ]
+    },
+    {
+      "document_id": "4724734",
+      "title": "City of Fort Lauderdale FY 2023 Departmental Budget Review",
+      "codex_codes": [
+        "B2"
+      ],
+      "ag_codes": [
+        "F3",
+        "F4"
+      ],
+      "codex_desc": [],
+      "ag_desc": [
+        "In its FY 2023 Departmental Budget Review, the City of Fort Lauderdale reported a study finding approximately 30% cut-through traffic associated with GPS naviga"
+      ]
+    }
+  ],
+  "granularity_deltas_ge_2": [
+    {
+      "document_id": "11688057",
+      "title": "Hillsborough MPO Data Business Plan Pilot for Transportation Departments",
+      "codex_count": 1,
+      "ag_count": 3
+    },
+    {
+      "document_id": "11740264",
+      "title": "Connected Vehicle-Enabled Weather Responsive Traffic Management",
+      "codex_count": 11,
+      "ag_count": 1
+    },
+    {
+      "document_id": "53319508",
+      "title": "Sample Crowdsourcing for Operations Applications",
+      "codex_count": 2,
+      "ag_count": 25
+    },
+    {
+      "document_id": "31697395",
+      "title": "Harford Road Bridge Replacement: Community Meeting Summary",
+      "codex_count": 3,
+      "ag_count": 1
+    },
+    {
+      "document_id": "10873959",
+      "title": "Neighborhood Traffic Mitigation Committee Meeting Summary: September 28, 2017",
+      "codex_count": 1,
+      "ag_count": 3
+    },
+    {
+      "document_id": "2463284",
+      "title": "Routes of Health: Impacts of Navigation Systems on Community Health and Equity",
+      "codex_count": 4,
+      "ag_count": 13
+    },
+    {
+      "document_id": "10846413",
+      "title": "Woodridge Neighborhood Traffic Committee Meeting #4 Summary",
+      "codex_count": 3,
+      "ag_count": 1
+    },
+    {
+      "document_id": "11683352",
+      "title": "Transportation Management Center Data: Current and Emerging Sources",
+      "codex_count": 1,
+      "ag_count": 5
+    }
+  ],
+  "unextracted_67_summary": {
+    "total_unextracted_by_codex": 68,
+    "ag_docs_with_measures": 62,
+    "ag_measures_found": 70,
+    "ag_docs_no_measure": 6
+  },
+  "post_reconciliation_summary": {
+    "auditDate": "2026-12-08",
+    "totalCandidateDocs": 317,
+    "codexReviewedDocs": 249,
+    "previouslyUnextractedCandidateDocs": 68,
+    "codexBaselineInstances": 205,
+    "totalCatalogedInstances": 282,
+    "activeInScopeInstances": 260,
+    "activeSourceDocuments": 220,
+    "dualTierCounts": {
+      "verified_match": 175,
+      "flagged_exclusion_review": 22,
+      "code_or_grain_refined": 8,
+      "antigravity_newly_extracted": 77
+    },
+    "codebookCategoryOverlapPctOnMatched": 95.2,
+    "codebookSubcategoryOverlapPctOnMatched": 92.0,
+    "uniqueCanonicalLocations": 98,
+    "localizedInstances": 240,
+    "nationwideInstances": 18,
+    "multiCityInstances": 2,
+    "yearCounts": {
+      "2006": 1,
+      "2010": 1,
+      "2011": 1,
+      "2013": 1,
+      "2014": 3,
+      "2015": 7,
+      "2016": 12,
+      "2017": 30,
+      "2018": 45,
+      "2019": 31,
+      "2020": 19,
+      "2021": 43,
+      "2022": 19,
+      "2023": 19,
+      "2024": 12,
+      "2025": 12,
+      "2026": 2,
+      "2030": 2
+    },
+    "governingLevelCounts": {
+      "Government: City": 143,
+      "Government: State": 57,
+      "Government: County": 21,
+      "Government: Federal": 15,
+      "Government: Regional": 12,
+      "Non-Government Organization": 9,
+      "Company": 3
+    },
+    "lifecycleStatusCounts": {
+      "proposed": 122,
+      "implemented": 91,
+      "unknown": 39,
+      "piloted": 8
+    },
+    "codeCounts": {
+      "E3": 18,
+      "E4": 73,
+      "A1": 16,
+      "F1": 97,
+      "F2": 56,
+      "E1": 8,
+      "E6": 5,
+      "C1": 13,
+      "E2": 20,
+      "F4": 27,
+      "F6": 43,
+      "A2": 5,
+      "B1": 3,
+      "B2": 7,
+      "C4": 4,
+      "A5": 4,
+      "A4": 4,
+      "A3": 3,
+      "F3": 18,
+      "C2": 3,
+      "B3": 2,
+      "B4": 1,
+      "B5": 2,
+      "B6": 1,
+      "F5": 3
+    }
+  }
+}

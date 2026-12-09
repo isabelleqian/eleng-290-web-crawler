@@ -27,6 +27,7 @@ const facets = [
     ["membership", "Candidate membership", row => [row.candidate ? "candidate" : "other"], false],
   ] : [
     ["year", "Publication year", row => [year(row)], false],
+    ["place", "Standardized place", row => (row.canonicalLocations && row.canonicalLocations.length ? row.canonicalLocations : ["unknown"]), false],
     ["publisher", "Publisher", row => [row.publisher || "unknown"], false],
   ]),
   ["query", "Query ID", row => row.queries, false],
@@ -114,7 +115,7 @@ function renderRows(matches, groups) {
     appendLink(sources, "Publisher original", row.original, true);
     appendLink(sources, "Saved PDF", row.pdf, true);
     documentCell.append(sources);
-    const peers = (groups.get(row.group) || []).filter(peer => peer.id !== row.id);
+    const peers = row.group ? (groups.get(row.group) || []).filter(peer => peer.id !== row.id) : [];
     if (peers.length) {
       const versions = details(`Tentative document group (${peers.length + 1} records)`);
       for (const peer of peers) appendLink(versions, "PC " + peer.id, "#doc-pc-" + peer.id);
@@ -146,8 +147,12 @@ function renderRows(matches, groups) {
         const block = element("div", "", "mt-3 border-l border-amber-600 pl-2 text-xs");
         appendLink(block, trial.id, "policy_measure_review.html#" + encodeURIComponent(trial.id));
         block.append(element("p", `Candidate codes: ${trial.codes.join(", ")}`, "font-semibold"));
-        for (const value of [trial.description, trial.status, trial.location,
-          ...trial.evidence.map(item => `PDF p. ${item.pdf_page ?? item.page ?? "unknown"}${item.printed_page ? ` (printed p. ${item.printed_page})` : ""} · ${item.quote}`),
+        for (const value of [trial.description, trial.status && `Status: ${trial.status}`,
+          (trial.canonicalLocation || trial.location) && `Place: ${trial.canonicalLocation || trial.location}${trial.sublocalSite ? ` (${trial.sublocalSite})` : ""}`,
+          ...trial.evidence.map(item => {
+            const locLabel = item.locator || (item.pdf_page ?? item.page ? `PDF p. ${item.pdf_page ?? item.page}${item.printed_page ? ` (printed p. ${item.printed_page})` : ""}` : "");
+            return [locLabel, item.quote].filter(Boolean).join(" · ");
+          }),
           ...trial.questions]) {
           if (value) block.append(element("p", value, "mt-1"));
         }
@@ -178,8 +183,8 @@ async function main() {
       console.warn("Failed to parse embedded policy data, falling back to fetch", e);
     }
   }
-  if (!all || !all.some(row => Object.hasOwn(row, "hasExtractedMeasure"))) {
-    const response = await fetch("data/policy_screening.json?v=extracted-documents-1");
+  if (!all || !all.some(row => Object.hasOwn(row, "canonicalLocations"))) {
+    const response = await fetch("data/policy_screening.json?v=20261208-2");
     if (!response.ok) throw new Error("Policy dataset could not be loaded");
     all = await response.json();
   }

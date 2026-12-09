@@ -1,0 +1,369 @@
+"""Build and verify the 260-record geo-fenced Policy ↔ Law Crosswalk.
+
+Reads:
+  - docs/data/policy_site_bundle.js (window.POLICY_MEASURE_ROWS, 260 active in-scope measures)
+  - docs/data/policy_measure_review.json (codebook subclass names & source quotes)
+  - docs/data/current_law_database.json (3,832 codified legal records across 52 jurisdictions)
+  - research/policy-verification-2026-12-08/policy_law_crosswalk_synthesis.json
+    (auto-bootstrapped from scratch synthesis batches when available)
+
+Writes:
+  - research/policy-verification-2026-12-08/policy_law_crosswalk_synthesis.json
+  - docs/data/policy_to_law_crosswalk.csv
+  - docs/data/policy_to_law_crosswalk.json
+  - Enriches docs/data/policy_site_bundle.js with window.POLICY_CROSSWALK and
+    window.POLICY_CROSSWALK_SUMMARY, plus per-measure crosswalk badges on POLICY_MEASURE_ROWS.
+"""
+from __future__ import annotations
+
+from collections import Counter
+import csv
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+DOCS_DATA = DOCS / "data"
+AUDIT_DIR = ROOT / "research" / "policy-verification-2026-12-08"
+SYNTHESIS_JSON = AUDIT_DIR / "policy_law_crosswalk_synthesis.json"
+SCRATCH_RESULTS = pathlib.Path(
+    r"C:\Users\dengz\.gemini\antigravity\brain\eeaeb8d1-dbbd-42ac-a59a-7306872202ee\scratch\policy_cw_results"
+)
+
+STATE_ABBR_TO_NAME = {
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California",
+    "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia",
+    "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois",
+    "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
+    "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota",
+    "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
+    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York",
+    "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon",
+    "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
+    "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
+    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
+}
+
+VALID_THEMES = {
+    "Theme 1: First Amendment & Police Crowdsourcing",
+    "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control",
+    "Theme 3: Algorithmic Manipulation & Phantom Congestion",
+    "Theme 4: Municipal Extraterritoriality & State Preemption",
+    "Theme 5: Platform Tort Liability Void & Section 230 Shield",
+    "Theme 6: Commercial Freight Routing & FAAAA Preemption",
+}
+
+TIER_LABELS = {
+    1: "Tier 1: Direct Mandates",
+    2: "Tier 2: Indirect Traffic Controls",
+    3: "Tier 3: Connected Legal Frameworks",
+}
+
+CSV_FIELDNAMES = [
+    "policy_id",
+    "measure_id",
+    "doc_id",
+    "source_id",
+    "date",
+    "headline",
+    "source_and_jurisdiction",
+    "legal_relationship",
+    "instrument_id",
+    "law_db_id",
+    "context_law_db_id",
+    "secondary_law_db_ids",
+    "instrument_name",
+    "governance_layer",
+    "key_takeaway_and_relevance",
+    "verification_status",
+    "url",
+    "article_title",
+    "publication_year",
+    "policy_jurisdiction",
+    "sublocal_site",
+    "lifecycle_status",
+    "codes",
+    "category_code",
+    "category_name",
+    "matched_statute_or_ordinance",
+    "enabling_authority",
+    "controlling_case_law",
+    "legal_feasibility_assessment",
+    "relevance_to_ca_ab2015",
+    "factual_summary",
+    "is_california",
+    "legal_gap_theme",
+]
+
+
+def resolve_allowed_jurisdictions(loc: str, multi_locs: str) -> set[str]:
+    out = {"Federal"}
+    if loc == "United States":
+        return out
+    if loc == "United States (Multi-City)":
+        for part in str(multi_locs or "").split(";"):
+            part = part.strip()
+            if part:
+                out |= resolve_allowed_jurisdictions(part, "")
+        return out
+    if loc.endswith("(State)"):
+        out.add(loc.replace(" (State)", "").strip())
+        return out
+    if ", " in loc:
+        abbr = loc.split(", ")[-1].strip()
+        out.add(STATE_ABBR_TO_NAME.get(abbr, abbr))
+        return out
+    out.add(STATE_ABBR_TO_NAME.get(loc, loc))
+    return out
+
+
+def load_synthesis_records() -> dict[str, dict]:
+    if SCRATCH_RESULTS.is_dir() and list(SCRATCH_RESULTS.glob("cw_batch_*.json")):
+        merged: list[dict] = []
+        for rf in sorted(SCRATCH_RESULTS.glob("cw_batch_*.json")):
+            data = json.loads(rf.read_text(encoding="utf-8"))
+            rows = data["records"] if isinstance(data, dict) and "records" in data else data
+            merged.extend(rows)
+        AUDIT_DIR.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "synthesized_on": "2026-12-08",
+            "methodology": "Geo-fenced instance-level legal crosswalk matching 260 dual-verified Policy Measure instances against the 3,832-record U.S. Law Database (current_law_database.json) and 10 verified judicial holdings (accepted_case_law.csv).",
+            "total_records": len(merged),
+            "records": merged,
+        }
+        SYNTHESIS_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return {r["measure_id"]: r for r in merged}
+
+    payload = json.loads(SYNTHESIS_JSON.read_text(encoding="utf-8"))
+    return {r["measure_id"]: r for r in payload["records"]}
+
+
+def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
+    synth_by_mid = load_synthesis_records()
+
+    cl = json.loads((DOCS_DATA / "current_law_database.json").read_text(encoding="utf-8"))
+    law_by_id = {r["id"]: r for r in cl["records"]}
+
+    pmr = json.loads((DOCS_DATA / "policy_measure_review.json").read_text(encoding="utf-8"))
+    code_name_map = {c["code"]: c["name"] for c in pmr["codes"]}
+
+    bundle_path = DOCS_DATA / "policy_site_bundle.js"
+    bundle_txt = bundle_path.read_text(encoding="utf-8")
+    m = re.search(r"window\.POLICY_MEASURE_ROWS = (\[.*\]);\s*$", bundle_txt, re.M)
+    if not m:
+        raise RuntimeError("window.POLICY_MEASURE_ROWS not found in docs/data/policy_site_bundle.js")
+    measure_rows: list[dict] = json.loads(m.group(1))
+    active_rows = [r for r in measure_rows if r.get("inActiveScope")]
+    if len(active_rows) != 260:
+        raise RuntimeError(f"Expected 260 active Policy measures, found {len(active_rows)}")
+
+    crosswalk_rows: list[dict] = []
+    by_measure_id: dict[str, dict] = {}
+
+    for idx, r in enumerate(active_rows, start=1):
+        pid = f"P-{idx:03d}"
+        mid = r["id"]
+        syn = synth_by_mid.get(mid)
+        if not syn:
+            raise KeyError(f"Missing crosswalk synthesis for active Policy measure {mid}")
+
+        allowed = resolve_allowed_jurisdictions(r["canonicalLocation"], r.get("multiCityLocations", ""))
+        is_ca = ("California" in allowed) or r["canonicalLocation"].endswith(", CA")
+
+        rel = syn["legal_relationship"]
+        if rel not in ("Directly Tied", "Potentially Associated", "Unaddressed Gap"):
+            raise ValueError(f"Invalid legal_relationship on {mid}: {rel}")
+
+        law_id = str(syn.get("law_db_id") or "").strip()
+        ctx_id = str(syn.get("context_law_db_id") or "").strip()
+        sec_ids = [str(s).strip() for s in (syn.get("secondary_law_db_ids") or []) if str(s).strip()]
+
+        # Enrich CA app-routing gaps with CA-0001 (AB 2015) and MA truck/routing gaps with SB-0069 (HD 4949)
+        if is_ca and rel == "Unaddressed Gap" and "CA-0001" not in sec_ids and ctx_id != "CA-0001":
+            sec_ids = (sec_ids + ["CA-0001"])[:2]
+        if "Massachusetts" in allowed and rel == "Unaddressed Gap" and "SB-0069" not in sec_ids and ctx_id != "SB-0069":
+            if any(c in ("A5", "E1", "E2", "E3", "F1") for c in r.get("codes", [])):
+                sec_ids = (sec_ids + ["SB-0069"])[:2]
+
+        # Fail-closed geo-fencing and Law DB existence checks
+        if rel in ("Directly Tied", "Potentially Associated"):
+            if law_id not in law_by_id:
+                raise ValueError(f"{pid} ({mid}): law_db_id {law_id!r} not in current_law_database.json")
+            law_rec = law_by_id[law_id]
+            if law_rec["jurisdiction"] not in allowed:
+                raise ValueError(
+                    f"Geo-fence violation on {pid} ({mid} @ {r['canonicalLocation']}): "
+                    f"{law_id} belongs to {law_rec['jurisdiction']}, allowed={sorted(allowed)}"
+                )
+            if law_rec["category_code"] == "EXCL":
+                raise ValueError(f"{pid} ({mid}): {law_id} is marked EXCL in current_law_database.json")
+            gov_layer = TIER_LABELS[int(law_rec["tier"])]
+            gap_theme = "N/A (Covered by Statutory/Judicial Instrument)"
+            display_inst_id = law_id
+            if not ctx_id:
+                ctx_id = law_id
+        else:
+            gov_layer = "Legal Void (Unregulated Phenomenon)"
+            gap_theme = syn["legal_gap_theme"]
+            if gap_theme not in VALID_THEMES:
+                raise ValueError(f"Invalid legal_gap_theme on {pid} ({mid}): {gap_theme!r}")
+            display_inst_id = "MOU-WAZE-CC" if law_id == "MOU-WAZE-CC" else "LEGAL-VOID"
+
+        if ctx_id:
+            if ctx_id not in law_by_id:
+                raise ValueError(f"{pid} ({mid}): context_law_db_id {ctx_id!r} not in current_law_database.json")
+            if law_by_id[ctx_id]["jurisdiction"] not in allowed:
+                raise ValueError(
+                    f"Geo-fence violation on context_law_db_id {ctx_id} for {pid} ({mid} @ {r['canonicalLocation']})"
+                )
+
+        clean_sec_ids = []
+        for sid in sec_ids:
+            if sid in law_by_id and law_by_id[sid]["jurisdiction"] in allowed and sid not in (law_id, ctx_id) and sid not in clean_sec_ids:
+                clean_sec_ids.append(sid)
+
+        codes = r.get("codes") or []
+        primary_code = codes[0] if codes else "GEN"
+        primary_code_name = code_name_map.get(primary_code, primary_code)
+        pub_label = r.get("publisher") or "Policy Commons"
+        loc_label = r["canonicalLocation"]
+        yr_str = r.get("year") if r.get("year") and r.get("year") != "Unknown" else ""
+
+        cw_row = {
+            "corpus": "policy",
+            "record_id": pid,
+            "policy_id": pid,
+            "news_id": pid,  # compatibility alias for shared table renderer
+            "measure_id": mid,
+            "doc_id": str(r["docId"]),
+            "source_id": mid,
+            "date": yr_str,
+            "headline": r["description"],
+            "doc_title": r["docTitle"],
+            "article_title": r["docTitle"],
+            "publisher": pub_label,
+            "source_and_jurisdiction": f"{pub_label} ({loc_label})",
+            "legal_relationship": rel,
+            "instrument_id": display_inst_id,
+            "law_db_id": law_id if law_id in law_by_id else "",
+            "context_law_db_id": ctx_id,
+            "secondary_law_db_ids": clean_sec_ids,
+            "instrument_name": syn["instrument_name"],
+            "governance_layer": gov_layer,
+            "key_takeaway_and_relevance": syn["key_takeaway_and_relevance"],
+            "verification_status": syn.get(
+                "verification_status",
+                "Verified against current_law_database & primary policy document",
+            ),
+            "url": r.get("originalUrl") or r.get("pdf") or f"policy_measure_review.html#{mid}",
+            "pdf": r.get("pdf") or "",
+            "publication_year": yr_str,
+            "policy_jurisdiction": loc_label,
+            "news_jurisdiction": loc_label,
+            "sublocal_site": r.get("sublocalSite") or "",
+            "lifecycle_status": r.get("lifecycleStatus") or "unknown",
+            "codes": codes,
+            "category_code": primary_code,
+            "category_name": primary_code_name,
+            "matched_statute_or_ordinance": syn["matched_statute_or_ordinance"],
+            "enabling_authority": syn["enabling_authority"],
+            "controlling_case_law": syn["controlling_case_law"],
+            "legal_feasibility_assessment": syn["legal_feasibility_assessment"],
+            "relevance_to_ca_ab2015": syn["relevance_to_ca_ab2015"],
+            "factual_summary": f"[{r['docTitle']}] {r['description']}",
+            "is_california": "true" if is_ca else "false",
+            "legal_gap_theme": gap_theme,
+        }
+        crosswalk_rows.append(cw_row)
+        by_measure_id[mid] = cw_row
+
+    # Export CSV
+    csv_path = DOCS_DATA / "policy_to_law_crosswalk.csv"
+    with csv_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=CSV_FIELDNAMES)
+        writer.writeheader()
+        for row in crosswalk_rows:
+            out = {k: row.get(k, "") for k in CSV_FIELDNAMES}
+            out["secondary_law_db_ids"] = "; ".join(row["secondary_law_db_ids"])
+            out["codes"] = "; ".join(row["codes"])
+            writer.writerow(out)
+
+    rel_counts = Counter(r["legal_relationship"] for r in crosswalk_rows)
+    tier_counts = Counter(r["governance_layer"] for r in crosswalk_rows)
+    theme_counts = Counter(
+        r["legal_gap_theme"] for r in crosswalk_rows if r["legal_relationship"] == "Unaddressed Gap"
+    )
+    ca_rows = [r for r in crosswalk_rows if r["is_california"] == "true"]
+    ca_rel_counts = Counter(r["legal_relationship"] for r in ca_rows)
+    distinct_law_ids = sorted(
+        {
+            lid
+            for r in crosswalk_rows
+            for lid in ([r["law_db_id"], r["context_law_db_id"], *r["secondary_law_db_ids"]])
+            if lid and lid in law_by_id
+        }
+    )
+
+    summary = {
+        "as_of": "2026-12-08",
+        "total_measures": len(crosswalk_rows),
+        "directly_tied": rel_counts["Directly Tied"],
+        "potentially_associated": rel_counts["Potentially Associated"],
+        "unaddressed_gaps": rel_counts["Unaddressed Gap"],
+        "california_total": len(ca_rows),
+        "california_by_relationship": dict(ca_rel_counts),
+        "by_governance_layer": dict(tier_counts),
+        "by_gap_theme": dict(theme_counts),
+        "distinct_linked_law_db_instruments": len(distinct_law_ids),
+    }
+
+    json_payload = {
+        "summary": summary,
+        "records": crosswalk_rows,
+    }
+    (DOCS_DATA / "policy_to_law_crosswalk.json").write_text(
+        json.dumps(json_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+    # Enrich POLICY_MEASURE_ROWS and update docs/data/policy_site_bundle.js
+    for r in measure_rows:
+        cw = by_measure_id.get(r["id"])
+        if cw:
+            r["crosswalkId"] = cw["policy_id"]
+            r["crosswalkInstrumentId"] = cw["instrument_id"]
+            r["crosswalkLawDbId"] = cw["law_db_id"] or cw["context_law_db_id"]
+            r["crosswalkInstrumentName"] = cw["instrument_name"]
+            r["crosswalkRelationship"] = cw["legal_relationship"]
+            r["crosswalkTier"] = cw["governance_layer"]
+        else:
+            r["crosswalkId"] = ""
+            r["crosswalkInstrumentId"] = ""
+            r["crosswalkLawDbId"] = ""
+            r["crosswalkInstrumentName"] = ""
+            r["crosswalkRelationship"] = ""
+            r["crosswalkTier"] = ""
+
+    # Replace POLICY_MEASURE_ROWS and inject POLICY_CROSSWALK + POLICY_CROSSWALK_SUMMARY
+    prefix = bundle_txt[: m.start()]
+    prefix = re.sub(r"window\.POLICY_CROSSWALK_SUMMARY = .*?;\n", "", prefix)
+    prefix = re.sub(r"window\.POLICY_CROSSWALK = .*?;\n", "", prefix)
+    new_bundle = (
+        prefix
+        + f"window.POLICY_CROSSWALK_SUMMARY = {json.dumps(summary, ensure_ascii=False)};\n"
+        + f"window.POLICY_CROSSWALK = {json.dumps(crosswalk_rows, ensure_ascii=False)};\n"
+        + f"window.POLICY_MEASURE_ROWS = {json.dumps(measure_rows, ensure_ascii=False)};\n"
+    )
+    bundle_path.write_text(new_bundle, encoding="utf-8")
+
+    print(
+        f"Built Policy ↔ Law Crosswalk: {len(crosswalk_rows)} active measures "
+        f"(Directly Tied={summary['directly_tied']}, Potentially Associated={summary['potentially_associated']}, "
+        f"Unaddressed Gaps={summary['unaddressed_gaps']}, CA={summary['california_total']}, "
+        f"Distinct Law DB IDs linked={summary['distinct_linked_law_db_instruments']})"
+    )
+    return crosswalk_rows, summary
+
+
+if __name__ == "__main__":
+    build_policy_law_crosswalk()

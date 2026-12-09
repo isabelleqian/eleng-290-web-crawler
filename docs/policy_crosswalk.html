@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policy ↔ Law Crosswalk · ELENG 290</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="editorial.css?v=20261118-4">
+  <script src="data/news_site_bundle.js?v=20261208-4" defer></script>
+  <script src="data/policy_site_bundle.js?v=20261208-4" defer></script>
+  <script src="crosswalk_app.js?v=20261208-4" defer></script>
+</head>
+<body data-default-corpus="policy" class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
+
+  <!-- UNIFIED NAVIGATION HEADER -->
+  <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
+    <div>
+      <p class="text-xs uppercase tracking-wide text-blue-400 font-semibold">ELENG 290 · Geo-Fenced Policy-to-Legal Synthesis</p>
+      <h1 id="cw-page-heading" class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Policy ↔ Law Crosswalk</h1>
+      <p id="cw-page-subtitle" class="text-sm text-slate-400 mt-2 max-w-3xl">
+        Geo-fenced instance-level crosswalk connecting <strong>260 dual-audited Policy measure instances</strong> to the <strong>3,832-record U.S. Law Database</strong> under the Three-Tier legal architecture.
+      </p>
+    </div>
+    <nav aria-label="Site navigation" class="site-navigation">
+      <a href="index.html" class="site-navigation-link">Overview Map</a>
+      <a href="news_database.html" class="site-navigation-link">News Database</a>
+      <a href="policy_database.html" class="site-navigation-link">Policy Database</a>
+      <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
+      <a href="crosswalk.html" class="site-navigation-link" aria-current="page">News ↔ Law Crosswalk</a>
+    </nav>
+  </header>
+
+  <!-- CORPUS SWITCHER BAR (DEFAULTS TO POLICY) -->
+  <section class="max-w-7xl mx-auto mb-5 bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+    <div>
+      <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Crosswalk Corpus Switcher</div>
+      <p class="text-xs text-slate-400 mt-0.5">Viewing <strong>Policy ↔ Law</strong> (260 dual-audited Policy measure instances geo-fenced to <code>U.S. Law Database</code> provisions). Switch anytime to compare with News or All records.</p>
+    </div>
+    <div class="inline-flex flex-wrap items-center gap-1.5 bg-slate-950 p-1.5 rounded-xl border border-slate-800 text-xs" role="group" aria-label="Select crosswalk corpus">
+      <button type="button" id="cw-btn-all" onclick="setCrosswalkCorpus('all')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
+        <span>● + ◆</span> <span id="cw-lbl-all">All (558)</span>
+      </button>
+      <button type="button" id="cw-btn-news" onclick="setCrosswalkCorpus('news')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
+        <span>●</span> <span id="cw-lbl-news">News ↔ Law (298)</span>
+      </button>
+      <button type="button" id="cw-btn-policy" onclick="setCrosswalkCorpus('policy')" class="px-3 py-1.5 rounded-lg font-semibold bg-blue-600 text-white shadow-sm transition flex items-center gap-1.5">
+        <span>◆</span> <span id="cw-lbl-policy">Policy ↔ Law (260)</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- KPI SUMMARY METRICS -->
+  <section class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-6">
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 cursor-pointer hover:border-slate-500 transition" onclick="switchFilterTab('', true)">
+      <div id="kpi-total-title" class="text-[11px] text-slate-400 uppercase font-semibold">Active Policy Measures</div>
+      <div id="kpi-total-val" class="text-2xl font-bold text-white mt-1">260</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Click to view all rows</div>
+    </div>
+    <div class="bg-slate-900/90 border border-emerald-900/60 rounded-xl p-3.5 cursor-pointer hover:border-emerald-500 transition" onclick="switchFilterTab('Directly Tied', true)">
+      <div class="text-[11px] text-emerald-400 uppercase font-semibold">1. Directly Tied</div>
+      <div id="kpi-tied-val" class="text-2xl font-bold text-emerald-300 mt-1">46</div>
+      <div class="text-[10px] text-emerald-500/80 mt-0.5">Express statute / traffic rule</div>
+    </div>
+    <div class="bg-slate-900/90 border border-blue-900/60 rounded-xl p-3.5 cursor-pointer hover:border-blue-500 transition" onclick="switchFilterTab('Potentially Associated', true)">
+      <div class="text-[11px] text-blue-400 uppercase font-semibold">2. Potentially Associated</div>
+      <div id="kpi-assoc-val" class="text-2xl font-bold text-blue-300 mt-1">108</div>
+      <div class="text-[10px] text-blue-500/80 mt-0.5">Planning, feeds &amp; enabling law</div>
+    </div>
+    <div class="bg-slate-900/90 border border-amber-900/60 rounded-xl p-3.5 cursor-pointer hover:border-amber-500 transition" onclick="switchFilterTab('Unaddressed Gap', true)">
+      <div class="text-[11px] text-amber-400 uppercase font-semibold">3. Unaddressed Gaps</div>
+      <div id="kpi-gap-val" class="text-2xl font-bold text-amber-300 mt-1">106</div>
+      <div class="text-[10px] text-amber-500/80 mt-0.5">Statutory void / preemption</div>
+    </div>
+    <div class="bg-slate-900/90 border border-cyan-900/60 rounded-xl p-3.5 cursor-pointer hover:border-cyan-500 transition" onclick="switchFilterTab('California', true)">
+      <div class="text-[11px] text-cyan-400 uppercase font-semibold">California Focus</div>
+      <div id="kpi-ca-val" class="text-2xl font-bold text-cyan-300 mt-1">54</div>
+      <div class="text-[10px] text-cyan-500/80 mt-0.5">AB 2015, CVC &amp; CA cities</div>
+    </div>
+    <a href="law_database.html" class="bg-slate-900/90 border border-purple-900/60 rounded-xl p-3.5 block hover:border-purple-500 transition no-underline">
+      <div class="text-[11px] text-purple-400 uppercase font-semibold">Linked Law DB IDs</div>
+      <div id="kpi-lawdb-val" class="text-2xl font-bold text-purple-300 mt-1">245</div>
+      <div class="text-[10px] text-purple-500/80 mt-0.5">Distinct codified provisions ↗</div>
+    </a>
+  </section>
+
+  <!-- TOP SECTION 1: DYNAMIC THEMATIC BREAKDOWN OF LEGAL GAPS -->
+  <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-amber-900/40 rounded-2xl p-5 shadow-2xl">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-800 pb-4 mb-4">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-amber-950 text-amber-300 border border-amber-800/80">Empirical Legal Analysis</span>
+          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">Legal Gaps in Vehicular Routing Governance (Themes 1–6)</h2>
+        </div>
+        <p id="gap-section-subtitle" class="text-xs text-slate-400 mt-1">
+          Synthesis of Policy measures revealing structural voids across federal, state, and local law.
+        </p>
+      </div>
+      <button type="button" id="gap-view-all-btn" onclick="switchFilterTab('Unaddressed Gap', true)" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto">
+        View All 106 Gap Measures
+      </button>
+    </div>
+
+    <div id="gap-themes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+  </section>
+
+  <!-- TOP SECTION 2: CALIFORNIA AB 2015 DEEP DIVE -->
+  <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-cyan-900/40 rounded-2xl p-5 shadow-2xl">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-800 pb-4 mb-4">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-cyan-950 text-cyan-300 border border-cyan-800/80">California Deep Dive</span>
+          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">California Statutory Authorities vs. Remaining AB 2015 Legal Gaps</h2>
+        </div>
+        <p id="ca-section-subtitle" class="text-xs text-slate-400 mt-1">
+          Geo-fenced synthesis of 54 California Policy measures against the California Vehicle Code and AB 2015 (Cal. Sts. &amp; Hy. Code § 155.8).
+        </p>
+      </div>
+      <button type="button" id="ca-view-all-btn" onclick="switchFilterTab('California', true)" class="px-3.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto">
+        View All 54 California Measures
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-2 mb-3">
+          <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">What California Law Authorizes (Codified Baseline)</span>
+          <span class="text-[10px] font-mono text-slate-500">Tier 2 &amp; Tier 3 Powers</span>
+        </div>
+        <ul class="space-y-3 text-xs text-slate-300">
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">1. Turn Prohibitions &amp; Intersection Controls (<a class="underline" href="law_database.html#law-CA-0003">CA-0003</a> · <a class="underline" href="law_database.html#law-CA-0022">CA-0022</a> · CVC §§ 22101, 22113)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Cities may install peak-hour turn restrictions by ordinance and official signage when supported by traffic engineering surveys.</p>
+          </li>
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">2. Permanent Slow Streets &amp; Local Closures (<a class="underline" href="law_database.html#law-CA-0006">CA-0006</a> · <a class="underline" href="law_database.html#law-CA-0011">CA-0011</a> · AB 773 / CVC § 21101(f))</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">AB 773 authorizes cities (SFMTA, Berkeley, Oakland, Los Angeles) to implement permanent Slow Streets with traffic-calming signage and diverters.</p>
+          </li>
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">3. Complete Streets, Circulation Elements &amp; SB 743 VMT (<a class="underline" href="law_database.html#law-CA-0009">CA-0009</a> · <a class="underline" href="law_database.html#law-CA-0014">CA-0014</a> · <a class="underline" href="law_database.html#law-CA-0032">CA-0032</a>)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Gov. Code § 65302(b) (AB 1358), SB 960, and Public Resources Code § 21099 (SB 743) govern municipal circulation plans, bike boulevards, and VMT-based corridor mitigation.</p>
+          </li>
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">4. Commercial Truck Routes &amp; Hazmat Corridors (<a class="underline" href="law_database.html#law-CA-0002">CA-0002</a> · <a class="underline" href="law_database.html#law-CA-0028">CA-0028</a> · <a class="underline" href="law_database.html#law-CA-0030">CA-0030</a> · CVC §§ 35701, 35712, 31303)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Municipalities and counties may restrict heavy commercial vehicles from residential streets by ordinance when alternate arterial truck routes remain open.</p>
+          </li>
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">5. Automated Speed Pilots, AV Permits &amp; Public Records (<a class="underline" href="law_database.html#law-CA-0007">CA-0007</a> · <a class="underline" href="law_database.html#law-CA-0020">CA-0020</a> · <a class="underline" href="law_database.html#law-CA-0045">CA-0045</a>)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">AB 645 / SB 1297 authorize corridor speed-camera pilots, 13 CCR § 227 governs autonomous vehicle permits, and the CPRA (Gov. Code § 7920) governs agency-platform data agreements.</p>
+          </li>
+          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
+            <div class="font-semibold text-white text-[11px] mb-0.5">6. AB 2015 Statewide Third-Party Routing App Study (<a class="underline" href="law_database.html#law-CA-0001">CA-0001</a> · Cal. Sts. &amp; Hy. Code § 155.8)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Directs Caltrans, in consultation with regional and local agencies, to study third-party navigation app diversion, congestion, and safety impacts on highways and local roads.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-2 mb-3">
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-wide">Remaining Statutory Gaps in California</span>
+          <span class="text-[10px] font-mono text-amber-500/80">Policy Citations</span>
+        </div>
+        <ul id="ca-gaps-list" class="space-y-3 text-xs text-slate-300"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER CONTROLS & SEARCH BAR -->
+  <div id="table-filter-section" class="max-w-7xl mx-auto mb-4 bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-3">
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2" id="relationship-tabs">
+        <button type="button" data-rel-tab="" onclick="switchFilterTab('')" id="tab-all" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm transition">
+          All Measures (260)
+        </button>
+        <button type="button" data-rel-tab="Directly Tied" onclick="switchFilterTab('Directly Tied')" id="tab-tied" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span id="tab-tied-lbl">Directly Tied (46)</span>
+        </button>
+        <button type="button" data-rel-tab="Potentially Associated" onclick="switchFilterTab('Potentially Associated')" id="tab-assoc" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+          <span id="tab-assoc-lbl">Potentially Associated (108)</span>
+        </button>
+        <button type="button" data-rel-tab="Unaddressed Gap" onclick="switchFilterTab('Unaddressed Gap')" id="tab-gap" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span id="tab-gap-lbl">Unaddressed Gaps (106)</span>
+        </button>
+        <button type="button" data-rel-tab="California" onclick="switchFilterTab('California')" id="tab-ca" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-cyan-800/80 text-cyan-300 hover:text-white transition flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+          <span id="tab-ca-lbl">California Focus (54)</span>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="tier-filter" aria-label="Filter by Three-Tier legal classification" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500">
+          <option value="">All Legal Tiers</option>
+          <option value="tier1">Tier 1: Direct Mandates</option>
+          <option value="tier2">Tier 2: Indirect Traffic Controls</option>
+          <option value="tier3">Tier 3: Connected Legal Frameworks</option>
+          <option value="void">Legal Void (Unaddressed Gap)</option>
+        </select>
+        <input id="cross-search" type="search" placeholder="Search measure, law ID (CA-0001), city, statute..." class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-blue-500 w-full sm:w-64" />
+        <button type="button" id="cross-reset-btn" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:text-white transition">Reset</button>
+      </div>
+    </div>
+
+    <div id="theme-filter-bar" class="hidden items-center justify-between bg-amber-950/40 border border-amber-900/60 px-3 py-2 rounded-lg text-xs text-amber-200">
+      <span id="theme-filter-label" class="font-medium">Filtered by theme…</span>
+      <button type="button" onclick="clearThemeFilter()" class="text-amber-400 hover:text-white font-bold text-xs underline">Clear Theme Filter</button>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 pt-2 border-t border-slate-800/80">
+      <span id="cross-count" role="status">Showing 260 synthesized Policy measures</span>
+      <span id="cw-download-links" class="text-[11px] text-slate-500">
+        <a class="text-blue-300 underline font-medium" href="data/policy_to_law_crosswalk.csv">Download Policy ↔ Law CSV (260)</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- STREAMLINED HIGH-SIGNAL TABLE -->
+  <main class="max-w-7xl mx-auto overflow-x-auto border border-slate-800 rounded-xl bg-slate-950 shadow-2xl mb-12">
+    <table class="w-full text-left text-xs">
+      <thead class="bg-slate-900 text-slate-400 uppercase font-medium border-b border-slate-800">
+        <tr>
+          <th class="py-3 px-3.5 min-w-[270px]">Measure / News Record &amp; Jurisdiction</th>
+          <th class="py-3 px-3.5 whitespace-nowrap">Legal Relationship</th>
+          <th class="py-3 px-3.5 min-w-[250px]">Governing Law &amp; Tier</th>
+          <th class="py-3 px-3.5 min-w-[390px]">Empirical Summary &amp; Geo-Fenced Legal Synthesis</th>
+          <th class="py-3 px-3.5 whitespace-nowrap">Verification &amp; Code</th>
+        </tr>
+      </thead>
+      <tbody id="cross-tbody" class="divide-y divide-slate-800/80"></tbody>
+    </table>
+  </main>
+
+</body>
+</html>

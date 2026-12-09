@@ -1,0 +1,83 @@
+{
+  "PC_TRIAL_50_10": {
+    "canonical_location": "Belgrade, MT",
+    "sublocal_site": "",
+    "geo_scope": "local",
+    "override_note": "Corrected Codex state typo ('Belgrade, ME') to Belgrade, MT per State of Montana FY24 DMO Plan (commerce.mt.gov)."
+  },
+  "PC_TRIAL_50_04": {
+    "canonical_location": "Blacksburg, VA",
+    "sublocal_site": "Virginia Tech university-town test area",
+    "geo_scope": "local",
+    "override_note": "Resolved 'University-town test site' from VTTI CATM-2023-R1-VTTI final report (Blacksburg, VA)."
+  },
+  "PC_TRIAL_50_11": {
+    "canonical_location": "Milton, MA",
+    "sublocal_site": "Randolph Avenue (Route 28) corridor",
+    "geo_scope": "local",
+    "override_note": "Resolved 'Study area; verify jurisdiction' from MassDOT Route 28 Milton memo."
+  },
+  "PC_TRIAL_50_21": {
+    "canonical_location": "Newport Beach, CA",
+    "sublocal_site": "",
+    "geo_scope": "local",
+    "override_note": "Resolved 'Jurisdiction to verify from cover' from City of Newport Beach Circulation Element Policy CE 6.1.6."
+  },
+  "PC_TRIAL_50_23": {
+    "canonical_location": "Fairfax County, VA",
+    "sublocal_site": "",
+    "geo_scope": "county_regional",
+    "override_note": "Resolved 'County jurisdiction to verify' from Fairfax County Board of Supervisors Summary (July 31, 2018)."
+  },
+  "PC_TRIAL_50_30": {
+    "canonical_location": "Hayward, CA",
+    "sublocal_site": "Downtown Specific Plan area",
+    "geo_scope": "local",
+    "override_note": "Resolved 'Plan area; jurisdiction to verify' from City of Hayward Downtown Specific Plan."
+  },
+  "PC_CAND_20261201_87": {
+    "canonical_location": "Vermont",
+    "sublocal_site": "",
+    "geo_scope": "state",
+    "override_note": "Resolved 'United States; individual routes to verify' from N-CATT/ODOT white paper pp. 19-21 (Vermont Google Maps Continuous Stops deployment)."
+  },
+  "PC_CAND_20261201_96": {
+    "canonical_location": "Portland, OR",
+    "sublocal_site": "",
+    "geo_scope": "local",
+    "override_note": "Resolved blank location from City of Portland 2019 Public Involvement Summary Report."
+  },
+  "PC_CAND_20261201_112": {
+    "canonical_location": "New York",
+    "sublocal_site": "I-684 / I-84 corridor (Hudson Valley)",
+    "geo_scope": "state",
+    "override_note": "Resolved 'I-684/I-84 corridor' from New York State Assembly corridor study."
+  },
+  "PC_CAND_20261201_07": {
+    "canonical_location": "United States",
+    "sublocal_site": "U.S. freight and passenger rail grade crossings",
+    "geo_scope": "national",
+    "override_note": "Normalized U.S. nationwide Waze rail grade-crossing proximity alerts per FTA Report 0216."
+  },
+  "PC_CAND_20261201_20": {
+    "canonical_location": "Minneapolis–St. Paul, MN",
+    "sublocal_site": "Twin Cities metropolitan area",
+    "geo_scope": "county_regional",
+    "override_note": "Standardized Twin Cities metro label to 'Minneapolis–St. Paul, MN'."
+  },
+  "PC_TRIAL_50_17": {
+    "canonical_location": "Berkeley, CA",
+    "sublocal_site": "Designated bike routes / Bicycle Boulevards",
+    "multi_city_locations": "Berkeley, CA; Alameda County, CA",
+    "geo_scope": "local",
+    "duplicate_cluster_id": "DUP_BERKELEY_BIKE_20231114",
+    "override_note": "Standardized primary jurisdiction to 'Berkeley, CA' (with Alameda County ACTC recommendation noted in multi_city_locations); paired duplicate packet with PC_CAND_20261201_60."
+  },
+  "PC_CAND_20261201_60": {
+    "canonical_location": "Berkeley, CA",
+    "sublocal_site": "Designated bike boulevards",
+    "geo_scope": "local",
+    "duplicate_cluster_id": "DUP_BERKELEY_BIKE_20231114",
+    "override_note": "Paired duplicate November 14, 2023 Berkeley City Council packet manifestation with PC_TRIAL_50_17."
+  }
+}

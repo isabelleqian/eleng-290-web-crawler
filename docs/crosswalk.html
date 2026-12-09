@@ -3,19 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>News ↔ Law Crosswalk · Empirical to Legal Synthesis</title>
+  <title>News &amp; Policy ↔ Law Crosswalk · ELENG 290</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <link rel="stylesheet" href="editorial.css?v=20261118-4">
+  <script src="data/news_site_bundle.js?v=20261208-4" defer></script>
+  <script src="data/policy_site_bundle.js?v=20261208-4" defer></script>
+  <script src="crosswalk_app.js?v=20261208-4" defer></script>
 </head>
-<body class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
+<body data-default-corpus="all" class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
 
   <!-- UNIFIED NAVIGATION HEADER -->
   <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
     <div>
-      <p class="text-xs uppercase tracking-wide text-blue-400 font-semibold">ELENG 290 · Centralized Research Framework</p>
-      <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">News ↔ Law Crosswalk</h1>
-      <p class="text-sm text-slate-400 mt-2 max-w-3xl">
-        Synthesized crosswalk connecting <strong class="text-white">298 verified empirical news incidents</strong> to governing statutory mechanisms and appellate precedents. Highlights <strong class="text-emerald-400">38 Directly Tied</strong> instruments, <strong class="text-blue-400">132 Potentially Associated</strong> enabling powers, and <strong class="text-amber-400">130 Unaddressed Legal Gaps</strong> across vehicular routing.
+      <p class="text-xs uppercase tracking-wide text-blue-400 font-semibold">ELENG 290 · Geo-Fenced Empirical-to-Legal Synthesis</p>
+      <h1 id="cw-page-heading" class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Unified News &amp; Policy ↔ Law Crosswalk</h1>
+      <p id="cw-page-subtitle" class="text-sm text-slate-400 mt-2 max-w-3xl">
+        Combined legal crosswalk across <strong>260 dual-audited Policy measure instances (◆)</strong> and <strong>298 verified News incidents (●)</strong> connected to the 3,832-record U.S. Law Database under the Three-Tier legal architecture.
       </p>
     </div>
     <nav aria-label="Site navigation" class="site-navigation">
@@ -27,949 +30,191 @@
     </nav>
   </header>
 
-  <!-- KPI SUMMARY METRICS -->
-  <section class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-6">
-    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 cursor-pointer hover:border-slate-500 transition" onclick="switchFilterTab('', true)" title="All 298 verified empirical incidents in the research corpus. Click to reset filters and view full table.">
-      <div class="text-[11px] text-slate-400 uppercase font-semibold">Total Verified News</div>
-      <div class="text-2xl font-bold text-white mt-1">298</div>
-      <div class="text-[10px] text-slate-500 mt-0.5">Filtered empirical corpus</div>
+  <!-- CORPUS SWITCHER BAR (ALL / NEWS / POLICY) -->
+  <section class="max-w-7xl mx-auto mb-5 bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+    <div>
+      <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Crosswalk Corpus Switcher</div>
+      <p class="text-xs text-slate-400 mt-0.5">Switch between combined records, <strong>News ↔ Law</strong> (298 articles), or <strong>Policy ↔ Law</strong> (260 dual-audited measure instances geo-fenced to <code>U.S. Law Database</code> provisions).</p>
     </div>
-    <div class="bg-slate-900/90 border border-emerald-900/60 rounded-xl p-3.5 cursor-pointer hover:border-emerald-500 transition" onclick="switchFilterTab('Directly Tied', true)">
-      <div class="text-[11px] text-emerald-400 uppercase font-semibold">1. Directly Tied</div>
-      <div class="text-2xl font-bold text-emerald-300 mt-1">38</div>
-      <div class="text-[10px] text-emerald-500/80 mt-0.5">Statute / ruling cited</div>
-    </div>
-    <div class="bg-slate-900/90 border border-blue-900/60 rounded-xl p-3.5 cursor-pointer hover:border-blue-500 transition" onclick="switchFilterTab('Potentially Associated', true)">
-      <div class="text-[11px] text-blue-400 uppercase font-semibold">2. Potentially Associated</div>
-      <div class="text-2xl font-bold text-blue-300 mt-1">132</div>
-      <div class="text-[10px] text-blue-500/80 mt-0.5">Data pacts & enabling powers</div>
-    </div>
-    <div class="bg-slate-900/90 border border-amber-900/60 rounded-xl p-3.5 cursor-pointer hover:border-amber-500 transition" onclick="switchFilterTab('Unaddressed Gap', true)">
-      <div class="text-[11px] text-amber-400 uppercase font-semibold">3. Unaddressed Gaps</div>
-      <div class="text-2xl font-bold text-amber-300 mt-1">121</div>
-      <div class="text-[10px] text-amber-500/80 mt-0.5">No legal remedy exists</div>
-    </div>
-    <div class="bg-slate-900/90 border border-cyan-900/60 rounded-xl p-3.5 cursor-pointer hover:border-cyan-500 transition" onclick="switchFilterTab('California', true)">
-      <div class="text-[11px] text-cyan-400 uppercase font-semibold">California Focus</div>
-      <div class="text-2xl font-bold text-cyan-300 mt-1">54</div>
-      <div class="text-[10px] text-cyan-500/80 mt-0.5">AB 2015, LA, SF, Caltrans</div>
-    </div>
-    <div class="bg-slate-900/90 border border-purple-900/60 rounded-xl p-3.5">
-      <div class="text-[11px] text-purple-400 uppercase font-semibold">Tier 1: Direct App Law</div>
-      <div class="text-2xl font-bold text-purple-300 mt-1">11</div>
-      <div class="text-[10px] text-purple-500/80 mt-0.5">Direct app mandates (1.1–1.5)</div>
+    <div class="inline-flex flex-wrap items-center gap-1.5 bg-slate-950 p-1.5 rounded-xl border border-slate-800 text-xs" role="group" aria-label="Select crosswalk corpus">
+      <button type="button" id="cw-btn-all" onclick="setCrosswalkCorpus('all')" class="px-3 py-1.5 rounded-lg font-semibold bg-blue-600 text-white shadow-sm transition flex items-center gap-1.5">
+        <span>● + ◆</span> <span id="cw-lbl-all">All (558)</span>
+      </button>
+      <button type="button" id="cw-btn-news" onclick="setCrosswalkCorpus('news')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
+        <span>●</span> <span id="cw-lbl-news">News ↔ Law (298)</span>
+      </button>
+      <button type="button" id="cw-btn-policy" onclick="setCrosswalkCorpus('policy')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
+        <span>◆</span> <span id="cw-lbl-policy">Policy ↔ Law (260)</span>
+      </button>
     </div>
   </section>
 
-  <!-- ========================================================================= -->
-  <!-- TOP SECTION 1: THEMATIC BREAKDOWN OF LEGAL GAPS (CHART & ANALYSIS) -->
-  <!-- ========================================================================= -->
+  <!-- KPI SUMMARY METRICS -->
+  <section class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-6">
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 cursor-pointer hover:border-slate-500 transition" onclick="switchFilterTab('', true)">
+      <div id="kpi-total-title" class="text-[11px] text-slate-400 uppercase font-semibold">Combined Records</div>
+      <div id="kpi-total-val" class="text-2xl font-bold text-white mt-1">558</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Click to view all rows</div>
+    </div>
+    <div class="bg-slate-900/90 border border-emerald-900/60 rounded-xl p-3.5 cursor-pointer hover:border-emerald-500 transition" onclick="switchFilterTab('Directly Tied', true)">
+      <div class="text-[11px] text-emerald-400 uppercase font-semibold">1. Directly Tied</div>
+      <div id="kpi-tied-val" class="text-2xl font-bold text-emerald-300 mt-1">84</div>
+      <div class="text-[10px] text-emerald-500/80 mt-0.5">Express statute / traffic rule</div>
+    </div>
+    <div class="bg-slate-900/90 border border-blue-900/60 rounded-xl p-3.5 cursor-pointer hover:border-blue-500 transition" onclick="switchFilterTab('Potentially Associated', true)">
+      <div class="text-[11px] text-blue-400 uppercase font-semibold">2. Potentially Associated</div>
+      <div id="kpi-assoc-val" class="text-2xl font-bold text-blue-300 mt-1">238</div>
+      <div class="text-[10px] text-blue-500/80 mt-0.5">Planning, feeds &amp; enabling law</div>
+    </div>
+    <div class="bg-slate-900/90 border border-amber-900/60 rounded-xl p-3.5 cursor-pointer hover:border-amber-500 transition" onclick="switchFilterTab('Unaddressed Gap', true)">
+      <div class="text-[11px] text-amber-400 uppercase font-semibold">3. Unaddressed Gaps</div>
+      <div id="kpi-gap-val" class="text-2xl font-bold text-amber-300 mt-1">236</div>
+      <div class="text-[10px] text-amber-500/80 mt-0.5">Statutory void / preemption</div>
+    </div>
+    <div class="bg-slate-900/90 border border-cyan-900/60 rounded-xl p-3.5 cursor-pointer hover:border-cyan-500 transition" onclick="switchFilterTab('California', true)">
+      <div class="text-[11px] text-cyan-400 uppercase font-semibold">California Focus</div>
+      <div id="kpi-ca-val" class="text-2xl font-bold text-cyan-300 mt-1">110</div>
+      <div class="text-[10px] text-cyan-500/80 mt-0.5">AB 2015, CVC &amp; CA cities</div>
+    </div>
+    <a href="law_database.html" class="bg-slate-900/90 border border-purple-900/60 rounded-xl p-3.5 block hover:border-purple-500 transition no-underline">
+      <div class="text-[11px] text-purple-400 uppercase font-semibold">Linked Law DB IDs</div>
+      <div id="kpi-lawdb-val" class="text-2xl font-bold text-purple-300 mt-1">248</div>
+      <div class="text-[10px] text-purple-500/80 mt-0.5">Distinct codified provisions ↗</div>
+    </a>
+  </section>
+
+  <!-- TOP SECTION 1: DYNAMIC THEMATIC BREAKDOWN OF LEGAL GAPS -->
   <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-amber-900/40 rounded-2xl p-5 shadow-2xl">
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-800 pb-4 mb-4">
       <div>
         <div class="flex items-center gap-2">
           <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-amber-950 text-amber-300 border border-amber-800/80">Empirical Legal Analysis</span>
-          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">Legal Gaps Present in Vehicular Routing (Categorized by Themes)</h2>
+          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">Legal Gaps in Vehicular Routing Governance (Themes 1–6)</h2>
         </div>
-        <p class="text-xs text-slate-400 mt-1">
-          Synthesis of <strong>121 empirical incidents</strong> revealing fundamental voids in current federal, state, and municipal statutory frameworks.
+        <p id="gap-section-subtitle" class="text-xs text-slate-400 mt-1">
+          Synthesis of empirical measures and incidents revealing structural voids across federal, state, and local law.
         </p>
       </div>
-      <button onclick="switchFilterTab('Unaddressed Gap', true)" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto flex items-center gap-1.5"><span>⚡</span> View All 121 Gap Incidents</button>
+      <button type="button" id="gap-view-all-btn" onclick="switchFilterTab('Unaddressed Gap', true)" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto">
+        View All Gap Records
+      </button>
     </div>
 
-    <!-- THEMATIC CARDS GRID -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
-      <!-- Theme 2: Voluntary MOUs vs Enforceable Algorithmic Control -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">Voluntary Pacts vs. Enforceability</span>
-            <span class="text-xs font-mono font-bold text-slate-400">100 records (82.6%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 82.8%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Municipalities enter Waze Connected Citizens / W4C bilateral data pacts, but platforms retain unilateral control over cost-weight routing graphs. Cities possess <em>zero statutory leverage</em> to compel mapping engines to de-prioritize residential streets.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> Municipal contract power cannot bind platform software design absent express state enabling statutes.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-004</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.waze.com/discuss/t/waze-connected-citizens-program/102835" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze Connected Citizens Program
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Waze Discuss (United States (Multi-City))</span>
-      <span>•</span>
-      <span>2014-12-08</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-004')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-026</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.waze.com/discuss/t/feature-request-blacklist-areas-roads/399185" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Feature Request: Blacklist Areas / Roads
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Waze Discuss (United States)</span>
-      <span>•</span>
-      <span>2026-02-13</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-026')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-054</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://beverlypress.com/2015/04/mayor-garcetti-announces-city-deal-with-waze-app/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Mayor Garcetti Announces City Deal with Waze App
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Beverly Press / States News Service (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2015-04-23</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-054')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 2 · Waze CCP / W4C</span>
-          <button onclick="filterByTheme('Theme 2:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (101) &rarr;
-          </button>
-        </div>
-      </div>
-
-      <!-- Theme 1: First Amendment & Police Crowdsourcing -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">First Amendment & Police Alerts</span>
-            <span class="text-xs font-mono font-bold text-slate-400">11 records (9.1%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 9.0%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Law enforcement agencies demand removal of crowdsourced speed-trap and DUI checkpoint pins, citing officer safety. Courts and platforms rely on First Amendment protection of public roadway observation.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> First Amendment protects crowdsourced speech reporting publicly visible police presence on public roads.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-114</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.techdirt.com/articles/20190207/11221541552/nypd-sends-letter-to-google-demanding-it-remove-cop-checkpoint-notifications-google-maps.shtml" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      NYPD Sends Letter To Google Demanding It Remove Cop Checkpoint Notifications From Google Maps
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Techdirt (New York, NY)</span>
-      <span>•</span>
-      <span>2019-02-08</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-114')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-099</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.washingtonpost.com/technology/2019/10/22/google-maps-now-helps-iphone-users-avoid-speed-traps/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Google Maps now shows speed traps, draws police ire
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>The Washington Post / The Spokesman-Review (Spokane, WA)</span>
-      <span>•</span>
-      <span>2019-10-23</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-099')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-098</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.techdirt.com/articles/20150423/09515630772/waze-la-cops-bury-hatchet-figure-out-way-to-cooperatively-help-people.shtml" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze, LA Cops Bury The Hatchet, Figure Out A Way To Cooperatively Help People
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Techdirt (California)</span>
-      <span>•</span>
-      <span>2015-04-29</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-098')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 1 · NYPD / LAPD</span>
-          <button onclick="filterByTheme('Theme 1:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (11) &rarr;
-          </button>
-        </div>
-      </div>
-
-      <!-- Theme 4: Municipal Extraterritoriality & State Preemption -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">Municipal Spillover & Preemption</span>
-            <span class="text-xs font-mono font-bold text-slate-400">5 records (4.1%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 4.1%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Individual neighborhoods and towns face regional commuter cut-through spillover, but state preemption doctrines bar local governments from discriminating against non-residents or compelling app delisting.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> State vehicle-code preemption prevents unilateral municipal street bans or extraterritorial routing mandates.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-046</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.sunjournal.com/2025/12/02/google-maps-shortcut-to-turnpike-causing-headaches-on-turners-county-road/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Google maps shortcut to turnpike causing headaches on Turner&#x27;s County Road
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Sunjournal.com (Maine)</span>
-      <span>•</span>
-      <span>2025-12-02</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-046')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-125</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://web.archive.org/web/20160606080522/https://www.washingtonpost.com/local/traffic-weary-homeowners-and-waze-are-at-war-again-guess-whos-winning/2016/06/05/c466df46-299d-11e6-b989-4e5479715b54_story.html" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Traffic-Weary Homeowners and Waze Are at War, Again
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>The Washington Post / Chicago Daily Herald (Atlanta, GA)</span>
-      <span>•</span>
-      <span>2016-06-12</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-125')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 4 · Spillover & Preemption</span>
-          <button onclick="filterByTheme('Theme 4:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (5) &rarr;
-          </button>
-        </div>
-      </div>
-
-      <!-- Theme 3: Algorithmic Manipulation & Phantom Congestion -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">Algorithmic Spoofing & Manipulation</span>
-            <span class="text-xs font-mono font-bold text-slate-400">2 records (1.7%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 1.6%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Residents and artists spoof phantom traffic jams (e.g., 99 phones in a wagon or coordinated fake crash reports) to force routing engines to divert commuters off neighborhood streets.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> No federal or state traffic statute clearly governs non-destructive crowdsourced routing manipulation.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-133</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.washingtonpost.com/technology/2020/02/04/google-maps-simon-weckert/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      A man walked down a street with 99 phones in a wagon. Google Maps thought it was a traffic jam.
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>The Washington Post / Chicago Daily Herald (Maryland)</span>
-      <span>•</span>
-      <span>2020-02-09</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-133')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-135</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.androidheadlines.com/2014/12/local-residents-la-reporting-fake-traffic-accidents-attempt-reroute-waze-drivers.html" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Local Residents In LA Reporting Fake Traffic Accidents In Attempt To Reroute Waze Drivers
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Android Headlines (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2014-12-15</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-135')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 3 · Fake Jams</span>
-          <button onclick="filterByTheme('Theme 3:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (2) &rarr;
-          </button>
-        </div>
-      </div>
-
-      <!-- Theme 5: Platform Tort Liability Void & CDA 230 Shield -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">Tort Liability Void & CDA 230</span>
-            <span class="text-xs font-mono font-bold text-slate-400">2 records (1.7%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 1.6%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Routing onto 32% grade hill climbs (Baxter St) or hazardous detours leads to crashes and lawsuits. Common-law negligence imposes <em>no duty of care</em> on mapping services for public traffic, shielded by CDA § 230.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> Communications Decency Act § 230(c)(1) & lack of duty/privity between platforms and injured drivers or residents.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-216</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.cbsnews.com/news/los-angeles-baxter-street-accidents-waze-traffic/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Baxter Street in Los Angeles Plagued by Accidents Due to Navigation Apps
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>CBS News (California)</span>
-      <span>•</span>
-      <span>2018-04-06</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-216')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-284</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.techdirt.com/2010/06/01/woman-sues-google-after-she-follows-google-maps-directions-and-gets-hit-by-a-car/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Woman Sues Google After She Follows Google Maps Directions And Gets Hit By A Car
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Techdirt (Utah)</span>
-      <span>•</span>
-      <span>2010-06-01</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-284')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 5 · Nuisance & Safety</span>
-          <button onclick="filterByTheme('Theme 5:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (2) &rarr;
-          </button>
-        </div>
-      </div>
-
-      <!-- Theme 6: Commercial Freight Routing & FAAAA Preemption -->
-      <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between hover:border-amber-700/60 transition group">
-        <div>
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-amber-300 uppercase tracking-wide">Commercial Freight & Preemption</span>
-            <span class="text-xs font-mono font-bold text-slate-400">1 record (0.8%)</span>
-          </div>
-          <div class="w-full bg-slate-800 h-1.5 rounded-full mt-2 overflow-hidden">
-            <div class="bg-amber-500 h-full rounded-full" style="width: 0.8%"></div>
-          </div>
-          <p class="text-[11px] text-slate-300 mt-3 leading-relaxed">
-            <strong class="text-white">Legal Barrier:</strong> Consumer GPS apps route commercial buses and heavy trucks onto narrow local roads lacking clearance data, while FAAAA preemption (49 U.S.C. § 14501(c)) limits state/local regulation of motor-carrier routing.
-          </p>
-          <div class="mt-2 text-[10px] text-slate-400 bg-slate-900/80 p-2 rounded border border-slate-800/60">
-            <strong>Key Doctrine:</strong> Federal Aviation Administration Authorization Act (FAAAA) & Commerce Clause limits on local carrier bans.
-          </div>
-          <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-            <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-              <span class="flex items-center gap-1"><span>📑</span> Key Empirical Records:</span>
-              <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-            </div>
-            <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-051</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://kentdispatch.org/new-milford-kent-to-cooperate-to-stop-buses-on-south-kent-road/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      New Milford, Kent to Ban Commercial Buses from Driving on South Kent Road
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Republican-American (Connecticut)</span>
-      <span>•</span>
-      <span>2025-06-30</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-051')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-3.5 pt-2 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[10px] text-slate-500 font-mono">Theme 6 · Trucks & Preemption</span>
-          <button onclick="filterByTheme('Theme 6:')" class="text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            Filter All (1) &rarr;
-          </button>
-        </div>
-      </div>
-    </div>
+    <div id="gap-themes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
   </section>
 
-  <!-- ========================================================================= -->
-  <!-- TOP SECTION 2: CALIFORNIA DEEP DIVE (ANALYSIS & COMPARATIVE CHART) -->
-  <!-- ========================================================================= -->
+  <!-- TOP SECTION 2: CALIFORNIA AB 2015 DEEP DIVE -->
   <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-cyan-900/40 rounded-2xl p-5 shadow-2xl">
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-800 pb-4 mb-4">
       <div>
         <div class="flex items-center gap-2">
           <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-cyan-950 text-cyan-300 border border-cyan-800/80">California Deep Dive</span>
-          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">Remaining Legal Gaps in California (AB 2015 Empirical News Synthesis)</h2>
+          <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">California Statutory Authorities vs. Remaining AB 2015 Legal Gaps</h2>
         </div>
-        <p class="text-xs text-slate-400 mt-1">
-          Detailed legal synthesis of <strong>54 California news records</strong> (Los Angeles Council Files 14-1741 & 11-2130, Baxter Street, LAPD, San Francisco SFMTA, and Caltrans) against the California Vehicle Code and appellate precedent.
+        <p id="ca-section-subtitle" class="text-xs text-slate-400 mt-1">
+          Geo-fenced synthesis of California records against the California Vehicle Code and AB 2015 (Cal. Sts. &amp; Hy. Code § 155.8).
         </p>
       </div>
-      <button onclick="switchFilterTab('California', true)" class="px-3.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto flex items-center gap-1.5"><span>🌴</span> View All 54 California Incidents</button>
+      <button type="button" id="ca-view-all-btn" onclick="switchFilterTab('California', true)" class="px-3.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto">
+        View All California Records
+      </button>
     </div>
 
-    <!-- SIDE-BY-SIDE COMPARATIVE MATRIX CHART -->
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-
-      <!-- Left: What California Law Authorizes -->
+      <!-- Left: What California Law Authorizes (with direct clickable Law DB links!) -->
       <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
         <div class="flex items-center justify-between border-b border-slate-800 pb-2 mb-3">
-          <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide flex items-center gap-1.5">
-            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            What California Law Authorizes (Existing Police Powers)
-          </span>
-          <span class="text-[10px] font-mono text-slate-500">Enacted Baseline</span>
+          <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">What California Law Authorizes (Codified Baseline)</span>
+          <span class="text-[10px] font-mono text-slate-500">Tier 2 &amp; Tier 3 Powers</span>
         </div>
         <ul class="space-y-3 text-xs text-slate-300">
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">1. Peak-Hour Turn Bans (Cal. Veh. Code § 21101(f))</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              LADOT and Bay Area cities can legally install turn restrictions at arterial-collector intersections (e.g. Sherman Oaks, Silver Lake), <em>provided</em> they conduct mandatory, rigorous engineering and traffic surveys proving safety necessity.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">1. Turn Prohibitions &amp; Intersection Controls (<a class="underline" href="law_database.html#law-CA-0003">CA-0003</a> · <a class="underline" href="law_database.html#law-CA-0022">CA-0022</a> · CVC §§ 22101, 22113)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Cities may install peak-hour turn restrictions by ordinance and official signage when supported by traffic engineering surveys (e.g., LADOT Silver Lake / Sherman Oaks).</p>
           </li>
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">2. Permanent "Slow Streets" Designation (AB 773 / CVC § 21101)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              Enacted legislation (AB 773) authorizes SFMTA, Oakland, and LA to designate permanent residential slow streets prioritizing pedestrians and cyclists without declaring an emergency.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">2. Permanent Slow Streets &amp; Local Closures (<a class="underline" href="law_database.html#law-CA-0006">CA-0006</a> · <a class="underline" href="law_database.html#law-CA-0011">CA-0011</a> · AB 773 / CVC § 21101(f))</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">AB 773 authorizes cities (SFMTA, Berkeley, Oakland, Los Angeles) to implement permanent Slow Streets with traffic-calming signage and diverters after safety/outreach determinations.</p>
           </li>
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">3. Mounted Hands-Free Device Exception (CVC §§ 23123 & 23123.5)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              California explicitly protects vehicular navigation by exempting dashboard-mounted, voice-operated smartphone GPS usage from distracted driving prohibitions.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">3. Complete Streets, Circulation Elements &amp; SB 743 VMT (<a class="underline" href="law_database.html#law-CA-0009">CA-0009</a> · <a class="underline" href="law_database.html#law-CA-0014">CA-0014</a> · <a class="underline" href="law_database.html#law-CA-0032">CA-0032</a>)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Gov. Code § 65302(b) (AB 1358), SB 960, and Public Resources Code § 21099 (SB 743) govern municipal circulation plans, bike boulevards, and VMT-based corridor mitigation.</p>
           </li>
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">4. TNC Dispatch & Telemetry Regulation (Cal. Pub. Util. Code §§ 5430–5450)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              CPUC exercises direct statewide regulatory jurisdiction over rideshare fleets (Uber/Lyft), but its jurisdiction does not extend to private passenger vehicular navigation platforms like Google Maps or Apple Maps.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">4. Commercial Truck Routes &amp; Hazmat Corridors (<a class="underline" href="law_database.html#law-CA-0002">CA-0002</a> · <a class="underline" href="law_database.html#law-CA-0028">CA-0028</a> · <a class="underline" href="law_database.html#law-CA-0030">CA-0030</a> · CVC §§ 35701, 35712, 31303)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Municipalities and counties may restrict heavy commercial vehicles from residential streets by ordinance when alternate arterial truck routes remain open.</p>
           </li>
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">5. Truck Routes, Hazmat Corridors & Caltrans Permits (CVC §§ 35701, 35712, 31303; 21 CCR § 1411.1+)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              Cities and counties can prohibit heavy commercial vehicles from residential streets, mandate designated hazmat highways, and require Caltrans oversize/overweight trip permits.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">5. Automated Speed Pilots, AV Permits &amp; Public Records (<a class="underline" href="law_database.html#law-CA-0007">CA-0007</a> · <a class="underline" href="law_database.html#law-CA-0020">CA-0020</a> · <a class="underline" href="law_database.html#law-CA-0045">CA-0045</a>)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">AB 645 / SB 1297 authorize corridor speed-camera pilots, 13 CCR § 227 governs autonomous vehicle permits, and the CPRA (Gov. Code § 7920) governs agency-platform data agreements.</p>
           </li>
           <li class="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800/80">
-            <div class="font-semibold text-white text-[11px] mb-0.5">6. Autonomous Vehicle Permits & Speed Camera Pilots (13 CCR §§ 227.00–228.28; AB 645 / SB 1297)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              DMV regulates autonomous vehicle testing and public-road deployment, while enacted pilots (AB 645, SB 1297) authorize automated speed safety enforcement in designated corridors.
-            </p>
+            <div class="font-semibold text-white text-[11px] mb-0.5">6. AB 2015 Statewide Third-Party Routing App Study (<a class="underline" href="law_database.html#law-CA-0001">CA-0001</a> · Cal. Sts. &amp; Hy. Code § 155.8)</div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">Directs Caltrans, in consultation with regional and local agencies, to study third-party navigation app diversion, congestion, and safety impacts on highways and local roads.</p>
           </li>
         </ul>
       </div>
 
-      <!-- Right: Remaining Critical Legal Gaps in California -->
+      <!-- Right: Dynamic California Legal Gaps with Corpus-Aware Empirical Citations -->
       <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
         <div class="flex items-center justify-between border-b border-slate-800 pb-2 mb-3">
-          <span class="text-xs font-bold text-amber-400 uppercase tracking-wide flex items-center gap-1.5">
-            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-            Critical Unaddressed Legal Gaps Remaining in California
-          </span>
-          <span class="text-[10px] font-mono text-amber-500/80">Statutory Voids</span>
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-wide">Remaining Statutory Gaps in California</span>
+          <span class="text-[10px] font-mono text-amber-500/80">Dynamic Citations</span>
         </div>
-        <ul class="space-y-3.5 text-xs text-slate-300">
-          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-amber-900/40">
-            <div class="font-semibold text-amber-300 text-[11px] mb-0.5">GAP 1: The AB 2015 Scope Void (Study vs. Substantive Authority)</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              California AB 2015 (Buffy Wicks) directs Caltrans and CalSTA to conduct an empirical pilot study (report due Jan 1, 2028). Crucially, <em>AB 2015 grants zero rulemaking, regulatory, or enforcement powers</em> to compel mapping apps to alter routing weights or respect slow street exclusions.
-            </p>
-            <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-  <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-    <span class="flex items-center gap-1"><span>📑</span> Cited California News Articles:</span>
-    <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-  </div>
-  <div class="space-y-1.5">
-    <div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-006</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://calmatters.digitaldemocracy.org/bills/ca_202520260ab2015" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      AB 2015: Department of Transportation: third-party navigation applications: study and report.
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>CalMatters Digital Democracy</span>
-      <span>•</span>
-      <span>2026-09-14</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-006')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-007</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.yahoo.com/news/politics/articles/absurd-dem-backed-bill-could-205725514.html" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      New ‘absurd’ Dem-backed bill could make your commute longer, California Rep says
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>California Post / Yahoo News</span>
-      <span>•</span>
-      <span>2026-06-16</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-007')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-  </div>
-</div>
-          </li>
-          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-amber-900/40">
-            <div class="font-semibold text-amber-300 text-[11px] mb-0.5">GAP 2: CVC § 21101.6 & Judicial Preemption of Non-Resident Closures</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              Under CVC § 21101.6 and Supreme Court precedent (<em>Rumford v. Berkeley</em>; <em>City of Lafayette</em>), California cities are strictly preempted from installing gates or closing public streets to non-residents, preventing suburban cut-through blockades.
-            </p>
-            <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-  <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-    <span class="flex items-center gap-1"><span>📑</span> Cited California News Articles:</span>
-    <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-  </div>
-  <div class="space-y-1.5">
-    <div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-005</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://cityclerk.lacity.org/onlinedocs/2011/11-2130-S4_PC_AB_06-24-2019.pdf" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Communication from Public: Council File No. 11-2130-S4
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Los Angeles City Clerk / Silver Lake Neighborhood Council</span>
-      <span>•</span>
-      <span>2019-06-24</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-005')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-011</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.10news.com/news/national/waze-restricted-due-to-buildup-of-side-street-traffic-in-los-angeles" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze restricted due to buildup of side street traffic in Los Angeles
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>ABC 10News San Diego</span>
-      <span>•</span>
-      <span>2019-04-30</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-011')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-010</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://lamag.com/urbandevelopment/waze-los-angeles-neighborhoods" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze Hijacked L.A. in the Name of Convenience. Can Anyone Put the Genie Back in the Bottle?
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Los Angeles Magazine (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2019-08-20</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-010')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-  </div>
-</div>
-          </li>
-          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-amber-900/40">
-            <div class="font-semibold text-amber-300 text-[11px] mb-0.5">GAP 3: LAPD Police Crowdsourcing Impasse & 1st Amendment</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              LAPD Chief Charlie Beck demanded Waze disable officer-tracking features. Because citizens possess a constitutional First Amendment right to observe and crowdsource public police presence, California cannot constitutionally ban crowdsourced police alerts.
-            </p>
-            <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-  <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-    <span class="flex items-center gap-1"><span>📑</span> Cited California News Articles:</span>
-    <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-  </div>
-  <div class="space-y-1.5">
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-098</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.techdirt.com/articles/20150423/09515630772/waze-la-cops-bury-hatchet-figure-out-way-to-cooperatively-help-people.shtml" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze, LA Cops Bury The Hatchet, Figure Out A Way To Cooperatively Help People
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Techdirt (California)</span>
-      <span>•</span>
-      <span>2015-04-29</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-098')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-  </div>
-</div>
-          </li>
-          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-amber-900/40">
-            <div class="font-semibold text-amber-300 text-[11px] mb-0.5">GAP 4: Voluntary LADOT / SFMTA MOUs Lack Statutory Enforcement</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              Los Angeles Council Files 14-1741 & 11-2130 directed LADOT to negotiate data-sharing agreements to protect Baxter Street and hillside neighborhoods. Because these agreements are voluntary MOUs, platforms have no legal duty to obey city routing preferences.
-            </p>
-            <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-  <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-    <span class="flex items-center gap-1"><span>📑</span> Cited California News Articles:</span>
-    <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-  </div>
-  <div class="space-y-1.5">
-    <div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-001</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.nbclosangeles.com/news/city-council-pilot-program-to-curb-waze-traffic-on-side-streets/162349/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      City Council Approves Pilot Program to Curb Waze Traffic on Side Streets
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>NBC Los Angeles</span>
-      <span>•</span>
-      <span>2019-04-30</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-001')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-008</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://cityclerk.lacity.org/onlinedocs/2014/14-1741-S1_MOT_04-28-2015.pdf" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Transportation Motion: Council File 14-1741-S1
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Los Angeles City Clerk</span>
-      <span>•</span>
-      <span>2015-04-28</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-008')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-009</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://lamag.com/technology/waze-restrictions-program/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze Directions May Skip Certain Streets Under a New City Council Plan
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Los Angeles Magazine</span>
-      <span>•</span>
-      <span>2019-05-07</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-009')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-012</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.fox13seattle.com/news/absolute-chaos-navigation-apps-blamed-for-traffic-nightmare-on-one-of-l-a-s-steepest-streets" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      ‘Absolute chaos’: Navigation apps blamed for traffic nightmare on one of L.A.’s steepest streets
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>FOX 13 Seattle (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2018-04-05</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-012')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-098</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.techdirt.com/articles/20150423/09515630772/waze-la-cops-bury-hatchet-figure-out-way-to-cooperatively-help-people.shtml" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze, LA Cops Bury The Hatchet, Figure Out A Way To Cooperatively Help People
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Techdirt (California)</span>
-      <span>•</span>
-      <span>2015-04-29</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-098')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-  
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-054</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://beverlypress.com/2015/04/mayor-garcetti-announces-city-deal-with-waze-app/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Mayor Garcetti Announces City Deal with Waze App
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Beverly Press / States News Service (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2015-04-23</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-054')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div></div>
-</div>
-          </li>
-          <li class="bg-slate-900/80 p-2.5 rounded-lg border border-amber-900/40">
-            <div class="font-semibold text-amber-300 text-[11px] mb-0.5">GAP 5: Total Common-Law & CDA § 230 Tort Immunity</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">
-              Neither the City of LA nor homeowners can recover damages from Google/Waze for traffic accidents, rollovers on 32% slope Baxter Street, or road wear because navigation apps owe no legal duty of care for third-party traffic on public streets.
-            </p>
-            <div class="mt-3 pt-2.5 border-t border-amber-900/40">
-  <div class="text-[10px] font-bold text-amber-300 uppercase tracking-wider mb-1.5 flex items-center justify-between">
-    <span class="flex items-center gap-1"><span>📑</span> Cited California News Articles:</span>
-    <span class="text-[9px] font-normal text-slate-400">Direct news citation</span>
-  </div>
-  <div class="space-y-1.5">
-    <div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-010</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://lamag.com/urbandevelopment/waze-los-angeles-neighborhoods" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Waze Hijacked L.A. in the Name of Convenience. Can Anyone Put the Genie Back in the Bottle?
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Los Angeles Magazine</span>
-      <span>•</span>
-      <span>2019-08-20</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-010')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-012</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.fox13seattle.com/news/absolute-chaos-navigation-apps-blamed-for-traffic-nightmare-on-one-of-l-a-s-steepest-streets" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      ‘Absolute chaos’: Navigation apps blamed for traffic nightmare on one of L.A.’s steepest streets
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>FOX 13 Seattle</span>
-      <span>•</span>
-      <span>2018-04-05</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-012')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-216</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.cbsnews.com/news/los-angeles-baxter-street-accidents-waze-traffic/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Baxter Street in Los Angeles Plagued by Accidents Due to Navigation Apps
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>CBS News (California)</span>
-      <span>•</span>
-      <span>2018-04-06</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-216')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-<div class="flex items-start gap-1.5 text-[11px] bg-slate-950/80 p-2 rounded-lg border border-slate-800/80 hover:border-blue-500/60 transition group/cite">
-  <span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950 text-blue-300 border border-blue-800/80 shrink-0">N-135</span>
-  <div class="min-w-0 flex-1">
-    <a href="https://www.androidheadlines.com/2014/12/local-residents-la-reporting-fake-traffic-accidents-attempt-reroute-waze-drivers.html" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-200 hover:text-blue-300 transition line-clamp-1 underline underline-offset-2 decoration-slate-700">
-      Local Residents In LA Reporting Fake Traffic Accidents In Attempt To Reroute Waze Drivers
-    </a>
-    <div class="text-[9px] text-slate-400 flex flex-wrap items-center gap-1.5 mt-0.5">
-      <span>Android Headlines (Los Angeles, CA)</span>
-      <span>•</span>
-      <span>2014-12-15</span>
-      <span>•</span>
-      <button onclick="highlightRecord('N-135')" class="text-blue-400 hover:text-blue-300 hover:underline font-semibold">
-        Highlight in Table &darr;
-      </button>
-    </div>
-  </div>
-</div>
-  </div>
-</div>
-          </li>
-        </ul>
+        <ul id="ca-gaps-list" class="space-y-3 text-xs text-slate-300"></ul>
       </div>
-
     </div>
   </section>
 
-  <!-- ========================================================================= -->
-  <!-- TAB CONTROLS & SEARCH BAR -->
-  <!-- ========================================================================= -->
+  <!-- FILTER CONTROLS & SEARCH BAR -->
   <div id="table-filter-section" class="max-w-7xl mx-auto mb-4 bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-3">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
       <div class="flex flex-wrap items-center gap-2" id="relationship-tabs">
-        <button onclick="switchFilterTab('')" id="tab-all" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm transition">
-          All Incidents (298)
+        <button type="button" data-rel-tab="" onclick="switchFilterTab('')" id="tab-all" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm transition">
+          All Records (558)
         </button>
-        <button onclick="switchFilterTab('Directly Tied')" id="tab-tied" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+        <button type="button" data-rel-tab="Directly Tied" onclick="switchFilterTab('Directly Tied')" id="tab-tied" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-          Directly Tied to Law (38)
+          <span id="tab-tied-lbl">Directly Tied (84)</span>
         </button>
-        <button onclick="switchFilterTab('Potentially Associated')" id="tab-assoc" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+        <button type="button" data-rel-tab="Potentially Associated" onclick="switchFilterTab('Potentially Associated')" id="tab-assoc" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-blue-400"></span>
-          Potentially Associated (132)
+          <span id="tab-assoc-lbl">Potentially Associated (238)</span>
         </button>
-        <button onclick="switchFilterTab('Unaddressed Gap')" id="tab-gap" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
+        <button type="button" data-rel-tab="Unaddressed Gap" onclick="switchFilterTab('Unaddressed Gap')" id="tab-gap" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-          Unaddressed by Law / Gaps (121)
+          <span id="tab-gap-lbl">Unaddressed Gaps (236)</span>
         </button>
-        <button onclick="switchFilterTab('California')" id="tab-ca" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-cyan-800/80 text-cyan-300 hover:text-white transition flex items-center gap-1.5">
+        <button type="button" data-rel-tab="California" onclick="switchFilterTab('California')" id="tab-ca" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-cyan-800/80 text-cyan-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
-          California Focus (54)
+          <span id="tab-ca-lbl">California Focus (110)</span>
         </button>
       </div>
 
-      <!-- Live Search Box -->
-      <div class="w-full sm:w-72">
-        <input id="cross-search" type="search" placeholder="Search headline, law, city, takeaway, theme..." class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-blue-500 w-full" />
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="tier-filter" aria-label="Filter by Three-Tier legal classification" class="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-blue-500">
+          <option value="">All Legal Tiers</option>
+          <option value="tier1">Tier 1: Direct Mandates</option>
+          <option value="tier2">Tier 2: Indirect Traffic Controls</option>
+          <option value="tier3">Tier 3: Connected Legal Frameworks</option>
+          <option value="void">Legal Void (Unaddressed Gap)</option>
+        </select>
+        <input id="cross-search" type="search" placeholder="Search measure, law ID (CA-0001), city, statute..." class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-blue-500 w-full sm:w-64" />
+        <button type="button" id="cross-reset-btn" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:text-white transition">Reset</button>
       </div>
     </div>
 
-    <!-- Active Theme Filter Indicator -->
     <div id="theme-filter-bar" class="hidden items-center justify-between bg-amber-950/40 border border-amber-900/60 px-3 py-2 rounded-lg text-xs text-amber-200">
-      <span id="theme-filter-label" class="flex items-center gap-1.5 font-medium">Filtered by theme...</span>
-      <button onclick="clearThemeFilter()" class="text-amber-400 hover:text-white font-bold text-xs underline">Clear Theme Filter</button>
+      <span id="theme-filter-label" class="font-medium">Filtered by theme…</span>
+      <button type="button" onclick="clearThemeFilter()" class="text-amber-400 hover:text-white font-bold text-xs underline">Clear Theme Filter</button>
     </div>
 
-    <div class="flex items-center justify-between text-xs text-slate-400 pt-2 border-t border-slate-800/80">
-      <span id="cross-count">Showing 298 synthesized records</span>
-      <span class="text-[11px] text-slate-500"><a class="text-blue-300 underline" href="data/news_to_law_crosswalk.csv">Download Crosswalk CSV</a> · Verified Provenance & Empirical Grounding</span>
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 pt-2 border-t border-slate-800/80">
+      <span id="cross-count" role="status">Showing 558 synthesized records</span>
+      <span id="cw-download-links" class="text-[11px] text-slate-500">
+        <a class="text-blue-300 underline font-medium" href="data/policy_to_law_crosswalk.csv">Policy ↔ Law CSV (260)</a> ·
+        <a class="text-blue-300 underline font-medium" href="data/news_to_law_crosswalk.csv">News ↔ Law CSV (298)</a>
+      </span>
     </div>
   </div>
 
@@ -978,313 +223,16 @@
     <table class="w-full text-left text-xs">
       <thead class="bg-slate-900 text-slate-400 uppercase font-medium border-b border-slate-800">
         <tr>
-          <th class="py-3 px-3.5 min-w-[260px]">News Incident & Location</th>
+          <th class="py-3 px-3.5 min-w-[270px]">Measure / News Record &amp; Jurisdiction</th>
           <th class="py-3 px-3.5 whitespace-nowrap">Legal Relationship</th>
-          <th class="py-3 px-3.5 min-w-[240px]">Governing Law & Layer</th>
-          <th class="py-3 px-3.5 min-w-[380px]">News Factual Summary & Legal Synthesis</th>
-          <th class="py-3 px-3.5 whitespace-nowrap">Verification</th>
+          <th class="py-3 px-3.5 min-w-[250px]">Governing Law &amp; Tier</th>
+          <th class="py-3 px-3.5 min-w-[390px]">Empirical Summary &amp; Geo-Fenced Legal Synthesis</th>
+          <th class="py-3 px-3.5 whitespace-nowrap">Verification &amp; Code</th>
         </tr>
       </thead>
-      <tbody id="cross-tbody" class="divide-y divide-slate-800/80">
-      </tbody>
+      <tbody id="cross-tbody" class="divide-y divide-slate-800/80"></tbody>
     </table>
   </main>
 
-  <script src="data/news_site_bundle.js?v=20261129-121"></script>
-  <script>
-    const CROSSWALK = window.NEWS_CROSSWALK;
-    let activeTab = "";
-    let activeTheme = "";
-    let searchQuery = "";
-    let activeLayer1 = false;
-
-    function escapeHTML(str) {
-      if (!str) return "";
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#039;");
-    }
-
-            function switchFilterTab(tabName, shouldScroll = false) {
-      activeTab = tabName;
-
-      document.querySelectorAll('.rel-tab').forEach(btn => {
-        btn.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5";
-      });
-      if (tabName === '') {
-        const tab = document.getElementById('tab-all');
-        if (tab) tab.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm transition";
-      } else if (tabName === 'Directly Tied') {
-        const tab = document.getElementById('tab-tied');
-        if (tab) tab.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white shadow-sm transition flex items-center gap-1.5";
-      } else if (tabName === 'Potentially Associated') {
-        const tab = document.getElementById('tab-assoc');
-        if (tab) tab.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm transition flex items-center gap-1.5";
-      } else if (tabName === 'Unaddressed Gap') {
-        const tab = document.getElementById('tab-gap');
-        if (tab) tab.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-600 text-white shadow-sm transition flex items-center gap-1.5";
-      } else if (tabName === 'California') {
-        const tab = document.getElementById('tab-ca');
-        if (tab) tab.className = "rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-600 text-white shadow-sm transition flex items-center gap-1.5";
-      }
-
-      renderCrosswalk();
-
-      if (shouldScroll) {
-        setTimeout(() => {
-          const target = document.getElementById('table-filter-section') || document.getElementById('relationship-tabs') || document.getElementById('cross-tbody');
-          if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            const rect = target.getBoundingClientRect();
-            const absTop = rect.top + (window.pageYOffset || document.documentElement.scrollTop) - 16;
-            window.scrollTo({ top: absTop, behavior: 'smooth' });
-          }
-        }, 30);
-      }
-    }
-
-    function filterByTheme(themeKeyword) {
-      activeTheme = themeKeyword;
-      const bar = document.getElementById("theme-filter-bar");
-      const label = document.getElementById("theme-filter-label");
-      if (bar && label) {
-        bar.classList.remove("hidden");
-        bar.classList.add("flex");
-        label.textContent = `Active Gap Theme: "${themeKeyword}"`;
-      }
-      switchFilterTab('Unaddressed Gap', true);
-    }
-
-    function clearThemeFilter() {
-      activeTheme = "";
-      const bar = document.getElementById("theme-filter-bar");
-      if (bar) {
-        bar.classList.add("hidden");
-        bar.classList.remove("flex");
-      }
-      renderCrosswalk();
-    }
-
-    function highlightRecord(newsId) {
-      activeTab = '';
-      activeTheme = '';
-      clearThemeFilter();
-      searchQuery = (newsId || '').toLowerCase();
-      const searchBox = document.getElementById('cross-search');
-      if (searchBox) searchBox.value = newsId;
-      renderCrosswalk();
-
-      setTimeout(() => {
-        const row = document.getElementById('doc-' + newsId) || document.querySelector(`tr[data-news-id="${newsId}"]`);
-        if (row) {
-          row.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          const rect = row.getBoundingClientRect();
-          const absTop = rect.top + (window.pageYOffset || document.documentElement.scrollTop) - 150;
-          window.scrollTo({ top: absTop, behavior: 'smooth' });
-        } else {
-          const sec = document.getElementById('table-filter-section') || document.getElementById('relationship-tabs');
-          if (sec) {
-            sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            const rect = sec.getBoundingClientRect();
-            const absTop = rect.top + (window.pageYOffset || document.documentElement.scrollTop) - 16;
-            window.scrollTo({ top: absTop, behavior: 'smooth' });
-          }
-        }
-      }, 30);
-    }
-
-    function renderCrosswalk() {
-      const tbody = document.getElementById("cross-tbody");
-      if (!tbody) return;
-      tbody.innerHTML = "";
-
-      const filtered = CROSSWALK.filter(r => {
-        const nid = r.news_id || r['\ufeffnews_id'] || '';
-        const isCa = String(r.is_california || '').toLowerCase() === 'true';
-
-        if (activeTab === 'California') {
-          if (!isCa) return false;
-        } else if (activeTab === 'Layer 1') {
-          if (!r.governance_layer || !r.governance_layer.includes('Layer 1')) return false;
-        } else if (activeTab && r.legal_relationship !== activeTab) {
-          return false;
-        }
-        if (activeTheme && !(r.legal_gap_theme || '').includes(activeTheme)) {
-          return false;
-        }
-        if (searchQuery) {
-          const blob = ((nid || "") + " " + (r.source_id || "") + " " + (r.headline || r.article_title || "") + " " + (r.source_and_jurisdiction || "") + " " + (r.instrument_id || "") + " " + (r.instrument_name || "") + " " + (r.factual_summary || "") + " " + (r.key_takeaway_and_relevance || "") + " " + (r.legal_gap_theme || "")).toLowerCase();
-          if (!blob.includes(searchQuery)) return false;
-        }
-        return true;
-      });
-
-      const countEl = document.getElementById("cross-count");
-      if (countEl) {
-        countEl.textContent = `Showing ${filtered.length} of ${CROSSWALK.length} synthesized records`;
-      }
-
-      filtered.forEach(r => {
-        const nid = r.news_id || r['\ufeffnews_id'] || '';
-        const tr = document.createElement("tr");
-        tr.className = "hover:bg-slate-900/60 transition";
-        tr.id = "doc-" + (nid || r.source_id);
-        tr.dataset.newsId = nid;
-
-        // Relationship badge
-        let relBadge = "";
-        if (r.legal_relationship === "Directly Tied") {
-          relBadge = `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-950 border border-emerald-700/60 text-emerald-300 inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Directly Tied</span>`;
-        } else if (r.legal_relationship === "Potentially Associated") {
-          relBadge = `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-blue-950 border border-blue-700/60 text-blue-300 inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>Associated</span>`;
-        } else {
-          relBadge = `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-950 border border-amber-700/60 text-amber-300 inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Unaddressed Gap</span>`;
-        }
-
-        // Layer badge
-        let layerBadge = "";
-        const gl = r.governance_layer || "";
-        if (gl.includes("Layer 1")) {
-          layerBadge = `<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-purple-900/50 text-purple-300 border border-purple-700/60">Layer 1: Direct</span>`;
-        } else if (gl.includes("Layer 2")) {
-          layerBadge = `<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-blue-900/50 text-blue-300 border border-blue-700/60">Layer 2: Route-Linked</span>`;
-        } else if (gl.includes("Layer 3")) {
-          layerBadge = `<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-900/50 text-emerald-300 border border-emerald-700/60">Layer 3: Infrastructure</span>`;
-        } else {
-          layerBadge = `<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-amber-900/50 text-amber-300 border border-amber-700/60">Legal Void</span>`;
-        }
-
-        // Verification status badge
-        let verBadge = "";
-        const vs = r.verification_status || "";
-        if (vs.includes("Verified")) {
-          verBadge = `<span class="text-[10px] text-emerald-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>${escapeHTML(vs)}</span>`;
-        } else {
-          verBadge = `<span class="text-[10px] text-slate-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-slate-500"></span>${escapeHTML(vs)}</span>`;
-        }
-
-        // Instrument ID badge
-        let instBadge = "";
-        if (r.instrument_id && r.instrument_id !== "GAP-01" && r.instrument_id !== "GAP-02") {
-          instBadge = `<span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-slate-800 text-slate-300 border border-slate-700">${escapeHTML(r.instrument_id)}</span>`;
-        } else {
-          instBadge = `<span class="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-amber-950 text-amber-300 border border-amber-800/80">NO STATUTE</span>`;
-        }
-
-        // California tag
-        const isCaRow = String(r.is_california || '').toLowerCase() === 'true';
-        let caTag = isCaRow ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-cyan-950 text-cyan-300 border border-cyan-800/80">CA JURISDICTION</span>` : "";
-
-        tr.innerHTML = `
-          <td class="py-3 px-3.5 align-top">
-            <div class="font-semibold text-slate-100 text-sm leading-snug">
-              <a href="${escapeHTML(r.url || '#')}" target="_blank" rel="noopener noreferrer" class="hover:text-blue-300 transition underline underline-offset-2 decoration-slate-700">
-                ${escapeHTML(r.headline || r.article_title || "Untitled Incident")}
-              </a>
-            </div>
-            <div class="text-[11px] text-slate-400 mt-1 flex flex-wrap items-center gap-2">
-              <span class="font-medium text-slate-300">${escapeHTML(r.source_and_jurisdiction || r.news_jurisdiction || "")}</span>
-              <span>·</span>
-              <span>${escapeHTML(r.date || r.publication_year || "")} · ID: <span class="font-mono text-blue-400 font-semibold">${escapeHTML(nid)}</span></span>
-            </div>
-          </td>
-          <td class="py-3 px-3.5 align-top whitespace-nowrap">
-            <div class="space-y-1.5">
-              ${relBadge}
-              <div>${caTag}</div>
-            </div>
-          </td>
-          <td class="py-3 px-3.5 align-top">
-            <div class="space-y-1">
-              <div class="flex items-center gap-1.5 flex-wrap">
-                ${instBadge}
-                ${layerBadge}
-              </div>
-              <div class="font-medium text-slate-200 text-[11px] leading-tight">
-                ${escapeHTML(r.instrument_name || r.matched_statute_or_ordinance || "Unaddressed Legal Gap")}
-              </div>
-              ${r.enabling_authority ? `<div class="text-[10px] text-slate-400"><strong>Enabling:</strong> ${escapeHTML(r.enabling_authority)}</div>` : ''}
-              ${r.controlling_case_law ? `<div class="text-[10px] text-slate-500 font-mono"><strong>Case:</strong> ${escapeHTML(r.controlling_case_law)}</div>` : ''}
-            </div>
-          </td>
-          <td class="py-3 px-3.5 align-top">
-            <div class="space-y-2">
-              <!-- Factual News Event Summary -->
-              <div class="text-[11px] text-slate-300 leading-relaxed bg-slate-900/60 p-2.5 rounded-lg border border-slate-800/80">
-                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-400 block mb-1">Empirical News Incident:</span>
-                ${escapeHTML(r.factual_summary || "No empirical summary recorded.")}
-              </div>
-
-              <!-- Legal Relevance / Gap Takeaway -->
-              <div class="text-[11px] text-slate-300 leading-relaxed bg-slate-950 p-2.5 rounded-lg border border-slate-800">
-                <span class="text-[9px] font-bold uppercase tracking-wider ${r.legal_relationship === 'Unaddressed Gap' ? 'text-amber-400' : 'text-blue-400'} block mb-1">
-                  ${r.legal_relationship === 'Unaddressed Gap' ? 'Legal Void & Statutory Barrier:' : 'Legal Synthesis & Instrument Application:'}
-                </span>
-                ${escapeHTML(r.key_takeaway_and_relevance || r.legal_feasibility_assessment || "No legal analysis recorded.")}
-              </div>
-
-              ${r.legal_gap_theme && r.legal_gap_theme !== 'N/A (Covered by Statutory/Judicial Instrument)' ? `
-                <div class="text-[10px] text-amber-300/80 bg-amber-950/30 px-2 py-1 rounded border border-amber-900/40">
-                  <strong>Gap Theme:</strong> ${escapeHTML(r.legal_gap_theme)}
-                </div>
-              ` : ''}
-            </div>
-          </td>
-          <td class="py-3 px-3.5 align-top whitespace-nowrap">
-            <div class="space-y-1">
-              ${verBadge}
-              <div class="text-[10px] text-slate-500">
-                Cat: <span class="font-mono text-slate-400">${escapeHTML(r.category_code || "")}</span>
-              </div>
-            </div>
-          </td>
-        `;
-        tbody.appendChild(tr);
-      });
-    }
-
-    // Live search input handler
-    const searchInput = document.getElementById("cross-search");
-    if (searchInput) {
-      searchInput.addEventListener("input", (e) => {
-        searchQuery = (e.target.value || "").trim().toLowerCase();
-        renderCrosswalk();
-      });
-    }
-
-    function syncDynamicCrosswalkCounts() {
-      const total = CROSSWALK.length;
-      const tied = CROSSWALK.filter(r => r.legal_relationship === 'Directly Tied').length;
-      const assoc = CROSSWALK.filter(r => r.legal_relationship === 'Potentially Associated').length;
-      const gaps = CROSSWALK.filter(r => r.legal_relationship === 'Unaddressed Gap').length;
-      const ca = CROSSWALK.filter(r => String(r.is_california || '').toLowerCase() === 'true').length;
-      const layer1 = CROSSWALK.filter(r => r.governance_layer && r.governance_layer.includes('Layer 1')).length;
-
-      // Update KPI card counts dynamically
-      if (document.getElementById('kpi-total-val')) document.getElementById('kpi-total-val').textContent = total;
-      if (document.getElementById('kpi-tied-val')) document.getElementById('kpi-tied-val').textContent = tied;
-      if (document.getElementById('kpi-assoc-val')) document.getElementById('kpi-assoc-val').textContent = assoc;
-      if (document.getElementById('kpi-gap-val')) document.getElementById('kpi-gap-val').textContent = gaps;
-      if (document.getElementById('kpi-ca-val')) document.getElementById('kpi-ca-val').textContent = ca;
-      if (document.getElementById('kpi-layer1-val')) document.getElementById('kpi-layer1-val').textContent = layer1;
-
-      // Update relationship tabs dynamically
-      document.querySelectorAll('.rel-tab').forEach(btn => {
-        if (btn.textContent.includes('All Incidents')) btn.textContent = `All Incidents (${total})`;
-        else if (btn.textContent.includes('Directly Tied')) btn.textContent = `Directly Tied to Law (${tied})`;
-        else if (btn.textContent.includes('Potentially Associated')) btn.textContent = `Potentially Associated (${assoc})`;
-        else if (btn.textContent.includes('Unaddressed by Law')) btn.textContent = `Unaddressed by Law / Gaps (${gaps})`;
-        else if (btn.textContent.includes('California Focus')) btn.textContent = `California Focus (${ca})`;
-      });
-    }
-
-    document.addEventListener("DOMContentLoaded", () => {
-      syncDynamicCrosswalkCounts();
-      renderCrosswalk();
-    });
-  </script>
 </body>
 </html>

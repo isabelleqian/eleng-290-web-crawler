@@ -74,21 +74,48 @@ def _load_existing_bundle_or_html(bundle_path: Path, html_path: Path, pattern: s
 
 
 _COORD_LOWER = {k.casefold(): v for k, v in COORDINATES_MAP.items()}
+_COORD_BY_LEN = sorted(COORDINATES_MAP.items(), key=lambda kv: (-len(kv[0]), kv[0]))
 
 
 def _resolve_geo(raw_loc: str) -> dict | None:
-    """Match a location string against COORDINATES_MAP (exact, case-insensitive, or substring)."""
-    loc = format_location(raw_loc)
-    if not loc:
+    """Match a location string against COORDINATES_MAP cleanly without street/state collisions."""
+    cleaned = re.sub(r"\s+", " ", str(raw_loc or "")).strip()
+    if not cleaned:
         return None
-    if loc in COORDINATES_MAP:
-        return COORDINATES_MAP[loc]
-    if loc.casefold() in _COORD_LOWER:
-        return _COORD_LOWER[loc.casefold()]
-    for k, v in COORDINATES_MAP.items():
+    # Strip trailing country suffix and semicolon explanatory clauses
+    head = cleaned.split(";")[0].strip()
+    head = re.sub(r",\s*(?:United States|U\.S\.A\.|USA|U\.S\.)$", "", head, flags=re.I).strip()
+
+    for candidate in (cleaned, head, format_location(cleaned), format_location(head)):
+        if not candidate:
+            continue
+        if candidate in COORDINATES_MAP:
+            return COORDINATES_MAP[candidate]
+        if candidate.casefold() in _COORD_LOWER:
+            return _COORD_LOWER[candidate.casefold()]
+
+    # If multi-part 'Street / Neighborhood, City, State', resolve trailing 'City, State' first
+    parts = [p.strip() for p in head.split(",") if p.strip()]
+    if len(parts) >= 2:
+        tail_two = format_location(f"{parts[-2]}, {parts[-1]}")
+        if tail_two in COORDINATES_MAP:
+            return COORDINATES_MAP[tail_two]
+        if tail_two.casefold() in _COORD_LOWER:
+            return _COORD_LOWER[tail_two.casefold()]
+        tail_one = format_location(parts[-1])
+        if tail_one in COORDINATES_MAP:
+            return COORDINATES_MAP[tail_one]
+        if tail_one.casefold() in _COORD_LOWER:
+            return _COORD_LOWER[tail_one.casefold()]
+
+    # Word-boundary fallback preferring longest location keys (never matching 'Louisiana' inside 'Louisiana Street, ... TX')
+    loc_fmt = format_location(head)
+    ll = loc_fmt.casefold()
+    for k, v in _COORD_BY_LEN:
         kl = k.casefold()
-        ll = loc.casefold()
-        if kl in ll or ll in kl:
+        if len(kl) < 4:
+            continue
+        if re.search(r"(?<![a-z0-9])" + re.escape(kl) + r"(?!\s+(?:st|street|ave|avenue|rd|road|blvd|dr|drive)\b)(?![a-z0-9])", ll):
             return v
     return None
 
