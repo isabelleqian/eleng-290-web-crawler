@@ -529,7 +529,7 @@
       const btn = document.getElementById("cw-btn-" + m);
       if (!btn) return;
       btn.className = m === activeCorpus
-        ? "px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#002676] text-white transition flex items-center gap-1.5"
+        ? "px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blue-600 text-white transition flex items-center gap-1.5"
         : "px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-[#E7E4DF] text-[#3A414B] hover:border-[#002676] transition flex items-center gap-1.5";
     });
 
@@ -588,7 +588,7 @@
     document.querySelectorAll(".rel-tab").forEach(btn => {
       const t = btn.dataset.relTab || "";
       btn.className = t === activeTab
-        ? "rel-tab px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#002676] text-white transition flex items-center gap-1.5"
+        ? "rel-tab px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blue-600 text-white transition flex items-center gap-1.5"
         : "rel-tab px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-[#E7E4DF] text-[#3A414B] hover:border-[#002676] transition flex items-center gap-1.5";
     });
   }

@@ -187,16 +187,25 @@ header nav + div { border: 0 !important; padding: 0 !important; }
 [id$="-pills"] button[class~="bg-blue-600"],
 button[class~="bg-blue-600"],
 button[class~="bg-blue-500"],
-button[class~="bg-sky-600"] {
+button[class~="bg-sky-600"],
+button[class*="bg-[#002676]"],
+a[class*="bg-[#002676]"],
+button[class~="bg-blue-600"] *,
+button[class*="bg-[#002676]"] * {
   background: var(--blue) !important;
   color: #ffffff !important;
   border-color: var(--blue) !important;
   font-weight: 600 !important;
 }
 button[class~="bg-blue-600"]:hover,
-button[class~="bg-blue-500"]:hover {
+button[class~="bg-blue-500"]:hover,
+button[class*="bg-[#002676]"]:hover,
+button[class~="bg-blue-600"]:hover *,
+button[class*="bg-[#002676]"]:hover *,
+[class*="hover:bg-[#002676]"]:hover {
   background: #001c57 !important;
   color: #ffffff !important;
+  border-color: #001c57 !important;
 }
 
 /* Tables */
