@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Policy Measure Database & Dual-Extraction Audit · ELENG 290</title>
+  <title>Policy Measure Database | CITRIS UC Berkeley</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
-  <link rel="stylesheet" href="editorial.css?v=20261118-4">
+  <link rel="stylesheet" href="editorial.css?v=20261216-1">
   <script src="data/policy_site_bundle.js?v=20261208-4" defer></script>
   <script src="measure_review.js?v=20261208-4" defer></script>
 </head>
 <body class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
   <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
     <div>
-      <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · Policy Commons Measure Corpus</p>
+      <p class="text-xs uppercase tracking-wide text-slate-500">CITRIS UC Berkeley</p>
       <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Policy Measure Database</h1>
-      <p id="review-summary" class="editorial-subtitle">Dual-Audited Policy Measures (Codex × Antigravity)</p>
-      <p class="text-sm text-slate-400 mt-2 max-w-3xl">Standardized intervention instances extracted from U.S. Policy Commons documents, cross-checked via independent blind dual extraction (Codex vs. Antigravity) and geocoded using the shared News Database place taxonomy.</p>
+      <p id="review-summary" class="editorial-subtitle">260 Documented Policy Measures</p>
+      <p class="text-sm text-slate-400 mt-2 max-w-3xl">Standardized routing-app interventions extracted and dual-audited from U.S. government and planning documents.</p>
     </div>
     <div>
       <nav aria-label="Site navigation" class="site-navigation">
-        <a href="index.html" class="site-navigation-link">Overview Map</a>
-        <a href="news_database.html" class="site-navigation-link">News Database</a>
+        <a href="index.html" class="site-navigation-link">Overview</a>
         <a href="policy_database.html" class="site-navigation-link" aria-current="page">Policy Database</a>
-        <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
+        <a href="news_database.html" class="site-navigation-link">News Database</a>
+        <a href="law_database.html" class="site-navigation-link">Law Database</a>
+        <a href="measure_database.html" class="site-navigation-link">Measure Database</a>
         <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
-        <a href="law_gap_analysis.html" class="site-navigation-link">Law ↔ News Gaps</a>
       </nav>
     </div>
   </header>
@@ -66,12 +66,12 @@
       <div class="flex flex-wrap items-center gap-1.5 text-xs" id="cat-pills">
         <span class="text-[11px] uppercase tracking-wider font-bold text-slate-400 mr-1.5">Category:</span>
         <button type="button" data-cat="" class="cat-pill px-2.5 py-1 rounded font-medium bg-blue-600 text-white shadow-sm transition">All (A–F)</button>
-        <button type="button" data-cat="A" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">A · Access</button>
-        <button type="button" data-cat="B" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">B · Physical</button>
-        <button type="button" data-cat="C" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">C · Operations</button>
-        <button type="button" data-cat="D" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">D · Pricing</button>
-        <button type="button" data-cat="E" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">E · Platform</button>
-        <button type="button" data-cat="F" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">F · Data &amp; Planning</button>
+        <button type="button" data-cat="A" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">A: Access</button>
+        <button type="button" data-cat="B" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">B: Physical</button>
+        <button type="button" data-cat="C" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">C: Operations</button>
+        <button type="button" data-cat="D" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">D: Pricing</button>
+        <button type="button" data-cat="E" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">E: Platform</button>
+        <button type="button" data-cat="F" class="cat-pill px-2.5 py-1 rounded font-medium text-slate-400 hover:text-white border border-slate-800 hover:bg-slate-800 transition">F: Data &amp; Planning</button>
       </div>
 
       <div class="flex flex-wrap items-center gap-1 bg-slate-950 p-1 rounded-lg border border-slate-800 text-xs" id="status-pills">
@@ -145,5 +145,8 @@
       <tbody id="rows" class="divide-y divide-slate-800/80"></tbody>
     </table>
   </div>
+  <footer class="research-footer max-w-7xl mx-auto">
+    <p>UC Berkeley Alexandre Bayen Research Group | Isabelle Qian, Jia Jun Luo, Zeyun Deng, Yayun Fan, Rebecca Wang</p>
+  </footer>
 </body>
 </html>

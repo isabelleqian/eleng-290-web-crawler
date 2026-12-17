@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Measure Database | CITRIS UC Berkeley</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="editorial.css?v=20261216-1" />
+  <script src="data/policy_site_bundle.js?v=20261208-4" defer></script>
+  <script src="data/news_site_bundle.js?v=20261208-4" defer></script>
+  <script src="measure_database.js?v=20261216-1" defer></script>
+</head>
+<body class="min-h-screen antialiased">
+  <div class="max-w-7xl mx-auto">
+    <header>
+      <div>
+        <p>CITRIS UC Berkeley</p>
+        <h1>Measure Database</h1>
+        <p>All 35 routing-app intervention measures (A1–F7) paired with codified U.S. laws, policy records, and news incidents.</p>
+      </div>
+      <div>
+        <nav aria-label="Site navigation" class="site-navigation">
+          <a href="index.html" class="site-navigation-link">Overview</a>
+          <a href="policy_database.html" class="site-navigation-link">Policy Database</a>
+          <a href="news_database.html" class="site-navigation-link">News Database</a>
+          <a href="law_database.html" class="site-navigation-link">Law Database</a>
+          <a href="measure_database.html" class="site-navigation-link" aria-current="page">Measure Database</a>
+          <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Concise Summary Strip -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-8 border-b border-[#E7E4DF] pb-6" aria-label="Measure database summary">
+      <div>
+        <div class="text-xs uppercase tracking-wider font-semibold text-[#5F5D58]">Codebook Measures</div>
+        <div class="text-3xl font-bold text-[#002676] mt-1" id="mdb-total-measures">35</div>
+        <div class="text-xs text-[#5F5D58] mt-1">Categories A through F</div>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-wider font-semibold text-[#5F5D58]">Measure-Coded Laws</div>
+        <div class="text-3xl font-bold text-[#002676] mt-1" id="mdb-total-laws">—</div>
+        <div class="text-xs text-[#5F5D58] mt-1">Of 2,422 verified U.S. laws</div>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-wider font-semibold text-[#5F5D58]">Policy Instances</div>
+        <div class="text-3xl font-bold text-[#002676] mt-1" id="mdb-total-policy">260</div>
+        <div class="text-xs text-[#5F5D58] mt-1">From municipal &amp; DOT documents</div>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-wider font-semibold text-[#5F5D58]">News Matches</div>
+        <div class="text-3xl font-bold text-[#002676] mt-1" id="mdb-total-news">298</div>
+        <div class="text-xs text-[#5F5D58] mt-1">Verified U.S. news reports</div>
+      </div>
+    </section>
+
+    <!-- View Mode & Filters -->
+    <section class="mb-6 p-4 border border-[#E7E4DF] bg-[#F5F3EF] space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="inline-flex flex-wrap gap-1.5" role="group" aria-label="Measure database table view">
+          <button type="button" id="view-btn-summary" onclick="setMeasureView('summary')" class="px-4 py-2 text-xs font-semibold bg-blue-600 text-white rounded-lg">
+            35 Measures &amp; Linked Laws
+          </button>
+          <button type="button" id="view-btn-laws" onclick="setMeasureView('laws')" class="px-4 py-2 text-xs font-semibold bg-white border border-[#E7E4DF] rounded-lg">
+            All Measure ↔ Law Records
+          </button>
+        </div>
+        <div class="text-xs text-[#5F5D58]" id="mdb-status" role="status">Loading measure and law records…</div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 text-xs pt-3 border-t border-[#E7E4DF]" id="mdb-cat-pills">
+        <span class="text-[11px] uppercase tracking-wider font-bold text-[#5F5D58] mr-1">Category:</span>
+        <button type="button" data-cat="" class="mdb-cat-pill px-3 py-1 bg-blue-600 text-white font-semibold">All (A–F)</button>
+        <button type="button" data-cat="A" class="mdb-cat-pill px-3 py-1">A: Access</button>
+        <button type="button" data-cat="B" class="mdb-cat-pill px-3 py-1">B: Physical</button>
+        <button type="button" data-cat="C" class="mdb-cat-pill px-3 py-1">C: Operations</button>
+        <button type="button" data-cat="D" class="mdb-cat-pill px-3 py-1">D: Pricing</button>
+        <button type="button" data-cat="E" class="mdb-cat-pill px-3 py-1">E: Platform</button>
+        <button type="button" data-cat="F" class="mdb-cat-pill px-3 py-1">F: Data &amp; Planning</button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <input id="mdb-search" type="search" placeholder="Search measure code (E3), statute citation, jurisdiction, or keyword…" class="px-3 py-2 text-xs w-full sm:w-80" />
+        <select id="mdb-tier" aria-label="Filter by legal tier" class="px-3 py-2 text-xs">
+          <option value="">All Legal Tiers</option>
+          <option value="1">Tier 1: Direct App Mandates (3)</option>
+          <option value="2">Tier 2: Indirect Traffic Controls</option>
+          <option value="3">Tier 3: Connected Frameworks</option>
+        </select>
+        <select id="mdb-jurisdiction" aria-label="Filter by jurisdiction" class="px-3 py-2 text-xs hidden">
+          <option value="">All Jurisdictions</option>
+        </select>
+        <button type="button" id="mdb-reset" class="px-3 py-2 text-xs font-semibold border border-[#E7E4DF] bg-white rounded-lg">Reset</button>
+      </div>
+    </section>
+
+    <!-- View 1: 35 Measures Summary + Expandable Linked Laws -->
+    <section id="mdb-summary-section" class="mb-10">
+      <div class="overflow-x-auto border border-[#E7E4DF]">
+        <table class="w-full text-left">
+          <thead>
+            <tr>
+              <th class="w-[10%]">Code</th>
+              <th class="w-[36%]">Measure &amp; Plain-Language Scope</th>
+              <th class="w-[12%] text-right">Policy</th>
+              <th class="w-[12%] text-right">News</th>
+              <th class="w-[30%]">Linked U.S. Laws</th>
+            </tr>
+          </thead>
+          <tbody id="mdb-summary-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- View 2: Flat Measure <-> Law Records -->
+    <section id="mdb-laws-section" class="mb-10 hidden">
+      <div class="overflow-x-auto border border-[#E7E4DF]">
+        <table class="w-full text-left">
+          <thead>
+            <tr>
+              <th class="w-[14%]">Measure Code</th>
+              <th class="w-[14%]">Jurisdiction</th>
+              <th class="w-[14%]">Legal Tier</th>
+              <th class="w-[22%]">Statute / Rule</th>
+              <th class="w-[36%]">Summary</th>
+            </tr>
+          </thead>
+          <tbody id="mdb-laws-tbody"></tbody>
+        </table>
+      </div>
+      <div class="flex items-center justify-between mt-4 text-xs text-[#5F5D58]">
+        <span id="mdb-page-info"></span>
+        <div class="flex gap-2">
+          <button type="button" id="mdb-prev" class="px-3 py-1.5 border border-[#E7E4DF] bg-white font-semibold rounded-lg">← Previous</button>
+          <button type="button" id="mdb-next" class="px-3 py-1.5 border border-[#E7E4DF] bg-white font-semibold rounded-lg">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="research-footer">
+      <p>UC Berkeley Alexandre Bayen Research Group | Isabelle Qian, Jia Jun Luo, Zeyun Deng, Yayun Fan, Rebecca Wang</p>
+    </footer>
+  </div>
+</body>
+</html>

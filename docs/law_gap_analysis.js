@@ -25,12 +25,12 @@
     const h = data.length * rowH + 8;
     const bars = data.map((s, i) => {
       const y = i * rowH + 4, w = Math.max(2, (s.gap / max) * barW);
-      const fill = s.code === "E3" ? "#3b82f6" : "#94a3b8";
-      const label = `${s.code} · ${s.name}`;
+      const fill = s.code === "E3" ? "#FDB515" : "#002676";
+      const label = `${s.code}: ${s.name}`;
       return `<g><title>${esc(label)}: ${s.gap} gap items</title>
-        <text x="${labelW - 8}" y="${y + 15}" text-anchor="end" fill="#475569" font-size="11">${esc(label.length > 36 ? label.slice(0, 35) + "…" : label)}</text>
-        <rect x="${labelW}" y="${y + 3}" width="${w}" height="16" rx="3" fill="${fill}"></rect>
-        <text x="${labelW + w + 6}" y="${y + 15}" fill="#1e293b" font-size="11" font-weight="600">${s.gap}</text></g>`;
+        <text x="${labelW - 8}" y="${y + 15}" text-anchor="end" fill="#141414" font-size="11" font-weight="500">${esc(label.length > 36 ? label.slice(0, 35) + "…" : label)}</text>
+        <rect x="${labelW}" y="${y + 3}" width="${w}" height="16" rx="4" fill="${fill}"></rect>
+        <text x="${labelW + w + 6}" y="${y + 15}" fill="#002676" font-size="11" font-weight="700">${s.gap}</text></g>`;
     }).join("");
     el.innerHTML = `<svg viewBox="0 0 ${labelW + barW + pad} ${h}" width="100%" style="max-width:${labelW + barW + pad}px" xmlns="http://www.w3.org/2000/svg">${bars}</svg>`;
   }
@@ -59,7 +59,7 @@
 
     document.getElementById("tied-tbody").innerHTML = d.tied_examples.map((t) => `<tr class="hover:bg-slate-900/60">
       ${td(`${t.url ? `<a class="text-blue-300 hover:text-white underline" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.headline)}</a>` : esc(t.headline)}
-        <div class="text-[10px] text-slate-500 mt-0.5">${esc(t.news_id)} · ${esc(t.date)}</div>`)}
+        <div class="text-[10px] text-slate-500 mt-0.5">${esc(t.news_id)} (${esc(t.date)})</div>`)}
       ${td(esc(t.state), "text-slate-300")}${td(`<code>${esc(t.code)}</code>`, "text-slate-300")}
       ${td(`${esc(t.citation)}<div class="text-[10px] text-slate-500 mt-0.5">${esc(t.law_id)}</div>`, "text-slate-200")}</tr>`).join("");
 

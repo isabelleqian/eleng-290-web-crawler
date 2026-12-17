@@ -109,7 +109,7 @@ function renderRows(matches, groups) {
     permalink.href = "#" + tr.id;
     documentCell.append(permalink);
     const meta = [row.publisher, row.date && `${row.date} (${row.dateBasis})`, row.document].filter(Boolean);
-    documentCell.append(element("p", [...meta, "PC " + row.id].join(" · "), "mt-1 text-xs text-slate-400"));
+    documentCell.append(element("p", [...meta, "PC " + row.id].join(" | "), "mt-1 text-xs text-slate-400"));
     const sources = element("div", "", "mt-2 text-xs");
     appendLink(sources, "Policy Commons", row.url, true);
     appendLink(sources, "Publisher original", row.original, true);
@@ -123,7 +123,7 @@ function renderRows(matches, groups) {
     }
     const decision = element("td", labels[human(row)], "p-3");
     if (archiveMode) {
-      decision.append(element("p", `Round 3 model: ${labels[row.model]} · ${labels[row.candidate ? "candidate" : "other"]}`, "mt-1 text-xs text-slate-400"));
+      decision.append(element("p", `Round 3 model: ${labels[row.model]} (${labels[row.candidate ? "candidate" : "other"]})`, "mt-1 text-xs text-slate-400"));
     }
     const screening = details("Screening details");
     if (row.human) screening.append(element("p", `Human decision source: ${row.decisionSource}`, "mt-1 text-xs"));
@@ -151,7 +151,7 @@ function renderRows(matches, groups) {
           (trial.canonicalLocation || trial.location) && `Place: ${trial.canonicalLocation || trial.location}${trial.sublocalSite ? ` (${trial.sublocalSite})` : ""}`,
           ...trial.evidence.map(item => {
             const locLabel = item.locator || (item.pdf_page ?? item.page ? `PDF p. ${item.pdf_page ?? item.page}${item.printed_page ? ` (printed p. ${item.printed_page})` : ""}` : "");
-            return [locLabel, item.quote].filter(Boolean).join(" · ");
+            return [locLabel, item.quote].filter(Boolean).join(": ");
           }),
           ...trial.questions]) {
           if (value) block.append(element("p", value, "mt-1"));
@@ -198,7 +198,7 @@ async function main() {
   const format = count => count.toLocaleString("en-US");
   const modelCounts = countValues(all, row => [row.model]);
   byId("scope-summary").textContent = archiveMode
-    ? `Complete Policy Commons screening archive · ${format(all.length)} records (${modelCounts.get("INCLUDE")} include, ${modelCounts.get("UNCERTAIN")} uncertain, ${modelCounts.get("EXCLUDE")} exclude).`
+    ? `Complete Policy Commons screening archive: ${format(all.length)} records (${modelCounts.get("INCLUDE")} include, ${modelCounts.get("UNCERTAIN")} uncertain, ${modelCounts.get("EXCLUDE")} exclude).`
     : `${format(extractedDocuments.length)} U.S. Policy Commons source documents yielding 260 dual-audited active measure instances across 98 standardized places.`;
   const switchView = byId("switch-view");
   if (switchView) {

@@ -49,14 +49,14 @@
     const item = node('details', null, `law-record tier-${r.tier}`); item.id = 'law-' + r.id;
     const summary = node('summary');
     summary.append(
-      node('span', `${r.tier_label || ('Tier ' + r.tier)} · ${r.jurisdiction} · ${r.category_code}`, 'record-meta'),
+      node('span', `${r.tier_label || ('Tier ' + r.tier)} | ${r.jurisdiction} | ${r.category_code}`, 'record-meta'),
       node('strong', r.title),
       node('span', r.citation, 'record-citation')
     );
     item.append(summary, node('p', r.summary));
     const dl = node('dl', null, 'record-details');
-    detail(dl, 'Legal instrument', `${r.instrument_type} · ${r.id}`);
-    detail(dl, 'Primary codebook subclass', `${r.category_code} · ${r.category_name}`);
+    detail(dl, 'Legal instrument', `${r.instrument_type} (${r.id})`);
+    detail(dl, 'Primary codebook subclass', `${r.category_code}: ${r.category_name}`);
     detail(dl, 'Scope of application', r.scope);
     detail(dl, 'Tier classification', r.tier_label || `Tier ${r.tier}`);
     detail(dl, 'Classification rationale', r.classification_rationale);
@@ -103,12 +103,12 @@
       statRow(dl, 'Records', number(rows.length));
       statRow(dl, 'Federal / state & D.C.', `${number(federal)} / ${number(rows.length - federal)}`);
       statRow(dl, 'Jurisdictions', number(new Set(rows.map(r => r.jurisdiction)).size));
-      statRow(dl, 'Verification', counted(rows, 'verification_status').map(([k, v]) => `${number(v)} ${STATUS_LABEL[k] || k}`).join(' · '));
+      statRow(dl, 'Verification', counted(rows, 'verification_status').map(([k, v]) => `${number(v)} ${STATUS_LABEL[k] || k}`).join(', '));
       const cats = counted(rows, 'category_code');
       statRow(dl, tier === 3 ? 'General (GEN) / connected (NONE)' : 'Top subclasses',
-        tier === 3 ? cats.map(([k, v]) => `${k} ${number(v)}`).join(' · ')
-                   : cats.slice(0, 5).map(([k, v]) => `${k} ${data.codebook[k]} (${number(v)})`).join(' · '));
-      statRow(dl, 'Top jurisdictions', counted(rows, 'jurisdiction').slice(0, 5).map(([k, v]) => `${k} (${number(v)})`).join(' · '));
+        tier === 3 ? cats.map(([k, v]) => `${k} ${number(v)}`).join(', ')
+                   : cats.slice(0, 5).map(([k, v]) => `${k} ${data.codebook[k]} (${number(v)})`).join(', '));
+      statRow(dl, 'Top jurisdictions', counted(rows, 'jurisdiction').slice(0, 5).map(([k, v]) => `${k} (${number(v)})`).join(', '));
       box.append(dl);
       // Representative records: verified official text, one per leading subclass, lowest ID first.
       const picks = [];
@@ -150,10 +150,10 @@
     for (const tier of [1, 2, 3]) el('tier-count-' + tier).textContent = number(data.counts.by_tier[tier]);
     const jurisdictions = Object.keys(data.counts.by_jurisdiction).sort();
     for (const value of jurisdictions) { const o = node('option', value); o.value = value; el('current-law-jurisdiction').append(o); }
-    for (const code of Object.keys(data.codebook).sort()) { const o = node('option', `${code} · ${data.codebook[code]}`); o.value = code; el('current-law-category').append(o); }
+    for (const code of Object.keys(data.codebook).sort()) { const o = node('option', `${code}: ${data.codebook[code]}`); o.value = code; el('current-law-category').append(o); }
     for (const type of Object.keys(data.counts.by_instrument_type).sort()) { const o = node('option', type); o.value = type; el('current-law-type').append(o); }
     countTable(el('jurisdiction-counts'), jurisdictions, records, {key: r => r.jurisdiction, label: g => g});
-    countTable(el('category-counts'), Object.keys(data.codebook).sort(), records, {key: r => r.category_code, label: g => `${g} · ${data.codebook[g]}`});
+    countTable(el('category-counts'), Object.keys(data.codebook).sort(), records, {key: r => r.category_code, label: g => `${g}: ${data.codebook[g]}`});
     for (const [type, count] of Object.entries(data.counts.by_instrument_type)) el('instrument-counts').append(node('p', `${type}: ${number(count)}`));
     function filtered() {
       const query = el('current-law-search').value.trim().toLowerCase();
@@ -195,7 +195,7 @@
     el('law-next').onclick = () => { currentPage++; render(); };
     for (const a of document.querySelectorAll('[data-tier-link]')) a.addEventListener('click', () => { silentReset(el('current-law-filters')); el('current-law-tier').value = a.dataset.tierLink; currentPage = 0; render(); activate('database'); });
     window.addEventListener('hashchange', hash); render(); hash();
-    el('law-load-status').textContent = `Current collection loaded · ${number(records.length)} entries · reviewed ${data.as_of}`;
+    el('law-load-status').textContent = `Loaded ${number(records.length)} verified entries (reviewed ${data.as_of})`;
   }
   function crosswalkPage(laws, data) {
     const eligible = new Set(laws.records.map(r => r.id));
@@ -210,7 +210,7 @@
     let currentPage = 0;
     function newsRecord(r) {
       const d = node('details', null, 'news-reference'); d.id = 'doc-' + r.source_id;
-      const s = node('summary'); s.append(node('span', `${r.date || 'Date not established'} · ${r.jurisdiction}`, 'record-meta'), node('strong', r.headline));
+      const s = node('summary'); s.append(node('span', `${r.date || 'Date not established'}, ${r.jurisdiction}`, 'record-meta'), node('strong', r.headline));
       d.append(s, node('p', r.factual_summary || 'No archived factual summary is available.'), node('p', 'Current-law relationship: not independently established in this review.', 'method-note'), link('Open the news source ↗', r.url)); return d;
     }
     function filtered() {

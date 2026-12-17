@@ -56,7 +56,7 @@ const policyOverview = (() => {
   function measureDetails(container, measure) {
     const news = measure.count || 0;
     const count = data.counts[measure.code] || 0;
-    const note = paragraph(`${news} matching News ${news === 1 ? "article" : "articles"} · `, "mb-3 text-sm text-slate-300");
+    const note = paragraph(`${news} matching News ${news === 1 ? "article" : "articles"}, `, "mb-3 text-sm text-slate-300");
     const label = `${count} Policy ${count === 1 ? "instance" : "instances"}`;
     note.append(count ? link(label, forCode(measure.code)) : label);
     container.append(note);
@@ -95,7 +95,7 @@ const policyOverview = (() => {
       meta.className = "flex flex-wrap items-center gap-1.5 text-[11px] text-amber-200 font-medium";
       meta.textContent = [m.id, m.year && m.year !== "Unknown" ? m.year : "", m.status ? m.status.toUpperCase() : "", (m.codes || []).join(", ")]
         .filter(Boolean)
-        .join(" · ");
+        .join(" | ");
       card.append(meta);
       if (m.sublocalSite) {
         card.append(paragraph(`Site: ${m.sublocalSite}`, "text-[11px] text-slate-400"));
@@ -138,7 +138,7 @@ const policyOverview = (() => {
       pin.setAttribute("aria-label", `Show ${place.count || 1} Policy measure(s) for ${place.name}`);
       pin.style.cursor = "pointer";
       const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
-      title.textContent = `${place.name} · ${place.count || 1} Policy measure instance(s)`;
+      title.textContent = `${place.name}: ${place.count || 1} Policy measure instance(s)`;
       pin.append(title);
       pin.addEventListener("click", showPlace);
       pin.addEventListener("keydown", event => {

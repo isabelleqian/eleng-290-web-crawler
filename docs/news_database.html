@@ -3,28 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>News database (Filtered Project Corpus · 298 docs)</title>
+  <title>News Database | CITRIS UC Berkeley</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
 
-  <link rel="stylesheet" href="editorial.css?v=20261118-4">
+  <link rel="stylesheet" href="editorial.css?v=20261216-1">
 </head>
 <body class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
   <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
     <div>
-      <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · Active Research Corpus</p>
-      <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">News database</h1>
-      <p class="editorial-subtitle">Filtered Project Corpus · 298 Documents</p>
-      <p class="text-sm text-slate-400 mt-2 max-w-3xl">Curated news, government actions, and research articles directly matching the routing app research scope. Excludes off-topic search hits (distracted driving phone bans, police blotters, corporate earnings, routine paving).</p>
+      <p class="text-xs uppercase tracking-wide text-slate-500">CITRIS UC Berkeley</p>
+      <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">News Database</h1>
+      <p class="text-sm text-slate-400 mt-2 max-w-3xl">298 verified news reports and municipal actions on navigation apps, cut-through traffic, and city-platform agreements.</p>
     </div>
     <div class="flex flex-wrap items-center gap-3">
       <a href="news_database_archive.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-900 text-xs text-slate-300 hover:text-white hover:border-slate-500">View Complete Raw Archive (1,605 docs) &rarr;</a>
       <nav aria-label="Site navigation" class="site-navigation">
-        <a href="index.html" class="site-navigation-link">Overview Map</a>
-        <a href="news_database.html" class="site-navigation-link" aria-current="page">News Database</a>
+        <a href="index.html" class="site-navigation-link">Overview</a>
         <a href="policy_database.html" class="site-navigation-link">Policy Database</a>
-        <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
+        <a href="news_database.html" class="site-navigation-link" aria-current="page">News Database</a>
+        <a href="law_database.html" class="site-navigation-link">Law Database</a>
+        <a href="measure_database.html" class="site-navigation-link">Measure Database</a>
         <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
-        <a href="law_gap_analysis.html" class="site-navigation-link">Law ↔ News Gaps</a>
       </nav>
     </div>
   </header>
@@ -370,7 +369,7 @@
       const needle = query.value.trim();
       if (needle) filterParts.push('"' + needle + '"');
       if (filterParts.length > 0) {
-        count.textContent = list.length + ' of ' + ROWS.length + ' documents (' + filterParts.join(' · ') + ')';
+        count.textContent = list.length + ' of ' + ROWS.length + ' documents (' + filterParts.join(', ') + ')';
       } else {
         count.textContent = list.length + ' of ' + ROWS.length + ' documents';
       }
@@ -670,7 +669,7 @@
     function syncDynamicCounts() {
       const total = ROWS.length;
       const sub = document.querySelector('.editorial-subtitle');
-      if (sub) sub.textContent = `Filtered Project Corpus · ${total} Documents`;
+      if (sub) sub.textContent = `Filtered Project Corpus (${total} Documents)`;
 
       const topicCounts = {};
       ROWS.forEach(r => {
@@ -695,5 +694,8 @@
     parseUrlParams();
     applyFilter();
   </script>
+  <footer class="research-footer max-w-7xl mx-auto">
+    <p>UC Berkeley Alexandre Bayen Research Group | Isabelle Qian, Jia Jun Luo, Zeyun Deng, Yayun Fan, Rebecca Wang</p>
+  </footer>
 </body>
 </html>

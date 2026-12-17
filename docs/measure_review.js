@@ -43,8 +43,8 @@
 
   if (summaryEl && SUMMARY.activeInScopeInstances) {
     summaryEl.textContent =
-      `${SUMMARY.activeInScopeInstances} Active In-Scope Measures · ${SUMMARY.activeSourceDocuments} Policy Documents · ` +
-      `${SUMMARY.uniqueCanonicalLocations} Geocoded U.S. Places (${SUMMARY.codebookCategoryOverlapPctOnMatched}% Category / ${SUMMARY.codebookSubcategoryOverlapPctOnMatched}% Subclass Dual-Audit Convergence)`;
+      `${SUMMARY.activeInScopeInstances} Active Measures | ${SUMMARY.activeSourceDocuments} Policy Documents | ` +
+      `${SUMMARY.uniqueCanonicalLocations} Geocoded Places (${SUMMARY.codebookCategoryOverlapPctOnMatched}% Category, ${SUMMARY.codebookSubcategoryOverlapPctOnMatched}% Subclass Dual-Audit Agreement)`;
   }
 
   // Update audit pill labels with exact live counts
@@ -138,7 +138,7 @@
     pool.forEach(r => r.codes.forEach(c => cCounts.set(c, (cCounts.get(c) || 0) + 1)));
     Array.from(cCounts.keys()).sort().forEach(c => {
       if (activeCat && (!codeMap.get(c) || codeMap.get(c).category !== activeCat)) return;
-      const opt = new Option(`${c} · ${(codeMap.get(c)?.name || c)} (${cCounts.get(c)})`, c);
+      const opt = new Option(`${c}: ${(codeMap.get(c)?.name || c)} (${cCounts.get(c)})`, c);
       if (c === prevCode) opt.selected = true;
       codeSelect.appendChild(opt);
     });
@@ -201,7 +201,7 @@
     if (activeCode && codeMap.has(activeCode)) {
       const def = codeMap.get(activeCode);
       codeDefEl.hidden = false;
-      codeDefEl.textContent = `${def.code} · ${def.name}: ${def.definition}`;
+      codeDefEl.textContent = `${def.code}: ${def.name} — ${def.definition}`;
     } else {
       codeDefEl.hidden = true;
       codeDefEl.textContent = "";
@@ -330,7 +330,7 @@
 
       const srcMeta = document.createElement("div");
       srcMeta.className = "text-[11px] text-slate-400 pt-0.5";
-      srcMeta.textContent = `${row.docTitle} · ${row.publisher || "Policy Commons"} (PC ${row.docId})`;
+      srcMeta.textContent = `${row.docTitle} (${row.publisher || "Policy Commons"}, PC ${row.docId})`;
       c1.appendChild(srcMeta);
 
       const linksDiv = document.createElement("div");
@@ -461,7 +461,7 @@
         btn.type = "button";
         btn.className = "px-2 py-0.5 rounded border border-blue-800/70 bg-blue-950/60 text-blue-200 hover:bg-blue-900 text-[11px] font-semibold transition";
         btn.textContent = code;
-        btn.title = info ? `${code} · ${info.name}: ${info.definition}` : code;
+        btn.title = info ? `${code}: ${info.name} — ${info.definition}` : code;
         btn.addEventListener("click", () => {
           activeCode = activeCode === code ? "" : code;
           codeSelect.value = activeCode;
@@ -519,7 +519,7 @@
             ? "border-blue-700/70 text-blue-300 bg-blue-950/60 hover:bg-blue-900/70"
             : "border-amber-700/70 text-amber-300 bg-amber-950/60 hover:bg-amber-900/70";
         cwLink.className = `inline-block px-2 py-0.5 rounded text-[11px] font-mono font-bold border transition ${relCls}`;
-        cwLink.textContent = `${row.crosswalkId} · ${row.crosswalkInstrumentId}`;
+        cwLink.textContent = `${row.crosswalkId}: ${row.crosswalkInstrumentId}`;
         cwLink.title = `${row.crosswalkRelationship}: ${row.crosswalkInstrumentName || ""}`;
         c6.appendChild(cwLink);
 

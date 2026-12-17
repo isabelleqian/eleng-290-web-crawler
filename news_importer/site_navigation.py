@@ -5,12 +5,12 @@ from pathlib import Path
 
 
 NAV_LINKS = (
-    ("index.html", "Overview Map"),
-    ("news_database.html", "News Database"),
+    ("index.html", "Overview"),
     ("policy_database.html", "Policy Database"),
-    ("law_database.html", "U.S. Law Database"),
+    ("news_database.html", "News Database"),
+    ("law_database.html", "Law Database"),
+    ("measure_database.html", "Measure Database"),
     ("crosswalk.html", "Measure ↔ Law Crosswalk"),
-    ("law_gap_analysis.html", "Law ↔ News Gaps"),
 )
 ARCHIVE_PAGE = "news_database_archive.html"
 # Sub-pages that carry the shared navigation, with the top-level page they highlight.
@@ -38,8 +38,10 @@ def render_site_navigation(page: str, indent: str = "") -> str:
 
 
 def sync_published_navigation(docs: Path) -> None:
-    for page in [*(href for href, _ in NAV_LINKS), ARCHIVE_PAGE, *SUB_PAGES]:
+    for page in [*(href for href, _ in NAV_LINKS if href != "index.html"), ARCHIVE_PAGE, *SUB_PAGES]:
         path = docs / page
+        if not path.is_file():
+            continue
         with path.open(encoding="utf-8", newline="") as stream:
             html = stream.read()
         nav = re.search(r"^([ \t]*)<nav\b[^>]*>.*?</nav>", html, flags=re.MULTILINE | re.DOTALL)
