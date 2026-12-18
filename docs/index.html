@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taxonomy of Routing Apps Laws, Policies, and News</title>
+  <title>Taxonomy of Routing App Laws, Policies, and News</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
@@ -158,10 +158,10 @@
       <div class="max-w-4xl mx-auto">
         <p class="eyebrow" style="margin-bottom: 14px;">CITRIS UC Berkeley</p>
         <h1 class="split in-view" data-split style="font-size: clamp(34px, 4.6vw, 56px) !important; margin: 0 auto 18px !important;">
-          Taxonomy of Routing Apps Laws, Policies, and News
+          Taxonomy of Routing App Laws, Policies, and News
         </h1>
         <p data-reveal="up" class="in-view text-lg sm:text-xl text-[#141414] leading-relaxed max-w-2xl mx-auto" style="--d:1">
-          Build a unified taxonomy and source-traceable database of measures and laws.
+          A unified taxonomy and source-traceable database of measures and laws on routing apps.
         </p>
         <p data-reveal="up" class="in-view text-sm font-semibold text-[#002676] mt-3" style="--d:2">
           Geographic Scope: U.S. nationwide
@@ -185,7 +185,7 @@
         <div class="stat-tile gold" data-reveal="up" style="--d:3">
           <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58]">Verified Laws</div>
           <div class="stat-num mt-1" id="hero-law-count">2,422</div>
-          <div class="text-xs text-[#5F5D58] mt-1">Only <strong>3</strong> directly bind apps</div>
+          <div class="text-xs text-[#5F5D58] mt-1">Only <strong>3</strong> directly bind routing apps</div>
         </div>
         <div class="stat-tile gold" data-reveal="up" style="--d:4">
           <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58]">Legal Gaps</div>
@@ -252,13 +252,10 @@
                   Policy (Gold Square)
                 </span>
               </div>
-              <div class="flex items-center gap-2">
-                <button type="button" id="multi-city-toggle-btn" onclick="toggleMultiCityMode()" aria-pressed="false" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-[#F5F3EF] border border-[#E7E4DF]">
-                  Multi-City <span id="multi-city-toggle-label">OFF</span>
-                </button>
-                <button type="button" id="nationwide-toggle-btn" onclick="toggleNationwideScope()" aria-pressed="false" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-[#F5F3EF] border border-[#E7E4DF]">
-                  National <span id="nationwide-toggle-label">OFF</span>
-                </button>
+              <div class="pill-switch" role="group" aria-label="Select geographic scope">
+                <button type="button" id="scope-btn-local" onclick="setScopeMode('local')" class="active">Local &amp; State</button>
+                <button type="button" id="scope-btn-multicity" onclick="setScopeMode('multicity')">Multi-City</button>
+                <button type="button" id="scope-btn-national" onclick="setScopeMode('national')">National</button>
               </div>
             </div>
 
@@ -342,10 +339,10 @@
           <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF] flex-1">
             <div class="flex items-center justify-between pb-2.5 border-b border-[#E7E4DF]">
               <h3 class="text-sm font-bold text-[#002676]">Place Details</h3>
-              <span id="loc-badge-count" class="text-xs font-bold text-[#002676]">Select a marker</span>
+              <span id="loc-badge-count" class="text-xs font-bold text-[#002676]">Select a place</span>
             </div>
             <div id="location-detail-content" class="mt-3 space-y-2.5 max-h-[340px] overflow-y-auto pr-1 text-xs">
-              <p class="text-[#5F5D58] py-8 text-center">Click any Navy Circle (News) or Gold Square (Policy) on the map to inspect local records.</p>
+              <p class="text-[#5F5D58] py-8 text-center">Click any marker on the map or any place under Most Active Places to view its records here.</p>
             </div>
           </div>
           <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-white">

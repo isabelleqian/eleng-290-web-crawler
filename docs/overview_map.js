@@ -151,30 +151,34 @@
       return (DATA && DATA.locations) ? DATA.locations : [];
     }
 
+    function getScopeCorpusNoun() {
+      if (activeCorpus === 'policy') return 'policy measures';
+      if (activeCorpus === 'news') return 'news articles';
+      return 'news & policy records';
+    }
+
+    function resetPlaceDetailsPrompt() {
+      const badge = document.getElementById('loc-badge-count');
+      if (badge) {
+        badge.textContent = 'Select a place';
+        badge.className = 'text-xs font-bold text-[#002676]';
+      }
+      const detailDiv = document.getElementById('location-detail-content');
+      if (detailDiv) {
+        detailDiv.innerHTML = '<p class="text-[#5F5D58] py-8 text-center">Click any marker on the map or any place under Most Active Places to view its records here.</p>';
+      }
+    }
+
     function syncScopeToggleButtons() {
-      const mcBtn = document.getElementById('multi-city-toggle-btn');
-      const mcLbl = document.getElementById('multi-city-toggle-label');
-      const mcDot = document.getElementById('multi-city-toggle-dot');
-      const nwBtn = document.getElementById('nationwide-toggle-btn');
-      const nwLbl = document.getElementById('nationwide-toggle-label');
-      const nwDot = document.getElementById('nationwide-toggle-dot');
+      const localBtn = document.getElementById('scope-btn-local');
+      const mcBtn = document.getElementById('scope-btn-multicity');
+      const nwBtn = document.getElementById('scope-btn-national');
       const modeBadge = document.getElementById('map-mode-badge');
 
-      if (mcBtn && mcLbl) {
-        mcBtn.setAttribute('aria-pressed', String(isMultiCityMode));
-        mcBtn.className = isMultiCityMode
-          ? 'px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-600 text-white'
-          : 'px-2.5 py-1 rounded-full text-xs font-semibold bg-[#F5F3EF] border border-[#E7E4DF]';
-        mcLbl.textContent = isMultiCityMode ? 'ON' : 'OFF';
-      }
-
-      if (nwBtn && nwLbl) {
-        nwBtn.setAttribute('aria-pressed', String(isNationwideSelected));
-        nwBtn.className = isNationwideSelected
-          ? 'px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-600 text-white'
-          : 'px-2.5 py-1 rounded-full text-xs font-semibold bg-[#F5F3EF] border border-[#E7E4DF]';
-        nwLbl.textContent = isNationwideSelected ? 'ON' : 'OFF';
-      }
+      const activeScope = isMultiCityMode ? 'multicity' : isNationwideSelected ? 'national' : 'local';
+      if (localBtn) localBtn.classList.toggle('active', activeScope === 'local');
+      if (mcBtn) mcBtn.classList.toggle('active', activeScope === 'multicity');
+      if (nwBtn) nwBtn.classList.toggle('active', activeScope === 'national');
 
       if (modeBadge) {
         if (isMultiCityMode) {
@@ -185,43 +189,79 @@
           modeBadge.textContent = 'National & Platform-Wide';
         } else {
           modeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-800 text-slate-300 border border-slate-700';
-          modeBadge.textContent = 'Primary Locations';
+          modeBadge.textContent = 'Local & State';
         }
       }
     }
 
-    function toggleMultiCityMode() {
-      isMultiCityMode = !isMultiCityMode;
-      isNationwideSelected = false;
-      setNationwideHighlight(false);
+    function setScopeMode(mode) {
+      if (mode === 'multicity') {
+        isMultiCityMode = true;
+        isNationwideSelected = false;
+        setNationwideHighlight(false);
+      } else if (mode === 'national') {
+        isMultiCityMode = false;
+        isNationwideSelected = true;
+        setNationwideHighlight(true);
+      } else {
+        isMultiCityMode = false;
+        isNationwideSelected = false;
+        setNationwideHighlight(false);
+      }
       selectedLocation = null;
       syncScopeToggleButtons();
-
       updateNationwideHud();
       renderMap();
       renderLeaderboard();
 
+      const noun = getScopeCorpusNoun();
+      const year = getActiveYear();
+
       if (isMultiCityMode && DATA.multi_city) {
         const mc = DATA.multi_city;
-        const year = getActiveYear();
         let articles = mc.articles || [];
         if (year !== 'ALL') {
           articles = isCumulativeMode ? articles.filter(a => a.year <= year) : articles.filter(a => a.year === year);
         }
-        document.getElementById('loc-badge-count').textContent = `${articles.length} Multi-City`;
-        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-amber-300 bg-amber-500/10 px-2.5 py-0.5 rounded-full border border-amber-500/30';
+        const badge = document.getElementById('loc-badge-count');
+        badge.textContent = `${articles.length} Multi-City`;
+        badge.className = 'text-xs font-bold text-[#92400e] bg-[#FEF7E0] px-2.5 py-0.5 rounded-full border border-[#FDB515]/50';
         const detailDiv = document.getElementById('location-detail-content');
         detailDiv.innerHTML = `
-          <div class="bg-amber-950/30 border border-amber-700/50 rounded-lg p-3 text-xs mb-3">
-            <div class="font-bold text-amber-300">Multi-City Coverage Mode</div>
-            <p class="text-slate-300 mt-1">Map pins and leaderboard now show cities mentioned inside multi-city pilots and roundups (without double-counting primary city totals).</p>
+          <div class="bg-[#FEF7E0] border border-[#FDB515]/50 rounded-lg p-3 text-xs mb-3">
+            <div class="font-bold text-[#002676]">Multi-City Coverage</div>
+            <p class="text-[#5F5D58] mt-1">Map pins and Most Active Places show places mentioned inside multi-city ${noun} (without double-counting single-place totals).</p>
           </div>
         `;
         articles.forEach(art => appendArticleCard(detailDiv, art));
+      } else if (isNationwideSelected && DATA.nationwide) {
+        const nw = DATA.nationwide;
+        let articles = nw.articles || [];
+        if (year !== 'ALL') {
+          articles = isCumulativeMode ? articles.filter(a => a.year <= year) : articles.filter(a => a.year === year);
+        }
+        const badge = document.getElementById('loc-badge-count');
+        badge.textContent = `${articles.length} National`;
+        badge.className = 'text-xs font-bold text-[#002676] bg-white px-2.5 py-0.5 rounded-full border border-[#E7E4DF]';
+        const detailDiv = document.getElementById('location-detail-content');
+        detailDiv.innerHTML = `
+          <div class="bg-white border border-[#E7E4DF] rounded-lg p-3 text-xs mb-3">
+            <div class="font-bold text-[#002676]">National &amp; Platform-Wide</div>
+            <p class="text-[#5F5D58] mt-1">U.S.-wide ${noun} with no single city or state (e.g., federal rules or platform-wide updates).</p>
+          </div>
+        `;
+        if (articles.length === 0) {
+          detailDiv.innerHTML += `<div class="text-[#5F5D58] text-center py-6">No national ${noun} dated ${year}.</div>`;
+        } else {
+          articles.forEach(art => appendArticleCard(detailDiv, art));
+        }
       } else {
-        document.getElementById('loc-badge-count').textContent = 'Select a Pin';
-        document.getElementById('location-detail-content').innerHTML = '<div class="text-slate-500 text-center py-6">Click any pin or bar to inspect articles.</div>';
+        resetPlaceDetailsPrompt();
       }
+    }
+
+    function toggleMultiCityMode() {
+      setScopeMode(isMultiCityMode ? 'local' : 'multicity');
     }
     let zoomBehavior = null;
     let currentZoomK = 1.0;
@@ -927,9 +967,9 @@
       renderMap();
       renderLeaderboard();
       renderTimelineBarChart();
-      document.getElementById('loc-badge-count').textContent = 'Select marker or US card';
+      document.getElementById('loc-badge-count').textContent = 'Select a place';
       document.getElementById('location-detail-content').innerHTML =
-        '<div class="text-slate-400 text-center py-8">Click any News circle (●), Policy diamond (◆), leaderboard city, or the United States dock to inspect records. <a class="text-blue-200 underline" href="policy_measure_review.html">Open Policy Measure DB</a></div>';
+        '<p class="text-[#5F5D58] py-8 text-center">Click any marker on the map or any place under Most Active Places to view its records here.</p>';
     }
 
     function initDashboard() {
@@ -1363,59 +1403,7 @@
     }
 
     function toggleNationwideScope() {
-      isNationwideSelected = !isNationwideSelected;
-      isMultiCityMode = false;
-      setNationwideHighlight(isNationwideSelected);
-      selectedLocation = null;
-      syncScopeToggleButtons();
-      updateNationwideHud();
-      renderMap();
-      renderLeaderboard();
-
-      if (!isNationwideSelected) {
-        document.getElementById('loc-badge-count').textContent = 'Select a Pin';
-        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-slate-400 bg-slate-800 px-2.5 py-0.5 rounded-full border border-slate-700';
-        document.getElementById('location-detail-content').innerHTML = '<div class="text-slate-500 text-center py-6">Click any pin or bar to inspect articles.</div>';
-        return;
-      }
-
-      const year = getActiveYear();
-      const nw = DATA.nationwide;
-      
-      let articles = [];
-      if (year === 'ALL') {
-        articles = nw.articles;
-      } else if (isCumulativeMode) {
-        articles = nw.articles.filter(a => a.year <= year);
-      } else {
-        articles = nw.articles.filter(a => a.year === year);
-      }
-
-      document.getElementById('loc-badge-count').textContent = `${articles.length} National`;
-      document.getElementById('loc-badge-count').className = 'text-xs font-bold text-sky-400 bg-sky-500/10 px-2.5 py-0.5 rounded-full border border-sky-500/20';
-
-      const detailDiv = document.getElementById('location-detail-content');
-      detailDiv.innerHTML = `
-        <div class="bg-sky-950/40 border border-sky-800/60 rounded-lg p-3 text-xs mb-3">
-          <div class="font-bold text-sky-300 flex items-center gap-1.5">
-            <span>National &amp; Platform-Wide</span>
-          </div>
-          <p class="text-slate-300 mt-1">
-            U.S.-wide articles with no single city or state (federal rules, app-wide updates).
-          </p>
-        </div>
-      `;
-
-      if (articles.length === 0) {
-        detailDiv.innerHTML += `
-          <div class="text-slate-500 text-center py-6">
-            No United States or unpinned articles dated ${year}.
-          </div>
-        `;
-        return;
-      }
-
-      articles.forEach(art => appendArticleCard(detailDiv, art));
+      setScopeMode(isNationwideSelected ? 'local' : 'national');
     }
 
     function updateSelectedEraCard() {
