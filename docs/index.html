@@ -180,7 +180,7 @@
         <div class="stat-tile" data-reveal="up" style="--d:2">
           <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58]">News Incidents</div>
           <div class="stat-num mt-1" id="hero-news-count">298</div>
-          <div class="text-xs text-[#5F5D58] mt-1">Across <strong>86 U.S. cities</strong></div>
+          <div class="text-xs text-[#5F5D58] mt-1">Across <strong>86 U.S. places</strong></div>
         </div>
         <div class="stat-tile gold" data-reveal="up" style="--d:3">
           <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58]">Verified Laws</div>
@@ -189,8 +189,8 @@
         </div>
         <div class="stat-tile gold" data-reveal="up" style="--d:4">
           <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58]">Legal Gaps</div>
-          <div class="stat-num mt-1" id="hero-gap-count">301</div>
-          <div class="text-xs text-[#5F5D58] mt-1"><strong>54%</strong> lack a direct remedy</div>
+          <div class="stat-num mt-1" id="hero-gap-count" style="font-size: clamp(24px, 2.3vw, 32px);">44% / 62%</div>
+          <div class="text-xs text-[#5F5D58] mt-1"><strong>Policy</strong> / <strong>News</strong> with no enforceable law</div>
         </div>
       </div>
     </section>
@@ -384,9 +384,279 @@
       </div>
     </section>
 
+    <!-- 3B. CROSSWALK OVERVIEW (DATA SUMMARY & GAP THEMES) -->
+    <section class="story-section" id="finding-crosswalk-overview">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Matching local policies and news to active law shows that 44% of policy measures and 62% of news cases have no enforceable law.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal="up" style="--d:1">
+        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Crosswalk Match Outcomes</h3>
+          </div>
+          <div id="viz-crosswalk-outcomes"></div>
+        </div>
+
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white">
+          <h3 class="text-base font-bold text-[#002676] mb-3">Six Legal Gap Themes</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs" id="viz-gap-themes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3C. CONCLUSION 1: CORE LEGAL GAP ON APPS & ROUTE CHOICE -->
+    <section class="story-section" id="finding-core-gap">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Across both news and policy, the core legal gap is on navigation apps themselves, particularly on how these apps choose routes.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Legal Coverage: Apps vs. Street Tools</h3>
+            <div class="flex items-center gap-3 text-xs font-semibold">
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full inline-block bg-[#002676]"></span> Covered by Law</span>
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full inline-block bg-[#FDB515]"></span> No Enforceable Law</span>
+            </div>
+          </div>
+          <div id="viz-core-gap"></div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">App &amp; Data Measures (Policy)</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">Only 1 of 204 Directly Tied</div>
+            <p class="text-sm text-[#5F5D58] mt-1">Just <strong>0.5%</strong> of app &amp; data measures tie directly to a specific law: compared with <strong>50%</strong> (28 of 56) of traditional street tools.</p>
+          </div>
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">How Apps Choose Routes (News)</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">137 of 139 Have No Enforceable Law</div>
+            <p class="text-sm text-[#5F5D58] mt-1"><strong>99%</strong> of news stories about how apps choose routes have no enforceable law behind them, and <strong>0</strong> U.S. laws govern route choice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3C. CONCLUSION 2: NO UPFRONT APP LAW (NJ SAFER APP EXCEPTION) -->
+    <section class="story-section" id="finding-tier1-void">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Only one state directly regulates navigation apps, and even there the law is reactive.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">2,422 Active U.S. Laws by Regulatory Target</h3>
+            <span class="text-xs font-semibold text-[#92400e] bg-[#FEF7E0] px-3 py-1 rounded-full">Direct App Laws: 0.1% (3 of 2,422)</span>
+          </div>
+          <div class="w-full h-6 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+            <div style="width:1.2%; background:#FDB515;" title="Direct App Laws: 3 (0.1%)"></div>
+            <div style="width:58.8%; background:#002676;" title="Road &amp; Driver Controls: 1,436 (59.3%)"></div>
+            <div style="width:40%; background:#94a3b8;" title="General &amp; Connected Rules: 983 (40.6%)"></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4 text-xs">
+            <div><strong class="text-[#92400e]">Direct App Laws (3, 0.1%)</strong><br><span class="text-[#5F5D58]">New Jersey emergency rerouting orders only.</span></div>
+            <div><strong class="text-[#002676]">Road &amp; Driver Rules (1,436, 59.3%)</strong><br><span class="text-[#5F5D58]">Traffic rules binding drivers or road agencies (e.g., turns, speed, weight).</span></div>
+            <div><strong class="text-[#5F5D58]">General &amp; Connected (983, 40.6%)</strong><br><span class="text-[#5F5D58]">Signage manuals and privacy or public-records laws.</span></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]" data-reveal="up" style="--d:2">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">The One Exception: NJ SAFER APP Act</div>
+          <div class="text-lg font-bold text-[#002676] mt-1">N.J. Stat. § 39:4-215.4 (eff. Apr. 2026)</div>
+          <blockquote class="mt-3 pl-3 border-l-2 border-[#FDB515] text-xs text-[#141414] leading-relaxed">
+            Lets the Attorney General order a navigation system to detour or reroute traffic <strong>"when its guidance contributes to an ongoing emergency traffic condition"</strong> ($1,000–$5,000/day fine for non-compliance).
+          </blockquote>
+          <p class="text-xs text-[#5F5D58] mt-3">
+            Even in New Jersey, enforcement is strictly <strong>reactive</strong>: zero U.S. laws set routing standards in advance or require data sharing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3E. CONCLUSION 3: UNENFORCEABLE GOVERNMENT-APP EFFORTS -->
+    <section class="story-section" id="finding-voluntary-efforts">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Many government efforts to work directly with navigation apps have no legal backing and thus cannot be legally enforced.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Legal Backing Among Direct Government–App Efforts</h3>
+            <div class="flex items-center gap-3 text-xs font-semibold">
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full inline-block bg-[#002676]"></span> General Authority</span>
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full inline-block bg-[#FDB515]"></span> No Enforceable Law</span>
+            </div>
+          </div>
+          <div id="viz-gov-app-efforts"></div>
+          <p class="text-xs text-[#5F5D58] mt-4 pt-3 border-t border-[#E7E4DF]">
+            <strong>0</strong> measures in any of these five categories are directly tied to a law binding navigation apps.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Example: Los Angeles Pilot Proposal</div>
+            <div class="text-base font-bold text-[#002676] mt-1">Routes of Health Report (2021)</div>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[#FDB515] text-xs text-[#141414] leading-relaxed">
+              "...the City proposed creating a pilot program to work with navigation providers to restrict traffic in certain areas in exchange for data sharing."
+              <span class="block text-[11px] text-[#5F5D58] mt-1">— Safe Routes Partnership &amp; Nelson\Nygaard (2021)</span>
+            </blockquote>
+            <p class="text-xs text-[#5F5D58] mt-2.5">Google and Waze declined, leaving L.A. with no legal way to condition data sharing on routing limits.</p>
+          </div>
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">Example: Berkeley Truck-Route Request</div>
+            <div class="text-base font-bold text-[#002676] mt-1">City Council Letter to Google (2021)</div>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[#002676] text-xs text-[#141414] leading-relaxed">
+              "We request that you incorporate commercial vehicle restrictions from both state and local jurisdictions in Google Maps and Waze as soon as possible."
+              <span class="block text-[11px] text-[#5F5D58] mt-1">— Berkeley City Council Referral (Mar. 2021)</span>
+            </blockquote>
+            <p class="text-xs text-[#5F5D58] mt-2.5">Without a binding statute, cities can only ask platforms to honor local truck-weight limits.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3F. CONCLUSION 4: TRADITIONAL STREET TOOLS HAVE STRONG LEGAL BACKING -->
+    <section class="story-section" id="finding-traditional-tools">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Traditional street interventions (e.g., road closures) are consistently supported by existing state law.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Legal Backing Among Traditional Street Tools</h3>
+            <div class="flex items-center gap-3 text-xs font-semibold">
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#065f46]"></span> Directly Tied</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#002676]"></span> General Authority</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#FDB515]"></span> No Enforceable Law</span>
+            </div>
+          </div>
+          <div id="viz-traditional-tools"></div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Example: Bellevue, WA (WAC 308-330-265)</div>
+            <div class="text-base font-bold text-[#002676] mt-1">Express Authority for Peak Turn Bans</div>
+            <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+              Washington’s Model Traffic Ordinance expressly lets traffic engineers ban turns during peak hours. That gave Bellevue direct legal backing for <strong>14</strong> turn measures and cut peak left turns by <strong>75–80%</strong>.
+            </p>
+          </div>
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">Example: San Francisco (Cal. AB 773)</div>
+            <div class="text-base font-bold text-[#002676] mt-1">Statewide Slow Streets Authorization</div>
+            <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+              California enacted <strong>AB 773 (Cal. Veh. Code § 21101(f))</strong> to expressly authorize local Slow Streets closures, anchoring San Francisco’s <strong>140+</strong> neighborhood traffic-calming sites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3G. CONCLUSION 5: NATIONAL SCOPE VS. FEDERAL LAW -->
+    <section class="story-section" id="finding-federal-gap">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Over a quarter of documented news cases on navigation apps are national in scope, yet most lack any backing from federal law.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <h3 class="text-base font-bold text-[#002676] mb-4">National News Scope &amp; Federal Legal Backing</h3>
+
+          <div class="mb-5">
+            <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1.5">
+              <span class="text-[#002676] font-bold">Where News Cases Happen (n = 298)</span>
+              <span class="text-[#5F5D58]"><strong>27%</strong> national / companywide (80)</span>
+            </div>
+            <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+              <div style="width:73%; background:#94a3b8;" title="Local, state, or multi-city: 218 (73%)"></div>
+              <div style="width:27%; background:#002676;" title="National / companywide: 80 (27%)"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-[#5F5D58] mt-1">
+              <span>Local, state, or multi-city: <strong>218</strong> (73%)</span>
+              <span>National / companywide: <strong>80</strong> (27%)</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1.5">
+              <span class="text-[#002676] font-bold">Federal Backing for Those 80 National Cases</span>
+              <span class="text-[#92400e]"><strong>68%</strong> no enforceable federal law (54)</span>
+            </div>
+            <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+              <div style="width:32%; background:#002676;" title="General federal law: 26 (32%)"></div>
+              <div style="width:68%; background:#FDB515;" title="No enforceable federal law: 54 (68%)"></div>
+            </div>
+            <div class="flex justify-between text-[11px] text-[#5F5D58] mt-1">
+              <span>Directly tied: <strong>0</strong> · General federal law: <strong>26</strong> (32%)</span>
+              <span>No enforceable federal law: <strong>54</strong> (68%)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]" data-reveal="up" style="--d:2">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Why Federal Law Misses Them</div>
+          <div class="text-base font-bold text-[#002676] mt-1 mb-3">What the 65 Federal Laws Actually Cover</div>
+          <div class="space-y-2.5 text-xs">
+            <div class="flex items-center justify-between py-1.5 border-b border-[#E7E4DF]">
+              <span class="font-semibold text-[#92400e]">Direct navigation-app laws</span>
+              <span class="font-bold text-[#92400e]">0</span>
+            </div>
+            <div class="flex items-center justify-between py-1.5 border-b border-[#E7E4DF]">
+              <span class="text-[#141414]">General highway &amp; signage rules</span>
+              <span class="font-bold text-[#002676]">19</span>
+            </div>
+            <div class="flex items-center justify-between py-1.5 border-b border-[#E7E4DF]">
+              <span class="text-[#141414]">Commercial truck weight &amp; route rules</span>
+              <span class="font-bold text-[#002676]">16</span>
+            </div>
+            <div class="flex items-center justify-between py-1.5">
+              <span class="text-[#141414]">Transportation planning &amp; research</span>
+              <span class="font-bold text-[#002676]">13</span>
+            </div>
+          </div>
+          <p class="text-[11px] text-[#5F5D58] mt-3">
+            The remaining 17 federal provisions cover transit, speed, tolls, and privacy: none regulate routing apps.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3H. CONCLUSION 6: EMERGING APP-DRIVEN RISKS OUTSIDE TRADITIONAL TOOLS -->
+    <section class="story-section" id="finding-emerging-risks">
+      <h2 class="split mb-4 max-w-4xl" data-split data-reveal="up">Some emerging app-driven risks (e.g., emergency evacuation routing) fall outside traditional traffic tools.</h2>
+      <p class="text-sm text-[#5F5D58] mb-8 max-w-3xl" data-reveal="up">Nine news reports carry no conventional traffic-management code, and news coverage and city council referrals repeatedly describe four app-specific issues that standard traffic-engineering manuals do not cover:</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" data-reveal="up" style="--d:1">
+        <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Crowdsourced Alerts</div>
+          <div class="text-base font-bold text-[#002676] mt-1">Police &amp; Checkpoint Pins</div>
+          <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+            Police in New York and Los Angeles objected to Waze police and DUI-checkpoint pins, but platforms cited First Amendment protections.
+          </p>
+        </div>
+
+        <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-white">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">Emergency Delays</div>
+          <div class="text-base font-bold text-[#002676] mt-1">Wildfire &amp; Flood Routing</div>
+          <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+            During fast-moving wildfires (such as L.A.’s 2017 Skirball Fire), apps routed drivers toward active hazard zones before closures reached maps.
+          </p>
+        </div>
+
+        <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">Map Manipulation</div>
+          <div class="text-base font-bold text-[#002676] mt-1">Virtual Jam Spoofing</div>
+          <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+            Residents and demonstrators used clusters of phones or false hazard reports to fake traffic jams and deflect cut-through drivers.
+          </p>
+        </div>
+
+        <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-white">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Autonomous Fleets</div>
+          <div class="text-base font-bold text-[#002676] mt-1">AV Road-Hazard Feeds</div>
+          <p class="text-xs text-[#5F5D58] mt-2 leading-relaxed">
+            Autonomous fleets such as Waymo began feeding onboard pothole and hazard detections to Waze and municipal maintenance queues.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- 4. MEASURES -->
     <section class="story-section" id="finding-measures">
-      <h2 class="split mb-8 max-w-3xl" data-split data-reveal="up">News focuses on routing disputes, while cities rely on voluntary data sharing.</h2>
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">News coverage focuses on cut-through traffic disputes, while city policies focus on data sharing and map updates.</h2>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
@@ -402,49 +672,48 @@
 
         <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
           <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
-            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">E3: Route Guidance</div>
-            <div class="text-2xl font-bold text-[#002676] mt-1">198 News Reports, 0 Laws</div>
-            <p class="text-sm text-[#5F5D58] mt-1">Most public disputes target how apps choose routes, yet no federal or state statute sets routing standards.</p>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">News Focus: Route Guidance</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">139 Primary News Stories</div>
+            <p class="text-sm text-[#5F5D58] mt-1">Nearly half of all news coverage (47%) centers on how apps route commuters onto local streets, alongside street bans and truck limits.</p>
           </div>
           <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
-            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">F1 &amp; E4: Data &amp; Map Updates</div>
-            <div class="text-2xl font-bold text-[#002676] mt-1">170 Policy Instances</div>
-            <p class="text-sm text-[#5F5D58] mt-1">Municipalities primarily use voluntary data feeds and map correction requests rather than enforceable rules.</p>
+            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Policy Focus: Map Updates &amp; Data Feeds</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">114 Primary Policy Measures</div>
+            <p class="text-sm text-[#5F5D58] mt-1">Roughly 44% of government policy records focus on submitting map corrections (60) and sharing 511/work-zone data feeds (54).</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. LAWS & CROSSWALK -->
-    <section class="story-section" id="finding-law-gaps">
-      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Traffic laws regulate drivers; only one state directly regulates routing apps, leaving 54% of incidents without a legal remedy.</h2>
+    <!-- 4B. CONCLUSION 8: POLICY IMPLEMENTATION BOTTLENECK -->
+    <section class="story-section" id="finding-implementation">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Nearly half of documented government policies are stuck at the proposal stage.</h2>
 
-      <div class="border border-[#E7E4DF] rounded-2xl p-6 bg-white mb-6" data-reveal="up" style="--d:1">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <h3 class="text-base font-bold text-[#002676]">2,422 Verified U.S. Laws by Regulatory Target</h3>
-          <span class="text-xs font-semibold text-[#92400e] bg-[#FEF7E0] px-3 py-1 rounded-full">Direct App Mandates: 0.1% (3 laws)</span>
-        </div>
-        <div class="w-full h-7 rounded-full overflow-hidden flex border border-[#E7E4DF]">
-          <div style="width:1.2%; background:#FDB515;" title="Tier 1: 3 Direct Mandates (0.1%)"></div>
-          <div style="width:58.8%; background:#002676;" title="Tier 2: 1,436 Driver & Road Controls (59.3%)"></div>
-          <div style="width:40%; background:#94a3b8;" title="Tier 3: 983 Connected Frameworks (40.6%)"></div>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4 text-xs">
-          <div><strong class="text-[#92400e]">Direct App Mandates (3, 0.1%)</strong><br><span class="text-[#5F5D58]">New Jersey emergency rerouting orders only.</span></div>
-          <div><strong class="text-[#002676]">Indirect Driver Controls (1,436, 59.3%)</strong><br><span class="text-[#5F5D58]">Speed, turn &amp; weight rules binding drivers.</span></div>
-          <div><strong class="text-[#5F5D58]">Connected Frameworks (983, 40.6%)</strong><br><span class="text-[#5F5D58]">Signage manuals, privacy &amp; public data laws.</span></div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal="up" style="--d:2">
-        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]">
-          <h3 class="text-base font-bold text-[#002676] mb-4">Crosswalk Match Outcomes (558 Records)</h3>
-          <div id="viz-crosswalk-outcomes"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white" data-reveal="up" style="--d:1">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Policy Implementation Stage by Type (n = 260)</h3>
+            <div class="flex flex-wrap items-center gap-3 text-xs font-semibold">
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#FDB515]"></span> Proposed</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#38bdf8]"></span> Piloted</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#065f46]"></span> Implemented</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#cbd5e1]"></span> Unspecified</span>
+            </div>
+          </div>
+          <div id="viz-implementation-stage"></div>
         </div>
 
-        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white">
-          <h3 class="text-base font-bold text-[#002676] mb-3">Six Legal Gap Themes</h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs" id="viz-gap-themes"></div>
+        <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#92400e]">Data &amp; Coordination</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">39% Implemented</div>
+            <p class="text-sm text-[#5F5D58] mt-1">Agency data feeds and coordination programs are the most likely to be active operations (<strong>43 of 109</strong>).</p>
+          </div>
+          <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#002676]">Street Controls Stall Most Often</div>
+            <div class="text-2xl font-bold text-[#002676] mt-1">66% Still Unbuilt Proposals</div>
+            <p class="text-sm text-[#5F5D58] mt-1"><strong>37 of 56</strong> roadway and calming measures sit at the proposal stage awaiting engineering review or funding.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -616,6 +885,133 @@
       renderNewsTimeline(wave);
     };
 
+    function renderCoreGapViz() {
+      const container = document.getElementById("viz-core-gap");
+      if (!container) return;
+      const groups = [
+        {
+          heading: "Policy Inventory (n = 260)",
+          rows: [
+            { label: "App & data measures (n = 204)", coveredPct: 46, gapPct: 54, gapCount: 110 },
+            { label: "Traditional street tools (n = 56)", coveredPct: 91, gapPct: 9, gapCount: 5 }
+          ]
+        },
+        {
+          heading: "News Corpus (n = 298)",
+          rows: [
+            { label: "How apps choose routes (n = 139)", coveredPct: 1, gapPct: 99, gapCount: 137 },
+            { label: "Traditional street tools (n = 132)", coveredPct: 80, gapPct: 20, gapCount: 26 }
+          ]
+        }
+      ];
+      container.innerHTML = groups.map(g => `
+        <div class="mb-5 last:mb-0">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-[#5F5D58] mb-2">${g.heading}</div>
+          ${g.rows.map(r => `
+            <div class="mb-3 last:mb-0">
+              <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1">
+                <span class="text-[#002676] font-bold">${r.label}</span>
+                <span class="text-[#5F5D58]"><strong>${r.gapPct}%</strong> no enforceable law (${r.gapCount})</span>
+              </div>
+              <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+                <div style="width:${r.coveredPct}%; background:#002676;" title="Covered by law: ${r.coveredPct}%"></div>
+                <div style="width:${r.gapPct}%; background:#FDB515;" title="No enforceable law: ${r.gapPct}%"></div>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      `).join("");
+    }
+
+    function renderGovAppEffortsViz() {
+      const container = document.getElementById("viz-gov-app-efforts");
+      if (!container) return;
+      const rows = [
+        { label: "Designated-street routing bans (n = 8)", assocPct: 0, gapPct: 100, gapCount: 8 },
+        { label: "Official data feeds (n = 54)", assocPct: 22, gapPct: 78, gapCount: 42 },
+        { label: "Waze / platform MOUs (n = 12)", assocPct: 33, gapPct: 67, gapCount: 8 },
+        { label: "Route-guidance requests (n = 16)", assocPct: 38, gapPct: 63, gapCount: 10 },
+        { label: "Map-correction requests (n = 60)", assocPct: 58, gapPct: 42, gapCount: 25 }
+      ];
+      container.innerHTML = rows.map(r => `
+        <div class="mb-3.5 last:mb-0">
+          <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1">
+            <span class="text-[#002676] font-bold">${r.label}</span>
+            <span class="text-[#5F5D58]"><strong>${r.gapPct}%</strong> no enforceable law (${r.gapCount})</span>
+          </div>
+          <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+            <div style="width:${r.assocPct}%; background:#002676;" title="General authority: ${r.assocPct}%"></div>
+            <div style="width:${r.gapPct}%; background:#FDB515;" title="No enforceable law: ${r.gapPct}%"></div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderTraditionalToolsViz() {
+      const container = document.getElementById("viz-traditional-tools");
+      if (!container) return;
+      const groups = [
+        {
+          heading: "Policy Inventory",
+          rows: [
+            { label: "Turn restrictions (n = 16)", tiedPct: 88, assocPct: 12, gapPct: 0, backedLabel: "100% backed (14 tied)" },
+            { label: "Speed humps & calming (n = 7)", tiedPct: 14, assocPct: 86, gapPct: 0, backedLabel: "100% backed (1 tied)" },
+            { label: "Signal timing (n = 11)", tiedPct: 45, assocPct: 27, gapPct: 28, backedLabel: "73% backed (5 tied)" }
+          ]
+        },
+        {
+          heading: "News Corpus",
+          rows: [
+            { label: "Truck & weight limits (n = 35)", tiedPct: 0, assocPct: 100, gapPct: 0, backedLabel: "100% backed" },
+            { label: "Closures & diverters (n = 22)", tiedPct: 0, assocPct: 100, gapPct: 0, backedLabel: "100% backed" }
+          ]
+        }
+      ];
+      container.innerHTML = groups.map(g => `
+        <div class="mb-5 last:mb-0">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-[#5F5D58] mb-2">${g.heading}</div>
+          ${g.rows.map(r => `
+            <div class="mb-3 last:mb-0">
+              <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1">
+                <span class="text-[#002676] font-bold">${r.label}</span>
+                <span class="text-[#065f46]"><strong>${r.backedLabel}</strong></span>
+              </div>
+              <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+                <div style="width:${r.tiedPct}%; background:#065f46;" title="Directly Tied: ${r.tiedPct}%"></div>
+                <div style="width:${r.assocPct}%; background:#002676;" title="General Authority: ${r.assocPct}%"></div>
+                <div style="width:${r.gapPct}%; background:#FDB515;" title="No Enforceable Law: ${r.gapPct}%"></div>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      `).join("");
+    }
+
+    function renderImplementationStageViz() {
+      const container = document.getElementById("viz-implementation-stage");
+      if (!container) return;
+      const rows = [
+        { label: "All policy measures (n = 260)", prop: 46.9, pilot: 3.1, impl: 35.0, unspec: 15.0 },
+        { label: "Traditional street tools (n = 56)", prop: 66.1, pilot: 8.9, impl: 21.4, unspec: 3.6 },
+        { label: "Platform & routing rules (n = 95)", prop: 49.5, pilot: 0.0, impl: 37.9, unspec: 12.6 },
+        { label: "Data & coordination (n = 109)", prop: 34.9, pilot: 2.8, impl: 39.4, unspec: 22.9 }
+      ];
+      container.innerHTML = rows.map(r => `
+        <div class="mb-4 last:mb-0">
+          <div class="flex flex-wrap justify-between gap-2 text-xs font-semibold mb-1">
+            <span class="text-[#002676] font-bold">${r.label}</span>
+            <span class="text-[#5F5D58]"><strong>${Math.round(r.prop)}%</strong> proposed · <strong>${Math.round(r.impl)}%</strong> implemented</span>
+          </div>
+          <div class="w-full h-4 rounded-full overflow-hidden flex border border-[#E7E4DF]">
+            <div style="width:${r.prop}%; background:#FDB515;" title="Proposed: ${r.prop}%"></div>
+            <div style="width:${r.pilot}%; background:#38bdf8;" title="Piloted: ${r.pilot}%"></div>
+            <div style="width:${r.impl}%; background:#065f46;" title="Implemented: ${r.impl}%"></div>
+            <div style="width:${r.unspec}%; background:#cbd5e1;" title="Unspecified: ${r.unspec}%"></div>
+          </div>
+        </div>
+      `).join("");
+    }
+
     function renderTopMeasuresViz() {
       const container = document.getElementById("viz-top-measures");
       const pCounts = (window.POLICY_AUDIT_SUMMARY && window.POLICY_AUDIT_SUMMARY.codeCounts) || {};
@@ -655,28 +1051,57 @@
     function renderCrosswalkSummaryViz() {
       const pSum = window.POLICY_CROSSWALK_SUMMARY || {};
       const gSum = window.GAP_ANALYSIS || {};
-      const tied = (pSum.directly_tied || 0) + ((gSum.by_relationship && gSum.by_relationship["Directly Tied"]) || 0);
-      const assoc = (pSum.potentially_associated || 0) + ((gSum.by_relationship && gSum.by_relationship["Potentially Associated"]) || 0);
-      const gaps = (pSum.unaddressed_gaps || 0) + ((gSum.by_relationship && gSum.by_relationship["Unaddressed Gap"]) || 0);
-      const total = Math.max(1, tied + assoc + gaps);
+      const pTied = pSum.directly_tied || 29;
+      const pAssoc = pSum.potentially_associated || 116;
+      const pGaps = pSum.unaddressed_gaps || 115;
+      const pTotal = Math.max(1, pTied + pAssoc + pGaps);
 
-      const heroGap = document.getElementById("hero-gap-count");
-      if (heroGap && gaps) heroGap.textContent = String(gaps);
+      const nTied = (gSum.by_relationship && gSum.by_relationship["Directly Tied"]) || 11;
+      const nAssoc = (gSum.by_relationship && gSum.by_relationship["Potentially Associated"]) || 101;
+      const nGaps = (gSum.by_relationship && gSum.by_relationship["Unaddressed Gap"]) || 186;
+      const nTotal = Math.max(1, nTied + nAssoc + nGaps);
 
-      document.getElementById("viz-crosswalk-outcomes").innerHTML = [
-        { label: "Directly Tied", val: tied, color: "#065f46", desc: "Express statute covers action" },
-        { label: "Potentially Associated", val: assoc, color: "#002676", desc: "Enabling state/local authority" },
-        { label: "Unaddressed Gaps", val: gaps, color: "#FDB515", desc: "No enforceable routing rule" }
-      ].map(item => `
-        <div class="mb-3.5 last:mb-0">
-          <div class="flex justify-between text-xs font-bold mb-1">
-            <span>${item.label}</span>
-            <span>${item.val} (${Math.round((item.val / total) * 100)}%)</span>
-          </div>
-          <div class="hbar-track"><div class="hbar-fill" style="width:${(item.val / total) * 100}%; background:${item.color};"></div></div>
-          <div class="text-[11px] text-[#5F5D58] mt-0.5">${item.desc}</div>
+      const corpora = [
+        {
+          title: `Policy Measures (n = ${pTotal})`,
+          tied: pTied, assoc: pAssoc, gaps: pGaps, total: pTotal
+        },
+        {
+          title: `News Cases (n = ${nTotal})`,
+          tied: nTied, assoc: nAssoc, gaps: nGaps, total: nTotal
+        }
+      ];
+
+      document.getElementById("viz-crosswalk-outcomes").innerHTML = `
+        <div class="flex flex-wrap items-center gap-3 text-[11px] font-semibold mb-4">
+          <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#065f46]"></span> Directly Tied</span>
+          <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#002676]"></span> General Authority</span>
+          <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block bg-[#FDB515]"></span> No Enforceable Law</span>
         </div>
-      `).join("");
+        ${corpora.map(c => {
+          const tiedPct = Math.round((c.tied / c.total) * 100);
+          const assocPct = Math.round((c.assoc / c.total) * 100);
+          const gapPct = 100 - tiedPct - assocPct;
+          return `
+            <div class="mb-5 last:mb-0">
+              <div class="flex justify-between text-xs font-bold text-[#002676] mb-1.5">
+                <span>${c.title}</span>
+                <span class="text-[#92400e]">${gapPct}% no enforceable law</span>
+              </div>
+              <div class="w-full h-5 rounded-full overflow-hidden flex border border-[#E7E4DF] bg-white">
+                <div style="width:${tiedPct}%; background:#065f46;" title="Directly Tied: ${c.tied} (${tiedPct}%)"></div>
+                <div style="width:${assocPct}%; background:#002676;" title="General Authority: ${c.assoc} (${assocPct}%)"></div>
+                <div style="width:${gapPct}%; background:#FDB515;" title="No Enforceable Law: ${c.gaps} (${gapPct}%)"></div>
+              </div>
+              <div class="flex justify-between text-[11px] text-[#5F5D58] mt-1.5">
+                <span>Tied: <strong>${c.tied}</strong> (${tiedPct}%)</span>
+                <span>General: <strong>${c.assoc}</strong> (${assocPct}%)</span>
+                <span>Gap: <strong>${c.gaps}</strong> (${gapPct}%)</span>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      `;
 
       const themes = [
         { tag: "Voluntary MOUs", desc: "Data pacts lack routing control." },
@@ -699,6 +1124,10 @@
       if (typeof initDashboard === "function") initDashboard();
       renderPolicyTimeline();
       renderNewsTimeline(0);
+      renderCoreGapViz();
+      renderGovAppEffortsViz();
+      renderTraditionalToolsViz();
+      renderImplementationStageViz();
       renderTopMeasuresViz();
       renderCrosswalkSummaryViz();
     });
