@@ -261,7 +261,7 @@ td span[class*="border"], td div[class*="rounded"] { border-color: var(--rule) !
 /* Map styling */
 #us-map-svg { background: #fafaf8; }
 .county-path { fill: #efefeb; stroke: #d4d4cf; stroke-width: .35px; cursor: pointer; }
-.county-path:hover, .county-shaded-active:hover { stroke: var(--blue) !important; fill: var(--gold) !important; }
+.county-path:hover, .county-shaded-active:hover { filter: brightness(0.96); }
 .county-mesh { fill: none; stroke: #d4d4cf; stroke-width: .35px; pointer-events: none; }
 .state-path, .state-mesh { fill: none; stroke: #92928d; stroke-width: 1px; pointer-events: none; }
 .nationwide-active { stroke: var(--blue) !important; fill: #e4e4de !important; }

@@ -141,6 +141,8 @@
     let isPlaying = false;
     let playInterval = null;
     let selectedLocation = null;
+    let selectedCountyFips = null;
+    let hoveredCountyFips = null;
     let isNationwideSelected = false;
     let isMultiCityMode = false;
 
@@ -165,7 +167,7 @@
       }
       const detailDiv = document.getElementById('location-detail-content');
       if (detailDiv) {
-        detailDiv.innerHTML = '<p class="text-[#5F5D58] py-8 text-center">Click any marker on the map or any place under Most Active Places to view its records here.</p>';
+        detailDiv.innerHTML = '<p class="text-[#5F5D58] py-8 text-center">Click any marker or county on the map, or any place under Most Active Places, to view its records here.</p>';
       }
     }
 
@@ -209,6 +211,7 @@
         setNationwideHighlight(false);
       }
       selectedLocation = null;
+      selectedCountyFips = null;
       syncScopeToggleButtons();
       updateNationwideHud();
       renderMap();
@@ -558,39 +561,60 @@
       const activeYear = getActiveYear();
       const matchedCities = FIPS_TO_LOCATIONS[fipsCode] || [];
       let totalCount = 0;
+      let newsCount = 0;
+      let policyCount = 0;
       let dominantGov = 'City';
       let dominantColor = '#002676';
       let maxCnt = -1;
       const matchedLocs = [];
 
-      // Check municipal/county policy coverage specifically mapped to this county
+      const countFor = (subLoc) => {
+        if (!subLoc) return 0;
+        if (activeYear === 'ALL') return subLoc.total_count || 0;
+        if (isCumulativeMode) {
+          return Object.keys(subLoc.years || {}).reduce((acc, yr) => (yr <= activeYear ? acc + subLoc.years[yr] : acc), 0);
+        }
+        return (subLoc.years && subLoc.years[activeYear]) || 0;
+      };
+
+      // Check municipal/county coverage specifically mapped to this county
       if (matchedCities.length > 0) {
         getActiveMapLocations().forEach(loc => {
           if (matchedCities.includes(loc.name)) {
-            let cnt = 0;
-            if (activeYear === 'ALL') {
-              cnt = loc.total_count;
-            } else if (isCumulativeMode) {
-              Object.keys(loc.years).forEach(yr => { if (yr <= activeYear) cnt += loc.years[yr]; });
-            } else {
-              cnt = loc.years[activeYear] || 0;
-            }
+            const cnt = countFor(loc);
 
             if (cnt > 0) {
               totalCount += cnt;
+              if (activeCorpus === 'news') {
+                newsCount += cnt;
+              } else if (activeCorpus === 'policy') {
+                policyCount += cnt;
+              } else {
+                newsCount += countFor(loc.news_loc);
+                policyCount += countFor(loc.policy_loc);
+              }
               matchedLocs.push(loc);
               if (cnt > maxCnt) {
                 maxCnt = cnt;
                 dominantGov = getLocationGov(loc);
-                dominantColor = getGovColor(dominantGov);
               }
             }
           }
         });
       }
 
+      if (newsCount > 0 && policyCount > 0) {
+        dominantColor = 'url(#dual-hatch-pattern)';
+      } else if (policyCount > 0) {
+        dominantColor = '#FDB515';
+      } else {
+        dominantColor = '#002676';
+      }
+
       return {
         count: totalCount,
+        newsCount,
+        policyCount,
         topGov: dominantGov,
         color: dominantColor,
         cities: matchedCities,
@@ -651,6 +675,7 @@
     }
 
     function resetZoom() {
+      selectedCountyFips = null;
       if (zoomBehavior) {
         d3.select("#us-map-svg").transition().duration(600).ease(d3.easeCubicOut).call(zoomBehavior.transform, d3.zoomIdentity);
       }
@@ -727,36 +752,37 @@
 
     // Dynamic County Region Shading & Bubble Cross-Fading Engine
     function updateCountyShading(k) {
-      // Smooth morphing threshold:
-      // k < 2.2: National Bubble Mode (shadeFactor = 0, bubbleOpacity = 1)
-      // 2.2 <= k < 3.2: Cross-fade transition between bubbles and shaded regions
-      // k >= 3.2: County Shaded Boundary View (shadeFactor = 1, bubbleOpacity = 0)
-      const shadeFactor = Math.min(1, Math.max(0, (k - 2.2) / 1.0));
-      const bubbleOpacity = Math.max(0, 1 - (k - 2.2) / 0.9);
+      // Crisp staggered handoff:
+      // - Bubbles fade out: 2.2x -> 2.6x
+      // - County shading fades in: 2.3x -> 2.8x
+      // - Region names fade in after bubbles clear: 2.6x -> 3.0x
+      const bubbleOpacity = Math.max(0, Math.min(1, 1 - (k - 2.2) / 0.4));
+      const shadeFactor = Math.min(1, Math.max(0, (k - 2.3) / 0.5));
 
-      // 1. Cross-fade point bubbles layer
+      // 1. Cross-fade point bubbles layer (hide when zoomed into county view)
       const bubbleLayer = d3.select("#map-bubbles-layer");
       const bubbleLabelsLayer = d3.select("#map-bubble-labels-layer");
       bubbleLayer.style("opacity", bubbleOpacity);
       bubbleLabelsLayer.style("opacity", bubbleOpacity);
       bubbleLayer.style("pointer-events", bubbleOpacity <= 0.05 ? "none" : "auto");
 
-      // 2. Cross-fade county region shading - strictly for active policy coverage
+      // 2. County shading: Blue = News only, Gold = Policy only, Diagonal Stripes = Both
       d3.selectAll(".county-path").each(function(d) {
         if (!d || !d.id) return;
         const countyEl = d3.select(this);
         const policy = getCountyActivePolicy(d.id);
 
         if (policy.count > 0 && shadeFactor > 0) {
-          // Shaded region with distinct municipal policy color matching legend
+          const strokeFallback = (policy.newsCount > 0 && policy.policyCount > 0)
+            ? "#002676"
+            : policy.color;
           countyEl
             .classed("county-shaded-active", true)
             .style("fill", policy.color)
-            .style("fill-opacity", 0.75 * shadeFactor)
-            .style("stroke", shadeFactor > 0.3 ? policy.color : "#b8b8b1")
-            .style("stroke-width", `${Math.max(0.4, (1.2 * shadeFactor + 0.3) / k)}px`);
+            .style("fill-opacity", 0.78 * shadeFactor)
+            .style("stroke", shadeFactor > 0.3 ? strokeFallback : "#b8b8b1")
+            .style("stroke-width", `${Math.max(0.4, (1.0 * shadeFactor + 0.3) / k)}px`);
         } else {
-          // Default unshaded base county
           countyEl
             .classed("county-shaded-active", false)
             .style("fill", "#efefeb")
@@ -766,30 +792,49 @@
         }
       });
 
-      // 3. Proportional Region Name Labels (Top-Center of Shaded Regions)
+      // Draw hovered / selected county black outlines ABOVE county & state meshes
+      const outlineLayer = d3.select("#map-county-outline-layer");
+      if (outlineLayer && !outlineLayer.empty()) {
+        outlineLayer.selectAll("path").remove();
+        const outlineIds = [];
+        if (hoveredCountyFips && hoveredCountyFips !== selectedCountyFips && fipsFeatureMap[hoveredCountyFips]) {
+          outlineIds.push({ id: hoveredCountyFips, isSelected: false });
+        }
+        if (selectedCountyFips && fipsFeatureMap[selectedCountyFips]) {
+          outlineIds.push({ id: selectedCountyFips, isSelected: true });
+        }
+        if (outlineIds.length > 0) {
+          const geoPath = d3.geoPath();
+          outlineIds.forEach(item => {
+            outlineLayer.append("path")
+              .datum(fipsFeatureMap[item.id])
+              .attr("d", geoPath)
+              .style("fill", "none")
+              .style("stroke", "#141414")
+              .style("stroke-width", item.isSelected ? `${Math.max(0.8, 2.4 / k)}px` : `${Math.max(0.6, 1.6 / k)}px`)
+              .style("stroke-linejoin", "round");
+          });
+        }
+      }
+
+      // 3. Proportional Region Name Labels (appear after bubbles clear: 2.6x -> 3.0x)
       const regionLabelsLayer = d3.select("#map-city-labels-layer");
       if (regionLabelsLayer && !regionLabelsLayer.empty()) {
-        if (k < 2.0) {
+        if (k < 2.6) {
           regionLabelsLayer.style("opacity", "0");
         } else {
-          // Smooth fade in as bubbles morph into shaded regions
-          const layerOpacity = Math.min(1, (k - 2.0) / 0.8);
+          const layerOpacity = Math.min(1, (k - 2.6) / 0.4);
           regionLabelsLayer.style("opacity", `${layerOpacity}`);
 
-          // Target screen font size: smoothly scales from 9.0px up to 13.5px with zoom
-          const targetScreenFs = Math.min(13.5, Math.max(9.0, 8.5 + (k - 2.0) * 0.85));
+          const targetScreenFs = Math.min(13.5, Math.max(9.0, 8.5 + (k - 2.6) * 0.85));
           const targetStrokeWidth = Math.max(0.4, 2.2 / k);
 
           regionLabelsLayer.selectAll(".region-name-label").each(function() {
             const textEl = d3.select(this);
             const geomW = parseFloat(textEl.attr("data-geom-width") || 20);
             const nameLen = parseFloat(textEl.attr("data-name-len") || 8);
-
-            // Screen width of the region at current zoom k
             const regionScreenWidth = geomW * k;
-            // Font size that fits within 92% of region width
             const fitScreenFs = (regionScreenWidth * 0.92) / (nameLen * 0.55);
-            // Proportional and legible: bounded between 8.5px minimum and targetScreenFs
             const screenFs = Math.min(targetScreenFs, Math.max(8.5, fitScreenFs));
             const svgFs = screenFs / k;
 
@@ -801,15 +846,25 @@
         }
       }
 
-      // 4. Update Zoom Tier Badge
+      // 4. Update Zoom Tier Badge & Dynamic Legend
       let tierName = "National Bubble View";
-      if (k >= 3.2) {
+      if (k >= 2.8) {
         tierName = "County Shaded View";
       } else if (k >= 2.2) {
-        tierName = "Morphing to Shaded Regions";
+        tierName = "Morphing to Counties";
       }
       const badgeEl = document.getElementById("zoom-badge-text");
       if (badgeEl) badgeEl.textContent = `${k.toFixed(1)}x (${tierName})`;
+
+      const isZoomedLegend = k >= 2.5;
+      const newsLbl = document.getElementById("legend-news-label");
+      const policyLbl = document.getElementById("legend-policy-label");
+      const bothLegend = document.getElementById("legend-shape-both");
+      if (newsLbl) newsLbl.textContent = isZoomedLegend ? "News (Blue County)" : "News (Navy Circle)";
+      if (policyLbl) policyLbl.textContent = isZoomedLegend ? "Policy (Gold County)" : "Policy (Gold Square)";
+      if (bothLegend) {
+        bothLegend.classList.toggle("hidden", !(isZoomedLegend && activeCorpus === "all"));
+      }
     }
 
     function handleZoom(event) {
@@ -838,27 +893,28 @@
         stateLabelsLayer.style("opacity", "0.7");
       }
 
-      // 5. Counter-scale circle bubbles AND policy squares & stroke
+      // 5. Counter-scale circle bubbles AND policy squares & stroke (shrink smoothly as you zoom in)
+      const markerScale = k > 1.2 ? Math.pow(k, 1.05) : Math.pow(k, 0.85);
       d3.selectAll(".city-bubble").each(function() {
         const el = d3.select(this);
         const baseR = parseFloat(el.attr("data-base-r") || el.attr("r") || 10);
         const cx = parseFloat(el.attr("data-base-x") || el.attr("cx") || 0);
         const cy = parseFloat(el.attr("data-base-y") || el.attr("cy") || 0);
-        const dx = parseFloat(el.attr("data-offset-x") || 0) / Math.pow(k, 0.42);
+        const dx = parseFloat(el.attr("data-offset-x") || 0) / markerScale;
         const tag = this.tagName.toLowerCase();
         if (tag === "rect") {
-          const r = baseR / Math.pow(k, 0.42);
+          const r = baseR / markerScale;
           const x = cx + dx;
-          el.attr("x", x - r).attr("y", cy - r).attr("width", r * 2).attr("height", r * 2).attr("rx", Math.max(1.5, r * 0.25));
+          el.attr("x", x - r).attr("y", cy - r).attr("width", r * 2).attr("height", r * 2).attr("rx", Math.max(0.6, r * 0.25));
         } else if (tag === "polygon") {
-          const r = baseR / Math.pow(k, 0.42);
+          const r = baseR / markerScale;
           const x = cx + dx;
           el.attr("points", `${x},${cy - r} ${x + r},${cy} ${x},${cy + r} ${x - r},${cy}`);
         } else {
           el.attr("cx", cx + dx);
-          el.attr("r", baseR / Math.pow(k, 0.42));
+          el.attr("r", baseR / markerScale);
         }
-        el.style("stroke-width", `${Math.max(0.7, 1.8 / k)}px`);
+        el.style("stroke-width", `${Math.max(0.35, 1.8 / k)}px`);
       });
 
       // 6. Counter-scale bubble/diamond numeric text & keep centered on offset markers
@@ -867,10 +923,10 @@
         const baseFs = parseFloat(el.attr("data-base-fs") || 10);
         if (el.attr("data-base-x")) {
           const cx = parseFloat(el.attr("data-base-x"));
-          const dx = parseFloat(el.attr("data-offset-x") || 0) / Math.pow(k, 0.42);
+          const dx = parseFloat(el.attr("data-offset-x") || 0) / markerScale;
           el.attr("x", cx + dx);
         }
-        el.style("font-size", `${Math.max(5.5, baseFs / Math.pow(k, 0.35))}px`);
+        el.style("font-size", `${Math.max(2.0, baseFs / markerScale)}px`);
       });
     }
 
@@ -955,6 +1011,7 @@
       DATA = corpusDataset(mode);
       activeYearIndex = DATA.all_years.length; // Reset to All Years on corpus switch
       selectedLocation = null;
+      selectedCountyFips = null;
       isNationwideSelected = false;
       isMultiCityMode = false;
       setNationwideHighlight(false);
@@ -1457,6 +1514,39 @@
           counties.forEach(f => {
             fipsFeatureMap[f.id] = f;
           });
+
+          // Supplement CITY_TO_COUNTY automatically using D3 point-in-polygon for any city with (lat, lon)
+          const pointInCounty = (pt, feature) => {
+            const geom = feature && feature.geometry;
+            if (!geom) return false;
+            if (geom.type === 'Polygon') {
+              return geom.coordinates.length > 0 && d3.polygonContains(geom.coordinates[0], pt);
+            }
+            if (geom.type === 'MultiPolygon') {
+              return geom.coordinates.some(poly => poly.length > 0 && d3.polygonContains(poly[0], pt));
+            }
+            return false;
+          };
+          const allCorpusLocs = []
+            .concat((window.NEWS_DASHBOARD_DATA && window.NEWS_DASHBOARD_DATA.locations) || [])
+            .concat((window.POLICY_DASHBOARD_DATA && window.POLICY_DASHBOARD_DATA.locations) || [])
+            .concat((DATA && DATA.locations) || []);
+          allCorpusLocs.forEach(loc => {
+            if (!loc || !loc.name || loc.name.includes('(State)')) return;
+            if (CITY_TO_COUNTY[loc.name]) return;
+            if (typeof loc.lat !== 'number' || typeof loc.lon !== 'number') return;
+            const projected = projectCoords(loc.lat, loc.lon);
+            if (!projected) return;
+            const pt = [projected.x, projected.y];
+            const match = counties.find(f => pointInCounty(pt, f));
+            if (match && match.id) {
+              if (!FIPS_TO_LOCATIONS[match.id]) FIPS_TO_LOCATIONS[match.id] = [];
+              if (!FIPS_TO_LOCATIONS[match.id].includes(loc.name)) {
+                FIPS_TO_LOCATIONS[match.id].push(loc.name);
+              }
+            }
+          });
+
           countiesLayer.selectAll("path")
             .data(counties)
             .join("path")
@@ -1466,8 +1556,16 @@
               return `county-path ${hasPolicy}`;
             })
             .attr("id", d => "county-" + (d.id || ""))
-            .on("mouseenter", (event, d) => handleCountyHover(event, d))
-            .on("mouseleave", hideTooltip)
+            .on("mouseenter", function(event, d) {
+              hoveredCountyFips = d.id;
+              updateCountyShading(currentZoomK);
+              handleCountyHover(event, d);
+            })
+            .on("mouseleave", () => {
+              hoveredCountyFips = null;
+              hideTooltip();
+              updateCountyShading(currentZoomK);
+            })
             .on("click", (event, d) => handleCountyClick(event, d, path));
 
           // Render Interior County Mesh (Crisp boundaries between adjacent counties)
@@ -1475,6 +1573,8 @@
             .datum(topojson.mesh(us, us.objects.counties, (a, b) => a !== b))
             .attr("d", path)
             .attr("class", "county-mesh");
+
+          renderActiveCountyLabels();
         }
 
         // 2. Render State Boundaries & Outer Nation Outline
@@ -1546,22 +1646,32 @@
       const title = `${countyName}, ${stateCode}`;
       const srcLabel = activeCorpus === 'policy' ? 'Policy Measures' : activeCorpus === 'news' ? 'News Articles' : 'News & Policy Records';
       let body = "";
+      const clickHint = currentZoomK >= 2.8
+        ? ''
+        : 'Click to zoom into county view.';
       if (policy.count > 0) {
-        body = `<div class="text-amber-400 font-bold mb-1">${policy.count} ${srcLabel}</div>` +
-               `<div class="text-slate-300">Coverage: <strong class="text-white">${policy.cities.join(", ")}</strong> (${policy.topGov})</div>` +
-               `<div class="text-[11px] text-slate-400 mt-1">Click shaded county to inspect local records.</div>`;
+        const splitText = activeCorpus === 'all'
+          ? `(${policy.newsCount} News · ${policy.policyCount} Policy)`
+          : '';
+        const localHint = currentZoomK >= 2.8
+          ? 'Click county to inspect local records.'
+          : 'Click to zoom and inspect local records.';
+        body = `<div class="text-[#002676] font-bold mb-1">${policy.count} ${srcLabel} <span class="font-normal text-[#5F5D58]">${splitText}</span></div>` +
+               `<div class="text-[#5F5D58]">Places: <strong class="text-[#141414]">${policy.cities.join(", ")}</strong></div>` +
+               `<div class="text-[11px] text-[#5F5D58] mt-1">${localHint}</div>`;
       } else if (policy.statewideCount > 0) {
-        body = `<div class="text-amber-300 font-bold mb-1">${policy.statewideCount} Statewide ${srcLabel}</div>` +
-               `<div class="text-slate-300">Jurisdiction: <strong class="text-white">${stateName}</strong></div>` +
-               `<div class="text-[11px] text-slate-400 mt-1">Click to zoom and inspect regional records.</div>`;
+        body = `<div class="text-[#92400e] font-bold mb-1">${policy.statewideCount} Statewide ${srcLabel}</div>` +
+               `<div class="text-[#5F5D58]">Jurisdiction: <strong class="text-[#141414]">${stateName}</strong></div>` +
+               (clickHint ? `<div class="text-[11px] text-[#5F5D58] mt-1">${clickHint}</div>` : '');
       } else {
-        body = `<div class="text-slate-400 font-medium">Jurisdiction: ${stateName}</div>` +
-               `<div class="text-slate-500 text-[11px] mt-0.5">Click to zoom into county view.</div>`;
+        body = `<div class="text-[#5F5D58] font-medium">Jurisdiction: ${stateName}</div>` +
+               (clickHint ? `<div class="text-[#5F5D58] text-[11px] mt-0.5">${clickHint}</div>` : '');
       }
       showTooltip(event, title, body);
     }
 
     function handleCountyClick(event, d, path) {
+      selectedCountyFips = d.id;
       const stateCode = STATE_FIPS_MAP[d.id.slice(0, 2)] || "";
       const stateName = STATE_NAME_MAP[stateCode] || stateCode;
       const rawName = (d.properties && d.properties.name) ? d.properties.name : "County";
@@ -1570,15 +1680,18 @@
       // Smoothly zoom in to the centroid of this county if from national view
       const centroid = path.centroid(d);
       if (centroid && !isNaN(centroid[0]) && !isNaN(centroid[1])) {
-        if (currentZoomK < 3.2) {
+        if (currentZoomK < 2.8) {
           zoomToCoords(centroid[0], centroid[1], 4.8);
         }
       }
 
       const policy = getCountyActivePolicy(d.id);
+      updateCountyShading(currentZoomK);
 
-      if (policy.locations && policy.locations.length > 0) {
+      if (policy.locations && policy.locations.length === 1) {
         selectLocation(policy.locations[0], false);
+      } else if (policy.locations && policy.locations.length > 1) {
+        renderCountyMultiLocationView(countyName, stateCode, policy);
       } else {
         // Present county jurisdiction overview card
         selectedLocation = null;
@@ -1590,23 +1703,94 @@
           renderMap();
         }
 
-        document.getElementById('loc-badge-count').textContent = `County Jurisdiction`;
-        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-slate-400 bg-slate-800 px-2.5 py-0.5 rounded-full border border-slate-700';
+        document.getElementById('loc-badge-count').textContent = `County Overview`;
+        document.getElementById('loc-badge-count').className = 'text-xs font-bold text-[#002676] bg-white px-2.5 py-0.5 rounded-full border border-[#E7E4DF]';
 
         const detailDiv = document.getElementById('location-detail-content');
         detailDiv.innerHTML = `
-          <div class="bg-slate-950 p-3.5 rounded-lg border border-slate-800 text-xs mb-3 space-y-2">
-            <div class="font-bold text-white text-sm flex items-center gap-2">
-              <span>🏛️</span> <span>${countyName}, ${stateCode}</span>
+          <div class="bg-white p-3.5 rounded-lg border border-[#E7E4DF] text-xs mb-3 space-y-2">
+            <div class="font-bold text-[#002676] text-sm">
+              ${countyName}, ${stateCode}
             </div>
-            <div class="text-[11px] text-slate-400 font-mono">FIPS: ${d.id} • State Jurisdiction: ${stateName}</div>
-            <p class="text-slate-300 text-xs leading-relaxed mt-2">
-              No specific municipal street bans or local anti-shortcut ordinances were identified specifically inside this county in the research corpus.
-              Traffic management across this county is governed under ${stateName} DOT highway specifications and federal routing standards.
+            <div class="text-[11px] text-[#5F5D58]">FIPS: ${d.id} · State: ${stateName}</div>
+            <p class="text-[#5F5D58] text-xs leading-relaxed mt-2">
+              No specific municipal or county records were mapped directly inside this county in the research corpus.
             </p>
           </div>
         `;
       }
+    }
+
+    function renderCountyMultiLocationView(countyName, stateCode, policy, activeLocName = null) {
+      selectedLocation = null;
+      const activeYear = getActiveYear();
+      const getLocArticles = (loc) => {
+        const list = loc.articles || [];
+        if (activeYear === 'ALL') return list;
+        if (isCumulativeMode) return list.filter(a => a.year <= activeYear);
+        return list.filter(a => a.year === activeYear);
+      };
+
+      const locsSorted = [...policy.locations]
+        .map(loc => ({ loc, arts: getLocArticles(loc) }))
+        .filter(item => item.arts.length > 0)
+        .sort((a, b) => b.arts.length - a.arts.length);
+
+      const shownItems = activeLocName
+        ? locsSorted.filter(item => item.loc.name === activeLocName)
+        : locsSorted;
+      const totalShown = shownItems.reduce((sum, item) => sum + item.arts.length, 0);
+
+      const badge = document.getElementById('loc-badge-count');
+      if (badge) {
+        badge.textContent = `${totalShown} ${totalShown === 1 ? 'Record' : 'Records'}`;
+        badge.className = 'text-xs font-bold text-[#002676] bg-white px-2.5 py-0.5 rounded-full border border-[#E7E4DF]';
+      }
+
+      const detailDiv = document.getElementById('location-detail-content');
+      detailDiv.innerHTML = '';
+
+      const header = document.createElement('div');
+      header.className = 'bg-white p-3 rounded-lg border border-[#E7E4DF] text-xs mb-3';
+      header.innerHTML = `
+        <div class="font-bold text-[#002676] text-sm">${countyName}, ${stateCode}</div>
+        <div class="text-[11px] text-[#5F5D58] mt-0.5">${locsSorted.length} places in this county · click a place to filter</div>
+        <div id="county-place-pills" class="flex flex-wrap gap-1.5 mt-2"></div>
+      `;
+      detailDiv.appendChild(header);
+
+      const pillsWrap = header.querySelector('#county-place-pills');
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.textContent = `All (${locsSorted.reduce((s, x) => s + x.arts.length, 0)})`;
+      allBtn.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold cursor-pointer';
+      allBtn.style.cssText = !activeLocName
+        ? 'background:#002676; color:#ffffff; border:1px solid #002676;'
+        : 'background:#F5F3EF; color:#002676; border:1px solid #E7E4DF;';
+      allBtn.onclick = () => renderCountyMultiLocationView(countyName, stateCode, policy, null);
+      pillsWrap.appendChild(allBtn);
+
+      locsSorted.forEach(({ loc, arts }) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = `${loc.name.split(',')[0]} (${arts.length})`;
+        btn.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-semibold cursor-pointer';
+        btn.style.cssText = activeLocName === loc.name
+          ? 'background:#002676; color:#ffffff; border:1px solid #002676;'
+          : 'background:#F5F3EF; color:#002676; border:1px solid #E7E4DF;';
+        btn.onclick = () => renderCountyMultiLocationView(countyName, stateCode, policy, loc.name);
+        pillsWrap.appendChild(btn);
+      });
+
+      shownItems.forEach(({ loc, arts }) => {
+        if (!activeLocName) {
+          const subHdr = document.createElement('div');
+          subHdr.className = 'text-[11px] font-bold uppercase tracking-wider text-[#5F5D58] mt-3 mb-1.5';
+          subHdr.textContent = `${loc.name} (${arts.length})`;
+          detailDiv.appendChild(subHdr);
+        }
+        arts.forEach(art => appendArticleCard(detailDiv, art));
+      });
     }
 
     function renderMap() {
@@ -1686,22 +1870,34 @@
         const countyInfo = CITY_TO_COUNTY[loc.name];
         const countyLabel = countyInfo ? ` (${countyInfo.county})` : '';
 
+        const isStateLoc = Boolean(loc.name && loc.name.includes('(State)'));
+        const markerScaleNow = currentZoomK > 1.2 ? Math.pow(currentZoomK, 1.05) : Math.pow(currentZoomK, 0.85);
+
+        const getBaseRadius = (count) => (activeYear === 'ALL')
+          ? Math.min(28, Math.max(7.5, Math.sqrt(count) * 5.6))
+          : Math.min(25, Math.max(8, Math.sqrt(count) * 8.5));
+
         const drawMarker = (shape, subLoc, count, offsetXBase) => {
           if (count <= 0) return;
           const govType = getLocationGov(subLoc);
           const isPolicy = shape === 'diamond';
           const fillColor = isPolicy ? '#FDB515' : '#002676';
           const strokeColor = isPolicy ? '#002676' : '#ffffff';
-          const baseRadius = (activeYear === 'ALL')
-            ? Math.min(28, Math.max(7.5, Math.sqrt(count) * 5.6))
-            : Math.min(25, Math.max(8, Math.sqrt(count) * 8.5));
-          const rScaled = baseRadius / Math.pow(currentZoomK, 0.42);
-          const dx = offsetXBase / Math.pow(currentZoomK, 0.42);
+          const baseRadius = getBaseRadius(count);
+          const rScaled = baseRadius / markerScaleNow;
+          const dx = offsetXBase / markerScaleNow;
           const drawX = coords.x + dx;
           const drawY = coords.y;
 
           const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
           g.setAttribute('class', 'cursor-pointer');
+          if (isStateLoc) {
+            g.setAttribute('data-is-state', '1');
+            if (currentZoomK >= 2.2) {
+              g.style.opacity = '0';
+              g.style.pointerEvents = 'none';
+            }
+          }
           g.onclick = () => selectLocation(loc, true);
 
           let shapeEl;
@@ -1757,9 +1953,13 @@
             text.setAttribute('dominant-baseline', 'central');
             text.setAttribute('fill', isPolicy ? '#002676' : '#ffffff');
             text.setAttribute('data-base-fs', baseFontSize);
-            text.setAttribute('font-size', `${Math.max(5.5, baseFontSize / Math.pow(currentZoomK, 0.35))}px`);
+            text.setAttribute('font-size', `${Math.max(2.0, baseFontSize / markerScaleNow)}px`);
             text.setAttribute('font-weight', 'bold');
             text.setAttribute('class', 'bubble-count-text pointer-events-none select-none');
+            if (isStateLoc) {
+              text.setAttribute('data-is-state', '1');
+              if (currentZoomK >= 2.2) text.style.opacity = '0';
+            }
             text.textContent = count;
             bubbleLabelsLayer.appendChild(text);
           }
@@ -1779,8 +1979,8 @@
           const pCnt = countForLoc(loc.policy_loc);
           totalActiveHere = nCnt + pCnt;
           if (nCnt > 0 && pCnt > 0) {
-            // Place circle & diamond cleanly side-by-side so neither hides the other!
-            const sep = Math.min(13, Math.max(7, (Math.sqrt(nCnt) + Math.sqrt(pCnt)) * 2.1));
+            // Place circle & square cleanly side-by-side based on their actual radii
+            const sep = (getBaseRadius(nCnt) + getBaseRadius(pCnt)) * 0.58;
             drawMarker('circle', loc.news_loc, nCnt, -sep);
             drawMarker('diamond', loc.policy_loc, pCnt, sep);
           } else if (nCnt > 0) {
@@ -1791,32 +1991,52 @@
         }
 
         if (totalActiveHere === 0) return;
-
-        // Dynamic Shaded Region Name Label on Top-Center (revealed when morphed into shaded region)
-        if (cityLabelsLayer && !loc.name.includes('(State)')) {
-          const geom = getLocationRegionGeom(loc);
-          if (geom && geom.width > 0) {
-            const displayName = loc.name.split(',')[0].trim();
-            const coordKey = `${geom.centerX.toFixed(1)}_${geom.topY.toFixed(1)}`;
-            const dupIndex = coordUsageMap[coordKey] || 0;
-            coordUsageMap[coordKey] = dupIndex + 1;
-            const yOffset = dupIndex * Math.max(2.8, geom.height * 0.16);
-
-            const labelText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-            labelText.setAttribute('x', geom.centerX);
-            labelText.setAttribute('y', geom.topY + yOffset);
-            labelText.setAttribute('class', 'region-name-label pointer-events-none select-none');
-            labelText.setAttribute('data-geom-width', geom.width);
-            labelText.setAttribute('data-name-len', displayName.length);
-            labelText.textContent = displayName;
-
-            cityLabelsLayer.appendChild(labelText);
-          }
-        }
       });
+
+      renderActiveCountyLabels();
 
       // Synchronize county shading & bubble cross-fade for active timeframe
       updateCountyShading(currentZoomK);
+    }
+
+    function renderActiveCountyLabels() {
+      const cityLabelsLayer = document.getElementById('map-city-labels-layer');
+      if (!cityLabelsLayer || typeof d3 === 'undefined') return;
+      cityLabelsLayer.innerHTML = '';
+
+      const geoPath = d3.geoPath();
+      Object.keys(FIPS_TO_LOCATIONS).forEach(fips => {
+        const feature = fipsFeatureMap[fips];
+        if (!feature) return;
+        const policy = getCountyActivePolicy(fips);
+        if (policy.count <= 0) return;
+
+        const centroid = geoPath.centroid(feature);
+        const bounds = geoPath.bounds(feature);
+        if (!centroid || isNaN(centroid[0]) || isNaN(centroid[1])) return;
+
+        const stateCode = STATE_FIPS_MAP[fips.slice(0, 2)] || '';
+        const rawName = (feature.properties && feature.properties.name) ? feature.properties.name : '';
+        if (!rawName) return;
+        const countyLabel = rawName + (
+          rawName.toLowerCase().includes('city') ||
+          rawName.toLowerCase().includes('parish') ||
+          rawName.toLowerCase().includes('borough') ||
+          stateCode === 'DC'
+            ? ''
+            : ' County'
+        );
+        const geomWidth = Math.max(10, bounds[1][0] - bounds[0][0]);
+
+        const labelText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        labelText.setAttribute('x', centroid[0]);
+        labelText.setAttribute('y', centroid[1]);
+        labelText.setAttribute('class', 'region-name-label pointer-events-none select-none');
+        labelText.setAttribute('data-geom-width', geomWidth);
+        labelText.setAttribute('data-name-len', countyLabel.length);
+        labelText.textContent = countyLabel;
+        cityLabelsLayer.appendChild(labelText);
+      });
     }
 
     function renderLeaderboard() {

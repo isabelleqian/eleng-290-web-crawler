@@ -245,11 +245,23 @@
               <div class="flex flex-wrap items-center gap-4">
                 <span id="legend-shape-news" class="inline-flex items-center gap-2 font-bold text-[#002676]">
                   <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="#002676" stroke="#ffffff" stroke-width="1.5"/></svg>
-                  News (Navy Circle)
+                  <span id="legend-news-label">News (Navy Circle)</span>
                 </span>
                 <span id="legend-shape-policy" class="inline-flex items-center gap-2 font-bold text-[#92400e]">
                   <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" rx="2.5" fill="#FDB515" stroke="#002676" stroke-width="1.5"/></svg>
-                  Policy (Gold Square)
+                  <span id="legend-policy-label">Policy (Gold Square)</span>
+                </span>
+                <span id="legend-shape-both" class="hidden inline-flex items-center gap-2 font-bold text-[#002676]">
+                  <svg width="14" height="14" viewBox="0 0 14 14">
+                    <defs>
+                      <pattern id="legend-stripe" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                        <rect width="2" height="4" fill="#002676"/>
+                        <rect x="2" width="2" height="4" fill="#FDB515"/>
+                      </pattern>
+                    </defs>
+                    <rect x="1.5" y="1.5" width="11" height="11" rx="2.5" fill="url(#legend-stripe)" stroke="#141414" stroke-width="1.2"/>
+                  </svg>
+                  Both (Striped)
                 </span>
               </div>
               <div class="pill-switch" role="group" aria-label="Select geographic scope">
@@ -285,11 +297,18 @@
                 <span id="zoom-badge-text">1.0x (National)</span>
               </div>
               <svg id="us-map-svg" viewBox="0 0 975 610" class="w-full h-full select-none cursor-grab active:cursor-grabbing">
+                <defs>
+                  <pattern id="dual-hatch-pattern" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <rect width="2" height="4" fill="#002676" />
+                    <rect x="2" width="2" height="4" fill="#FDB515" />
+                  </pattern>
+                </defs>
                 <g id="map-zoom-group">
                   <g id="map-counties-layer"></g>
                   <g id="map-county-mesh-layer" pointer-events="none"></g>
                   <g id="map-states-layer"></g>
                   <g id="map-state-mesh-layer" pointer-events="none"></g>
+                  <g id="map-county-outline-layer" pointer-events="none"></g>
                   <g id="map-state-labels-layer" pointer-events="none"></g>
                   <g id="map-bubbles-layer"></g>
                   <g id="map-bubble-labels-layer" pointer-events="none"></g>
@@ -342,7 +361,7 @@
               <span id="loc-badge-count" class="text-xs font-bold text-[#002676]">Select a place</span>
             </div>
             <div id="location-detail-content" class="mt-3 space-y-2.5 max-h-[340px] overflow-y-auto pr-1 text-xs">
-              <p class="text-[#5F5D58] py-8 text-center">Click any marker on the map or any place under Most Active Places to view its records here.</p>
+              <p class="text-[#5F5D58] py-8 text-center">Click any marker or county on the map, or any place under Most Active Places, to view its records here.</p>
             </div>
           </div>
           <div class="border border-[#E7E4DF] rounded-2xl p-5 bg-white">
