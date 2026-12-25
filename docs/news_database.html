@@ -181,7 +181,6 @@
       return 'bg-slate-800 text-slate-300 border border-slate-700';
     }
 
-    function updatePillsUI() {
       if (topicPills) {
         topicPills.forEach(p => {
           if ((p.dataset.topic || '') === activeTopic) {
@@ -693,6 +692,7 @@
 
     parseUrlParams();
     applyFilter();
+
   </script>
   <footer class="research-footer max-w-7xl mx-auto">
     <p>UC Berkeley Alexandre Bayen Research Group | Isabelle Qian, Jia Jun Luo, Zeyun Deng, Yayun Fan, Rebecca Wang</p>

@@ -403,21 +403,55 @@
       </div>
     </section>
 
-    <!-- 3B. CROSSWALK OVERVIEW (DATA SUMMARY & GAP THEMES) -->
-    <section class="story-section" id="finding-crosswalk-overview">
-      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Matching local policies and news to active law shows that 44% of policy measures and 62% of news cases have no enforceable law.</h2>
+    <!-- 3B2. FRAMEWORK PREVIEW: MEASURE CODEBOOK -->
+    <section class="story-section" id="framework-codebook">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6" data-reveal="up">
+        <div>
+          <h2 class="split max-w-3xl" data-split>Measure Codebook: Six Intervention Categories (A–F)</h2>
+          <p class="text-sm text-[#5F5D58] mt-2 max-w-2xl">Every policy and news record is classified into one of six categories, separating traditional street tools from app and data measures.</p>
+        </div>
+        <a href="measure_database.html" class="text-xs font-bold text-[#002676] underline shrink-0">Browse all 35 measures in Measure Database &rarr;</a>
+      </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal="up" style="--d:1">
-        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-            <h3 class="text-base font-bold text-[#002676]">Crosswalk Match Outcomes</h3>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4" data-reveal="up" style="--d:1">
+        <div class="lg:col-span-6 border border-[#E7E4DF] rounded-2xl p-5 bg-white">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#002676] mb-3">Traditional Street Tools (A–C)</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="border border-[#E7E4DF] rounded-xl p-3 bg-[#FAFAF8]">
+              <div class="text-xs font-bold text-[#002676]">A. Access</div>
+              <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">Turn bans, truck limits, local-only access.</p>
+            </div>
+            <div class="border border-[#E7E4DF] rounded-xl p-3 bg-[#FAFAF8]">
+              <div class="text-xs font-bold text-[#002676]">B. Physical</div>
+              <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">Speed humps, diverters, chicanes.</p>
+            </div>
+            <div class="border border-[#E7E4DF] rounded-xl p-3 bg-[#FAFAF8]">
+              <div class="text-xs font-bold text-[#002676]">C. Operations</div>
+              <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">Traffic signals, stop signs, speed limits.</p>
+            </div>
           </div>
-          <div id="viz-crosswalk-outcomes"></div>
         </div>
 
-        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white">
-          <h3 class="text-base font-bold text-[#002676] mb-3">Six Legal Gap Themes</h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs" id="viz-gap-themes"></div>
+        <div class="lg:col-span-2 border border-[#E7E4DF] rounded-2xl p-5 bg-[#F5F3EF]">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#5F5D58] mb-3">Pricing (D)</div>
+          <div class="border border-[#E7E4DF] rounded-xl p-3 bg-white">
+            <div class="text-xs font-bold text-[#002676]">D. Pricing</div>
+            <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">Tolls, cordon pricing, access fees.</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 border border-[#E7E4DF] rounded-2xl p-5 bg-[#FBF7EE]">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#92400e] mb-3">App &amp; Data Measures (E–F)</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="border border-[#E7E4DF] rounded-xl p-3 bg-white">
+              <div class="text-xs font-bold text-[#002676]">E. Platform</div>
+              <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">Route criteria, map fixes, routing bans.</p>
+            </div>
+            <div class="border border-[#E7E4DF] rounded-xl p-3 bg-white">
+              <div class="text-xs font-bold text-[#002676]">F. Data &amp; Planning</div>
+              <p class="text-[11px] text-[#5F5D58] mt-1 leading-relaxed">511/WZDx feeds, Waze MOUs, studies.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -464,14 +498,17 @@
             <span class="text-xs font-semibold text-[#92400e] bg-[#FEF7E0] px-3 py-1 rounded-full">Direct App Laws: 0.1% (3 of 2,422)</span>
           </div>
           <div class="w-full h-6 rounded-full overflow-hidden flex border border-[#E7E4DF]">
-            <div style="width:1.2%; background:#FDB515;" title="Direct App Laws: 3 (0.1%)"></div>
-            <div style="width:58.8%; background:#002676;" title="Road &amp; Driver Controls: 1,436 (59.3%)"></div>
-            <div style="width:40%; background:#94a3b8;" title="General &amp; Connected Rules: 983 (40.6%)"></div>
+            <div style="width:1.2%; background:#FDB515;" title="Tier 1: Direct Mandates — 3 (0.1%)"></div>
+            <div style="width:58.8%; background:#002676;" title="Tier 2: Indirect Traffic Controls — 1,436 (59.3%)"></div>
+            <div style="width:40%; background:#94a3b8;" title="Tier 3: Connected Legal Frameworks — 983 (40.6%)"></div>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4 text-xs">
-            <div><strong class="text-[#92400e]">Direct App Laws (3, 0.1%)</strong><br><span class="text-[#5F5D58]">New Jersey emergency rerouting orders only.</span></div>
-            <div><strong class="text-[#002676]">Road &amp; Driver Rules (1,436, 59.3%)</strong><br><span class="text-[#5F5D58]">Traffic rules binding drivers or road agencies (e.g., turns, speed, weight).</span></div>
-            <div><strong class="text-[#5F5D58]">General &amp; Connected (983, 40.6%)</strong><br><span class="text-[#5F5D58]">Signage manuals and privacy or public-records laws.</span></div>
+            <div><strong class="text-[#92400e]">Tier 1: Direct Mandates (3, 0.1%)</strong><br><span class="text-[#5F5D58]">Express rights, duties, exemptions or liability for navigation-app operators.</span></div>
+            <div><strong class="text-[#002676]">Tier 2: Indirect Traffic Controls (1,436, 59.3%)</strong><br><span class="text-[#5F5D58]">Other actors' rules that change which routes are available or attractive.</span></div>
+            <div><strong class="text-[#5F5D58]">Tier 3: Connected Legal Frameworks (983, 40.6%)</strong><br><span class="text-[#5F5D58]">General road-operation rules and frameworks connected to routing platforms.</span></div>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#E7E4DF] text-right">
+            <a href="law_database.html" class="text-[11px] font-semibold text-[#002676] underline">Explore all 2,422 laws by tier in Law Database &rarr;</a>
           </div>
         </div>
 
@@ -633,6 +670,28 @@
       </div>
     </section>
 
+    <!-- CROSSWALK OVERVIEW (DATA SUMMARY & GAP THEMES) -->
+    <section class="story-section" id="finding-crosswalk-overview">
+      <h2 class="split mb-8 max-w-4xl" data-split data-reveal="up">Matching local policies and news to active law shows that 44% of policy measures and 62% of news cases have no enforceable law.</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6" data-reveal="up" style="--d:1">
+        <div class="lg:col-span-5 border border-[#E7E4DF] rounded-2xl p-6 bg-[#FBF7EE]">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-bold text-[#002676]">Crosswalk Match Outcomes</h3>
+          </div>
+          <div id="viz-crosswalk-outcomes"></div>
+          <div class="mt-3 pt-2.5 border-t border-[#E7E4DF] text-right">
+            <a href="crosswalk.html" class="text-[11px] font-semibold text-[#002676] underline">Explore all 558 matched records in Crosswalk &rarr;</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 border border-[#E7E4DF] rounded-2xl p-6 bg-white">
+          <h3 class="text-base font-bold text-[#002676] mb-3">Six Legal Gap Themes</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs" id="viz-gap-themes"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3H. CONCLUSION 6: EMERGING APP-DRIVEN RISKS OUTSIDE TRADITIONAL TOOLS -->
     <section class="story-section" id="finding-emerging-risks">
       <h2 class="split mb-4 max-w-4xl" data-split data-reveal="up">Some emerging app-driven risks (e.g., emergency evacuation routing) fall outside traditional traffic tools.</h2>
@@ -687,6 +746,10 @@
             </div>
           </div>
           <div id="viz-top-measures"></div>
+          <div class="mt-3 pt-2.5 border-t border-[#E7E4DF] flex flex-wrap justify-end gap-4">
+            <a href="news_database.html" class="text-[11px] font-semibold text-[#002676] underline">Browse 298 News Stories &rarr;</a>
+            <a href="policy_database.html" class="text-[11px] font-semibold text-[#002676] underline">Browse 260 Policy Measures &rarr;</a>
+          </div>
         </div>
 
         <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
@@ -720,6 +783,9 @@
             </div>
           </div>
           <div id="viz-implementation-stage"></div>
+          <div class="mt-3 pt-2.5 border-t border-[#E7E4DF] text-right">
+            <a href="policy_database.html" class="text-[11px] font-semibold text-[#002676] underline">Filter 260 policies by status in Policy Database &rarr;</a>
+          </div>
         </div>
 
         <div class="lg:col-span-5 grid grid-cols-1 gap-4" data-reveal="up" style="--d:2">
