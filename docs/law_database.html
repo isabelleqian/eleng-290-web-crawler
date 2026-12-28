@@ -14,7 +14,7 @@
     <div>
       <p>CITRIS UC Berkeley</p>
       <h1>Law Database</h1>
-      <p><span data-law-total>2,422</span> verified federal, state, and D.C. statutes and regulations governing roads and navigation apps (Data verified: December 16, 2026).</p>
+      <p><span data-law-total>2,422</span> verified legal provisions from federal, state, and D.C. statutes, regulations, and enacted session laws governing roads and navigation apps (Data verified: December 16, 2026).</p>
     </div>
     <div>
       <nav aria-label="Site navigation" class="site-navigation">
@@ -35,7 +35,7 @@
   </nav>
 
   <main id="main-content">
-    <p id="law-load-status" role="status">Loading the <span data-law-total>2,422</span> codified legal records…</p>
+    <p id="law-load-status" role="status">Loading the <span data-law-total>2,422</span> legal provisions…</p>
 
     <!-- SECTION 1: OVERVIEW & ARCHITECTURE -->
     <section id="summary" class="research-pane">
@@ -47,7 +47,7 @@
       <div class="research-stats">
         <div>
           <span id="law-total">2,422</span>
-          <p>Codified Legal Records</p>
+          <p>Legal Provisions</p>
         </div>
         <div>
           <span id="law-jurisdictions">52</span>
@@ -60,7 +60,7 @@
       </div>
 
       <h3>Federal and state screening results</h3>
-      <p id="screening-summary">The collection comprises <span data-law-total>2,422</span> codified legal records systematically screened across federal statutes, federal regulations, all 50 states, and the District of Columbia.</p>
+      <p id="screening-summary">The collection comprises <span data-law-total>2,422</span> legal provisions currently in force across federal statutes, federal regulations, all 50 states, and the District of Columbia (counted by provision rather than by statute; pending, failed, and not-yet-effective laws are excluded).</p>
 
       <div class="tier-grid">
         <section class="tier-section tier-1">
@@ -68,21 +68,21 @@
           <h3>Direct Mandates</h3>
           <p class="tier-count" id="tier-count-1">—</p>
           <p>Express rights, duties, exemptions or liability for navigation-app operators.</p>
-          <a href="#database" data-tier-link="1">Read Tier 1 instruments →</a>
+          <a href="#database" data-tier-link="1">Read Tier 1 provisions →</a>
         </section>
         <section class="tier-section tier-2">
           <p class="eyebrow">Tier 2</p>
           <h3>Indirect Traffic Controls</h3>
           <p class="tier-count" id="tier-count-2">—</p>
           <p>Other actors' rules that change which routes are available or attractive.</p>
-          <a href="#database" data-tier-link="2">Read Tier 2 instruments →</a>
+          <a href="#database" data-tier-link="2">Read Tier 2 provisions →</a>
         </section>
         <section class="tier-section tier-3">
           <p class="eyebrow">Tier 3</p>
           <h3>Connected Legal Frameworks</h3>
           <p class="tier-count" id="tier-count-3">—</p>
           <p>General road-operation rules and frameworks connected to routing platforms.</p>
-          <a href="#database" data-tier-link="3">Read Tier 3 instruments →</a>
+          <a href="#database" data-tier-link="3">Read Tier 3 provisions →</a>
         </section>
       </div>
 
@@ -106,13 +106,12 @@
           <article class="tier-overview tier-3" data-tier-overview="3">
             <p class="eyebrow">Tier 3: Connected Legal Frameworks</p>
             <h3>General road and public-data rules</h3>
-            <p>General signage laws, local traffic authority, distracted-driving rules, and public-records statutes connected to navigation platforms.</p>
+            <p>General roadway operation and traffic-control rules (signs, signals, road authority), alongside connected frameworks on data privacy, autonomous vehicle testing and deployment, handheld device use, public records, consumer protection, and shared-vehicle permits.</p>
             <div class="tier-overview-stats"></div>
           </article>
         </div>
       </section>
 
-      <p class="method-note">Each entry has one primary tier and one primary intervention subclass. Counts describe this <span data-law-total>2,422</span>-record codified collection across federal statutes, federal regulations, all 50 states, and the District of Columbia.</p>
       <div class="download-links">
         <a href="data/current_law_database.csv">Download current law database (CSV)</a>
         <a href="data/current_law_database.json">Download current law database (JSON)</a>
@@ -125,7 +124,7 @@
         <p class="eyebrow">Interpretation</p>
         <h2>Legal & policy analysis</h2>
       </div>
-      <p>These tables describe the complete nationwide screening of <span data-law-total>2,422</span> codified legal instruments across all jurisdictions, instrument types, and regulatory categories.</p>
+      <p>These tables describe the complete nationwide screening of <span data-law-total>2,422</span> legal provisions across all jurisdictions, instrument types, and regulatory categories.</p>
       <div class="analysis-prose">
         <h3>Different legal targets</h3>
         <p>Tier 1 regulates navigation apps directly, whereas Tier 2 regulates road conditions and drivers, and Tier 3 provides general statutory authority.</p>
@@ -150,6 +149,7 @@
       <h3>Counts by instrument type</h3>
       <div id="instrument-counts"></div>
       <h3>Codebook coverage of the codified collection</h3>
+      <p class="method-note">Tier 1 and Tier 2 provisions use A–F intervention subclasses from the <a href="measure_database.html">Measure Codebook</a>; Tier 3 provisions do not map to a specific traffic intervention and are grouped into general roadway operation and traffic control (GEN) or connected legal frameworks (NONE).</p>
       <div class="research-table-wrap">
         <table>
           <thead>
@@ -169,11 +169,11 @@
     <!-- SECTION 3: SEARCHABLE DATABASE -->
     <section id="database" class="research-pane" hidden>
       <div class="section-heading">
-        <p class="eyebrow">Codified legal records</p>
+        <p class="eyebrow">Legal provisions</p>
         <h2>Searchable database</h2>
       </div>
-      <form id="current-law-filters" class="research-filters" aria-label="Filter current legal instruments">
-        <label>Search instruments
+      <form id="current-law-filters" class="research-filters" aria-label="Filter current legal provisions">
+        <label>Search provisions
           <input id="current-law-search" type="search" placeholder="Citation, title, actor or content">
         </label>
         <label>Primary tier
